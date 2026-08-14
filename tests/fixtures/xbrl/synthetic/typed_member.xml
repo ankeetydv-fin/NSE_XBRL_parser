@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+    xmlns:test="http://example.com/test"
+    xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+    xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <xbrli:schemaRef xlink:href="test.xsd" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+  <xbrli:context id="c_typed">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://example.com/scheme">123</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:instant>2026-03-31</xbrli:instant>
+    </xbrli:period>
+    <xbrli:scenario>
+      <xbrldi:typedMember dimension="test:SomeDimension">typed-value-123</xbrldi:typedMember>
+    </xbrli:scenario>
+  </xbrli:context>
+  <xbrli:unit id="INR">
+    <xbrli:measure>iso4217:INR</xbrli:measure>
+  </xbrli:unit>
+  <test:Amount contextRef="c_typed" unitRef="INR" decimals="0">50000</test:Amount>
+</xbrli:xbrl>

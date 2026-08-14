@@ -373,4 +373,143 @@ Both files were fetched on a single attempt with no retry aggressiveness. Conten
 - **iXBRL**: full fact-by-fact comparison deferred until an iXBRL processor is available (§19, §22).
 - **`in-capmkt-ent` and role namespaces** (`negated`, `net` roles) are declared but no role arcs appear in the instance; their semantics arrive with the taxonomy.
 
-_End of Phase 2B report. No extraction, parsing into canonical models, or Phase 2C work was performed._
+## 23. Phase 2C: Generic XBRL 2.1 Fact Engine + NSE Adapter
+
+### 23.1 Design Principles
+
+The Phase 2C engine is a **standards-aware, deterministic raw-fact extractor** with
+no external XBRL library dependency. Design constraints (per approved plan):
+
+- **No canonical mapping**: raw lexical values preserved exactly; `Decimal` only,
+  never `float`.
+- **Distinct duplicates**: every fact element gets a unique `fact_id`
+  (content-hash + source ordinal).
+- **No statement reconstruction**: presentation linkbase absent; not attempted.
+- **No concept-name inference**: only Clark-notation QNames used.
+- **Positional pairing**: `DescriptionOf{Concept}` <-> `{Concept}` by document order.
+- **Count validation**: independent XML element count vs parsed count; mismatch
+  raises `XBRLStructureError`.
+
+### 23.2 Data Model (frozen, slotted dataclasses)
+
+| Class | Purpose |
+|---|---|
+| `DimensionMember` | dimension_qname, member_qname (explicit), typed_value (typed) |
+| `Context` | entity, period (instant/duration/forever), dimensions[], fingerprint |
+| `Unit` | simple (measures[]) or divide (numerator/denominator), fingerprint |
+| `RawFact` | fact_id, concept_qname, raw_value, interpreted_value (Decimal), context_ref, unit_ref, decimals, scale, sign, nil, dimensions, lexical_negative, source_ordinal, raw_xml_snippet |
+| `FactExtractionResult` | filing_id, contexts[], units[], facts[], validation |
+| `ExtractionValidation` | xml_context_count, xml_unit_count, xml_fact_count, mismatches[] |
+
+**Fingerprints**: transparent canonical tuple + SHA-256 hex (auditable).  
+**fact_id**: `sha256(filing_id|concept_qname|context_ref|unit_ref|decimals|scale|sign|raw_value|source_ordinal)[:16]` (ordinal disambiguates template repetitions).
+
+### 23.3 Generic Layer (src/xbrl/*)
+
+| Module | Responsibility |
+|---|---|
+| `loader.py` | strict XML load, namespace map extraction (regex fallback for xmlns) |
+| `contexts.py` | parse contexts; extract typedMember **child element text** as typed_value |
+| `units.py` | parse simple/divide units |
+| `facts.py` | extract facts, resolve context/unit refs, compute interpreted_value |
+| `fact_engine.py` | orchestrate + independent count validation |
+| `models.py` | core dataclasses + fingerprint/fact_id helpers |
+| `errors.py` | XBRLParseError, XBRLStructureError |
+
+### 23.4 NSE Adapter (src/xbrl/adapter/nse.py)
+
+Captures NSE-observed conventions **without semantic resolution**:
+
+| Convention | Recording |
+|---|---|
+| Domain-axis line items | `line_item_group_key` = (concept, domain axis); `line_item_index` = doc-order |
+| RPT template repetition | `rpt_template_repetition` = max line count per (concept, axis) |
+| DescriptionOf pairing | `description_fact_ordinal` = ordinal of paired numeric fact (same context) |
+| Context-ID families | `context_id_families` = One/Four/I/D prefix conventions |
+| Axis sets | `axis_sets` = 16 axes per filing (identical across TCS/LT/ITC) |
+
+Output: `NSEExtraction` with per-fact `NSEFactView` + `conventions` dict.
+
+### 23.5 Critical Correction: Phase 2B "Empty ExplicitMember" Finding
+
+**Phase 2B report (sections 14, 15) stated**: line items use "empty `xbrldi:explicitMember`"
+elements with positional pairing under identical fingerprints.
+
+**Phase 2C engine discovery**: the raw XML actually uses **`xbrldi:typedMember`**
+elements with the value in a **child domain element**:
+
+```xml
+<xbrldi:typedMember dimension="in-capmkt:OtherCurrentLiabilitiesAxis">
+  <in-capmkt:OtherCurrentLiabilitiesDomain>OtherCurrentLiabilitiesDomain1</in-capmkt:OtherCurrentLiabilitiesDomain>
+</xbrldi:typedMember>
+```
+
+The Phase 2B recon layer dropped these typed values (read `dim_elem.text` which
+is `None` for typedMember), so it recorded them as "empty member" and the
+fingerprints collapsed to "semantic duplicates under identical fingerprint".
+
+**Corrected truth**:
+- Every line item has a **distinct typed value** (`OtherCurrentLiabilitiesDomain1/2/3...`).
+- Fingerprints are distinct per line item (typed value included).
+- The 360 "exact duplicate groups" in TCS standalone and 322 in LT standalone
+  were **artifacts of dropped typed values** -- the true structure has one
+  context per line item with distinct domain values.
+- The `DescriptionOf{Concept}` <-> `{Concept}` pairing is **positional by document
+  order** (ordinal N pairs with N+1) because the context IDs match
+  (`I_OtherCurrentLiabilities1` contains both facts) and now share the same
+  fingerprint (typed value identical per pair).
+
+**Impact on adapter**: line-item grouping now uses typed-member domain axes
+(`_domain_axis_of` -> (concept, axis)); exact-duplicate signature retained but
+no true exact duplicates remain in the corpus (all fingerprints distinct).
+
+### 23.6 Count Validation Baseline (all pass)
+
+| Specimen | Engine Facts | Contexts | Units | Arelle undefinedFacts |
+|---|---|---|---|---|
+| TCS Consolidated | 432 | 84 | 3 | 864 |
+| TCS Standalone | 11,611 | 3,172 | 3 | N/A |
+| LT Standalone (Rev) | 9,737 | 2,409 | 3 | N/A |
+| LT Consolidated | 501 | 126 | 3 | N/A |
+| ITC Consolidated | 398 | 66 | 2 | N/A |
+
+Arelle counts differ because it marks all facts as "undefined" without the
+taxonomy; see section 23.8.
+
+### 23.7 Test Suite
+
+- **Phase 1+2A+2B+2C**: 205 tests pass (168 Phase 2B + 25 fact engine + 12 adapter)
+- **Stress cases covered**: 22 (facts engine) + 9 (adapter) = 31
+- **Zero `float(` in `src/xbrl/`**: verified by AST scan
+- **All counts match Phase 2B baseline**: verified
+
+### 23.8 Arelle Referee (non-blocking)
+
+Per approved plan: Arelle as independent validator in separate Python 3.11 env.
+
+| Attempt | Result |
+|---|---|
+| PyPI `arelle==2.2` (Python 3.11) | Import fails: `collections.MutableSet` removed in 3.10 |
+| Official GitHub `arelle-release` (Python 3.11) | Imports OK; loads instances; **facts to undefinedFacts** (taxonomy URL not available) |
+
+Full outcome recorded at `data/scratch/arelle2/Arelle_referee_outcome.md`.
+
+### 23.9 Files Added/Modified (Phase 2C)
+
+```
+src/xbrl/models.py           # core data models
+src/xbrl/contexts.py         # context parser (fixed typedMember extraction)
+src/xbrl/units.py            # unit parser
+src/xbrl/facts.py            # fact extractor
+src/xbrl/fact_engine.py      # orchestrator + count validation
+src/xbrl/adapter/nse.py      # NSE adapter layer
+src/xbrl/adapter/__init__.py # adapter package
+src/xbrl/__init__.py         # updated exports
+tests/test_fact_engine.py    # 25 stress tests
+tests/test_nse_adapter.py    # 12 adapter tests
+tests/fixtures/xbrl/synthetic/*.xml  # 6 synthetic fixtures
+docs/xbrl_reconnaissance.md  # this section added
+```
+
+---
+*Report generated by Phase 2C fact engine; all numeric interpretation uses `decimal.Decimal`.*

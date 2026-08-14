@@ -8,3 +8,11 @@ class XBRLParseError(ValueError):
         self.file_path = file_path
         self.cause = cause
         super().__init__(message)
+
+
+class XBRLStructureError(ValueError):
+    """Count validation mismatch between parsed elements and XML element counts."""
+
+    def __init__(self, message: str, mismatches: list[str] | None = None):
+        self.mismatches = mismatches or []
+        super().__init__(message)
