@@ -1,0 +1,47 @@
+[
+  {
+    "symbol": "TCS",
+    "seq_id": "150312",
+    "submission_type": "Original",
+    "content_length": 109844,
+    "sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+    "fixture": "C:\\Users\\ankee\\OneDrive\\Desktop\\XBRL_parser\\tests\\fixtures\\xbrl\\tcs_consolidated.xml",
+    "fixture_size": 109844
+  },
+  {
+    "symbol": "TCS",
+    "seq_id": "150311",
+    "submission_type": "Original",
+    "content_length": 3611154,
+    "sha256": "020d774fd698205d555d40f5ab54f77ea13b5eb2ababd245a7e2226b8018cc85",
+    "fixture": "C:\\Users\\ankee\\OneDrive\\Desktop\\XBRL_parser\\tests\\fixtures\\xbrl\\tcs_standalone.xml",
+    "fixture_size": 3611154
+  },
+  {
+    "symbol": "LT",
+    "seq_id": "156063",
+    "submission_type": "Revision",
+    "content_length": 2946994,
+    "sha256": "22ee5f334fa358ca9e83c6863d5a6793305793d0dbb0150ac12f6599456649dc",
+    "fixture": "C:\\Users\\ankee\\OneDrive\\Desktop\\XBRL_parser\\tests\\fixtures\\xbrl\\lt_standalone_revision.xml",
+    "fixture_size": 2946994
+  },
+  {
+    "symbol": "LT",
+    "seq_id": "155661",
+    "submission_type": "Original",
+    "content_length": 149489,
+    "sha256": "235f96d9a3998a78588465e852eee10420ea67b0774de257b3ae919db1ef80c9",
+    "fixture": "C:\\Users\\ankee\\OneDrive\\Desktop\\XBRL_parser\\tests\\fixtures\\xbrl\\lt_consolidated.xml",
+    "fixture_size": 149489
+  },
+  {
+    "symbol": "ITC",
+    "seq_id": "159756",
+    "submission_type": "Original",
+    "content_length": 101253,
+    "sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+    "fixture": "C:\\Users\\ankee\\OneDrive\\Desktop\\XBRL_parser\\tests\\fixtures\\xbrl\\itc_consolidated.xml",
+    "fixture_size": 101253
+  }
+]

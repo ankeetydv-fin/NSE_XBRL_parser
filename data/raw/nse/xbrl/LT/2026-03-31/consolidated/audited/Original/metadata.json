@@ -1,0 +1,14 @@
+{
+  "audit_status": "audited",
+  "basis": "consolidated",
+  "content_length": 149489,
+  "content_type": "application/xml",
+  "http_status": 200,
+  "period_end": "2026-03-31",
+  "retrieved_at": "2026-08-14T18:04:09.949856",
+  "seq_id": "155661",
+  "sha256": "235f96d9a3998a78588465e852eee10420ea67b0774de257b3ae919db1ef80c9",
+  "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1663820_05052026073236_WEB.xml",
+  "submission_type": "Original",
+  "symbol": "LT"
+}

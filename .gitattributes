@@ -1,0 +1,4 @@
+# Byte-exact preservation: no line-ending conversion anywhere.
+# The XBRL fixtures and metadata.json are SHA-256 verified byte-for-byte;
+# any normalization would break the provenance tests on checkout.
+* -text

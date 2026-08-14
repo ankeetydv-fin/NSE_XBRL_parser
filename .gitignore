@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.part
+.pytest_cache/
+data/scratch/
+*.egg-info/
+build/
+dist/
