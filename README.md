@@ -1,0 +1,1 @@
+# NSE_XBRL_parser
