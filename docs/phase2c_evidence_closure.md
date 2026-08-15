@@ -109,6 +109,8 @@ Bounded search was performed (NSE XBRL information page `https://www.nseindia.co
 
 Because no official 2026-01-31 taxonomy exists, Arelle fact-level comparison against the 2026 specimens is **NOT PERFORMED**. No 2026 taxonomy package was loaded into Arelle; no attempt was made to substitute the 2025 package (prohibited by task rules).
 
+The full recovery evidence trail (package URL, HTTP status, Content-Type, Content-Length, byte size, SHA-256, ZIP integrity, contents, version, SchemaRef comparison, catalog mapping, official sources searched, Outcome B conclusion, Arelle environment, commands, and saved output references) is recorded in **`docs/arelle_taxonomy_recovery.md`**.
+
 Prior evidence (kept for completeness from the earlier referee attempt): without the taxonomy, Arelle cannot resolve the relative schemaRef `in-capmkt-ent-2026-01-31.xsd` from the instance directory and classifies instance facts as undefined. That prior observation does not affect the conclusion here, which is driven by taxonomy availability.
 
 ### 5.1 Exact Arelle invocation reference (what WOULD be used)
