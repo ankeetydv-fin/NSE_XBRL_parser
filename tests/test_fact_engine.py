@@ -25,7 +25,8 @@ REAL_SPECS = {
     "tcs_consolidated": FIXTURE_DIR / "tcs_consolidated.xml",
     "tcs_standalone": FIXTURE_DIR / "tcs_standalone.xml",
     "lt_consolidated": FIXTURE_DIR / "lt_consolidated.xml",
-    "lt_standalone": FIXTURE_DIR / "lt_standalone_revision.xml",
+    "lt_standalone_original": FIXTURE_DIR / "lt_standalone_original.xml",
+    "lt_standalone_revision": FIXTURE_DIR / "lt_standalone_revision.xml",
     "itc_consolidated": FIXTURE_DIR / "itc_consolidated.xml",
 }
 
@@ -111,6 +112,34 @@ def test_nil_fact():
     assert fact.raw_value == ""
     assert fact.nil is True
     assert fact.interpreted_value is None
+
+
+def test_zero_value_fact():
+    """Stress 4 (zero): Numeric fact with zero value."""
+    result = _extract(REAL_SPECS["tcs_consolidated"])
+    # Find a fact that is known to be zero in the corpus (INR unit)
+    zero_facts = [f for f in result.facts if f.value_type == "numeric" and f.interpreted_value == Decimal("0") and f.unit_ref == "INR"]
+    assert len(zero_facts) > 0, "No zero-value INR facts found in specimen"
+    for f in zero_facts:
+        assert f.value_type == "numeric"
+        assert f.raw_value.strip() in ("0", "0.0", "0.00", "-0", "-0.0")
+        assert f.interpreted_value == Decimal("0")
+        assert f.decimals is not None
+        assert f.unit_ref == "INR"
+
+
+def test_very_large_number_fact():
+    """Stress 5 (very large number): Numeric fact with very large value (>= 1e12)."""
+    result = _extract(REAL_SPECS["tcs_consolidated"])
+    large_facts = [f for f in result.facts if f.value_type == "numeric" and f.interpreted_value is not None and f.interpreted_value >= Decimal("1000000000000")]
+    assert len(large_facts) > 0, "No very large number facts (>= 1e12) found in specimen"
+    for f in large_facts:
+        assert f.value_type == "numeric"
+        assert f.interpreted_value >= Decimal("1000000000000")
+        assert f.decimals is not None
+        assert f.unit_ref == "INR"
+        # Raw value should be a long digit string
+        assert len(f.raw_value.replace("-", "").replace(".", "")) >= 12
 
 
 # ============================================================================
@@ -276,16 +305,60 @@ def test_standalone_vs_consolidated():
 
 
 def test_revision_vs_original():
-    """Stress 18: Revision vs original filing structure consistency."""
-    result_orig = _extract(REAL_SPECS["tcs_consolidated"])
-    result_rev = _extract(REAL_SPECS["lt_standalone"])
-    # Both have same taxonomy, same context mechanics
-    assert result_orig.contexts[0].period_type in ("instant", "duration")
-    assert result_rev.contexts[0].period_type in ("instant", "duration")
+    """Stress 18: Revision vs original filing fact-level consistency (same company, same period, same basis).
+    
+    Compares LT Standalone Original (seq 155701) vs LT Standalone Revision (seq 156063).
+    Both are standalone filings for the same entity (500510) and period (FY2026).
+    """
+    result_orig = _extract(REAL_SPECS["lt_standalone_original"])
+    result_rev = _extract(REAL_SPECS["lt_standalone_revision"])
+    # Same entity (500510), same period (FY2026), same basis (standalone), different filing seq
+    assert len(result_orig.facts) > 0
+    assert len(result_rev.facts) > 0
+    # Both should have the same concept namespace (same 2026 taxonomy)
+    orig_ns = result_orig.facts[0].namespace_uri
+    rev_ns = result_rev.facts[0].namespace_uri
+    assert orig_ns == rev_ns
+    assert "in-capmkt" in orig_ns
+    # Key concepts should exist in both
+    orig_concepts = {f.local_name for f in result_orig.facts}
+    rev_concepts = {f.local_name for f in result_rev.facts}
+    common_concepts = orig_concepts & rev_concepts
+    assert "RevenueFromOperations" in common_concepts
+    assert "ProfitBeforeTax" in common_concepts
+    assert "CashAndCashEquivalents" in common_concepts
+    assert "EquityShareCapital" in common_concepts
+    # For common concepts in same context, fact engine should extract identically
+    for concept, context in [
+        ("RevenueFromOperations", "FourD"),
+        ("ProfitBeforeTax", "FourD"),
+        ("CashAndCashEquivalents", "OneI"),
+    ]:
+        orig_fact = next(f for f in result_orig.facts if f.local_name == concept and f.context_ref == context)
+        rev_fact = next(f for f in result_rev.facts if f.local_name == concept and f.context_ref == context)
+        assert orig_fact.value_type == "numeric"
+        assert rev_fact.value_type == "numeric"
+        assert orig_fact.unit_ref == "INR"
+        assert rev_fact.unit_ref == "INR"
+        assert orig_fact.decimals is not None
+        assert rev_fact.decimals is not None
+        assert orig_fact.interpreted_value is not None
+        assert rev_fact.interpreted_value is not None
+        assert isinstance(orig_fact.interpreted_value, type(rev_fact.interpreted_value))
+        # Raw values may differ (revision updates) but extraction quality is identical
+    # Context fingerprinting should work identically (both use same taxonomy)
+    from src.xbrl.adapter.nse import _collect_axis_sets
+    orig_axes = set(_collect_axis_sets(result_orig))
+    rev_axes = set(_collect_axis_sets(result_rev))
+    assert len(orig_axes) >= 16
+    assert len(rev_axes) >= 16
+    # Fact count validation passes for both
+    assert result_orig.validation.mismatches == ()
+    assert result_rev.validation.mismatches == ()
 
 
 def test_cross_company_consistency():
-    """Stress 19: Cross-company structural consistency (same taxonomy)."""
+    """Stress 19/22: Cross-company fact-level consistency (TCS, LT, ITC - same taxonomy)."""
     results = {
         "TCS": _extract(REAL_SPECS["tcs_consolidated"]),
         "LT": _extract(REAL_SPECS["lt_consolidated"]),
@@ -295,10 +368,95 @@ def test_cross_company_consistency():
     for name, r in results.items():
         ns = r.facts[0].namespace_uri
         assert "in-capmkt" in ns
-    # Axis sets are identical
+    # Axis sets are identical (16 axes)
     from src.xbrl.adapter.nse import _collect_axis_sets
     axis_sets = {name: set(_collect_axis_sets(r)) for name, r in results.items()}
     assert axis_sets["TCS"] == axis_sets["LT"] == axis_sets["ITC"]
+    assert len(axis_sets["TCS"]) == 16
+    # Core concept inventory should overlap significantly (same taxonomy)
+    concept_sets = {name: {f.local_name for f in r.facts} for name, r in results.items()}
+    common_concepts = set.intersection(*concept_sets.values())
+    # At minimum these key Ind AS concepts should be in all three
+    required_common = {
+        "RevenueFromOperations",
+        "ProfitBeforeTax",
+        "ProfitLossForPeriod",
+        "EquityShareCapital",
+        "CashAndCashEquivalents",
+        "Assets",
+        "Liabilities",
+        "OtherIncome",
+        "EmployeeBenefitExpense",
+        "FinanceCosts",
+        "DepreciationDepletionAndAmortisationExpense",
+        "TaxExpense",
+        "OtherCurrentAssets",
+        "OtherCurrentLiabilities",
+        "TradeReceivablesCurrent",
+        "TradePayablesCurrent",
+        "Inventories",
+        "PropertyPlantAndEquipment",
+    }
+    assert required_common.issubset(common_concepts), f"Missing in common: {required_common - common_concepts}"
+    # For each company, verify fact-level extraction quality for key concepts
+    # RevenueFromOperations, ProfitBeforeTax in FourD; CashAndCashEquivalents in OneI
+    concept_contexts = {
+        "RevenueFromOperations": "FourD",
+        "ProfitBeforeTax": "FourD",
+        "CashAndCashEquivalents": "OneI",
+    }
+    for name, r in results.items():
+        for concept, context in concept_contexts.items():
+            fact = next(f for f in r.facts if f.local_name == concept and f.context_ref == context)
+            assert fact.value_type == "numeric", f"{name}: {concept} not numeric"
+            assert fact.unit_ref == "INR", f"{name}: {concept} unit not INR"
+            assert fact.decimals is not None, f"{name}: {concept} missing decimals"
+            assert fact.interpreted_value is not None, f"{name}: {concept} interpretation failed"
+            assert isinstance(fact.interpreted_value, __import__("decimal").Decimal), f"{name}: {concept} not Decimal"
+            # Raw value should be non-empty string of digits (possibly with minus)
+            assert fact.raw_value.strip() != "", f"{name}: {concept} empty raw value"
+            # Lexical negative should match actual sign
+            if fact.raw_value.strip().startswith("-"):
+                assert fact.lexical_negative is True, f"{name}: {concept} lexical_negative mismatch"
+            else:
+                assert fact.lexical_negative is False, f"{name}: {concept} lexical_negative mismatch"
+    # Dimension handling consistency: ReportableSegmentsAxis should exist in all three
+    for name, r in results.items():
+        seg_facts = [f for f in r.facts if any(d.dimension_qname.endswith("ReportableSegmentsAxis") for d in f.dimensions)]
+        assert len(seg_facts) > 0, f"{name}: no segment facts found"
+        # All segment facts should have explicit member (not typed)
+        for f in seg_facts:
+            for d in f.dimensions:
+                if d.dimension_qname.endswith("ReportableSegmentsAxis"):
+                    assert d.member_qname is not None, f"{name}: segment member missing"
+                    assert d.typed_value is None, f"{name}: segment should be explicitMember"
+    # DescriptionOf pairing should work in all three
+    for name, r in results.items():
+        desc_facts = [f for f in r.facts if f.local_name.startswith("DescriptionOf")]
+        assert len(desc_facts) > 0, f"{name}: no DescriptionOf facts"
+        # At least some should have pairable concept facts
+        paired = 0
+        for df in desc_facts[:20]:  # sample
+            concept_name = df.local_name[len("DescriptionOf"):]
+            match = next((f for f in r.facts if f.local_name == concept_name and f.context_fingerprint == df.context_fingerprint), None)
+            if match:
+                paired += 1
+        assert paired >= 2, f"{name}: DescriptionOf pairing not working (only {paired} paired)"
+    # Nil facts handling consistency
+    for name, r in results.items():
+        nil_facts = [f for f in r.facts if f.value_type == "nil"]
+        # All nil facts should have raw_value == "" and interpreted_value == None
+        for f in nil_facts:
+            assert f.raw_value == "", f"{name}: nil fact raw_value not empty"
+            assert f.interpreted_value is None, f"{name}: nil fact interpreted_value not None"
+            assert f.nil is True, f"{name}: nil flag not True"
+    # Text facts should have no unit_ref
+    for name, r in results.items():
+        text_facts = [f for f in r.facts if f.value_type == "text"]
+        assert len(text_facts) > 0, f"{name}: no text facts"
+        for f in text_facts:
+            assert f.unit_ref is None, f"{name}: text fact has unit_ref"
+            assert f.interpreted_value is None, f"{name}: text fact has interpreted_value"
 
 
 # ============================================================================
