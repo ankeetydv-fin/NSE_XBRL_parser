@@ -14,8 +14,10 @@ from .historical import (
     derive_identity_from_evidence,
     _ev_base_key,
 )
+from .presentation_profile import load_profile, PresentationProfile, ProfileRow
 
 logger = logging.getLogger(__name__)
+
 
 @dataclass(frozen=True, slots=True)
 class StatementLineItem:
@@ -23,7 +25,9 @@ class StatementLineItem:
     label: Optional[str]
     source_concept_qname: str
     identity_id: str
+    identity: Any
     observations: dict[int, Observation]
+
 
 @dataclass(frozen=True, slots=True)
 class StatementPanel:
@@ -33,11 +37,25 @@ class StatementPanel:
     years: tuple[int, ...]
     sections: tuple[str, ...]
     line_items: list[StatementLineItem]
+    snapshot_metadata: tuple[dict, ...]
 
-def assemble_statement_panel(snapshots: list[HistoricalFilingSnapshot]) -> StatementPanel:
+
+def assemble_statement_panel(
+    snapshots: list[HistoricalFilingSnapshot],
+    period_class_filter: str | None = "full_financial_year",
+    profile: "PresentationProfile | None" = None,
+) -> StatementPanel:
+    """Assemble a statement panel from snapshots using a presentation profile.
+    
+    The profile provides the mapping from HTML labels to XBRL concepts and
+    defines the statement structure. This works without requiring iXBRL
+    presentation links, making it suitable for NSE filings which lack
+    inline XBRL tags.
+    """
     if not snapshots:
         return StatementPanel(
-            symbol="", basis="", audit_status="", years=(), sections=(), line_items=[]
+            symbol="", basis="", audit_status="", years=(), sections=(), line_items=[],
+            snapshot_metadata=(),
         )
 
     financial_years = tuple(sorted({s.financial_year for s in snapshots}))
@@ -45,38 +63,29 @@ def assemble_statement_panel(snapshots: list[HistoricalFilingSnapshot]) -> State
     basis = snapshots[0].basis
     audit_status = snapshots[0].audit_status
 
-    # 1. Map evidence_id to PresentationLineItem
-    snapshot_pres_maps = {}
-    global_key_counts: dict[str, int] = {}
+    # Load profile if not provided
+    if profile is None:
+        profile = load_profile("docs/tcs_consolidated_pl_profile.json")
 
-    for s in snapshots:
-        if s.status != "OBSERVED" or not s.presentation or not s.presentation_links:
-            snapshot_pres_maps[s.financial_year] = {}
-            continue
+    financial_years = tuple(sorted({s.financial_year for s in snapshots}))
+    symbol = snapshots[0].symbol
+    basis = snapshots[0].basis
+    audit_status = snapshots[0].audit_status
 
-        pres_by_order = {item.order: item for item in s.presentation.items}
-        pres_map = {}
-        for link in s.presentation_links:
-            pres_map[link.evidence_id] = pres_by_order.get(link.presentation_item_order)
-        snapshot_pres_maps[s.financial_year] = pres_map
+    # Build concept_qname -> profile row mapping for fast lookup
+    profile_by_qname: dict[str, ProfileRow] = {}
+    for row in profile.rows:
+        for qname in row.concept_qnames:
+            if qname not in profile_by_qname:
+                profile_by_qname[qname] = row
 
-        local_counts: dict[str, int] = {}
-        for ev in s.evidence:
-            if ev.evidence_id not in pres_map:
-                continue
-            pres_item = pres_map[ev.evidence_id]
-            if not pres_item:
-                continue
-            section = pres_item.statement_section or ""
-            bk = _ev_base_key(ev) + "|" + section
-            local_counts[bk] = local_counts.get(bk, 0) + 1
+    # Collect unique identities from evidence, filtered by period_class_filter
+    identity_map = {}
+    label_map = {}
+    order_map = {}
+    sections_list = []
 
-        for k, cnt in local_counts.items():
-            global_key_counts[k] = max(global_key_counts.get(k, 1), cnt)
-
-    global_dup_keys = frozenset(k for k, v in global_key_counts.items() if v > 1)
-
-    # 2. Collect unique identities
+    # Collect all identities from evidence across all snapshots
     identity_map = {}
     label_map = {}
     order_map = {}
@@ -84,65 +93,81 @@ def assemble_statement_panel(snapshots: list[HistoricalFilingSnapshot]) -> State
     for s in snapshots:
         if s.status != "OBSERVED":
             continue
-        pres_map = snapshot_pres_maps.get(s.financial_year, {})
         for ev in s.evidence:
-            if ev.evidence_id not in pres_map:
-                continue
-            pres_item = pres_map[ev.evidence_id]
-            if not pres_item:
+            # Apply period_class_filter if specified
+            if period_class_filter is not None and ev.period_class != period_class_filter:
                 continue
 
-            section = pres_item.statement_section or ""
-            bk = _ev_base_key(ev) + "|" + section
-            is_dup = bk in global_dup_keys
+            # Check if this concept is in our profile
+            if ev.qname not in profile_by_qname:
+                continue
 
-            identity = derive_identity_from_evidence(ev, statement_section=section, include_ordinal=is_dup)
+            profile_row = profile_by_qname[ev.qname]
+            section = profile_row.statement_section or "Statement of Profit and Loss"
+
+            # No presentation links, so no duplicates from that source
+            is_dup = False
+
+            identity = derive_identity_from_evidence(ev, statement_section=section, include_ordinal=False)
             iid = identity.identity_id
 
             if iid not in identity_map:
                 identity_map[iid] = identity
-                label_map[iid] = pres_item.label
-                order_map[iid] = (section, s.financial_year, pres_item.order)
-            else:
-                _, max_year, _ = order_map[iid]
-                if s.financial_year > max_year:
-                    label_map[iid] = pres_item.label
-                    order_map[iid] = (section, s.financial_year, pres_item.order)
+                label_map[iid] = profile_by_qname[ev.qname].label
+                # Use profile order for sorting
+                profile_order = next((r.order for r in profile.rows if ev.qname in r.concept_qnames), 999999)
+                order_map[iid] = (identity.statement_section or "", profile_row.order, iid)
 
-    # 3. Build year_ev_index
-    year_ev_index: dict[int, dict[str, FinancialFactEvidence]] = {}
-    for s in snapshots:
-        ev_by_iid = {}
-        if s.status == "OBSERVED":
-            pres_map = snapshot_pres_maps.get(s.financial_year, {})
-            for ev in s.evidence:
-                if ev.evidence_id not in pres_map:
-                    continue
-                pres_item = pres_map[ev.evidence_id]
-                if not pres_item:
-                    continue
-                section = pres_item.statement_section or ""
-                bk = _ev_base_key(ev) + "|" + section
-                is_dup = bk in global_dup_keys
-
-                identity = derive_identity_from_evidence(ev, statement_section=section, include_ordinal=is_dup)
-                ev_by_iid[identity.identity_id] = ev
-        year_ev_index[s.financial_year] = ev_by_iid
-
-    # 4. Sort deterministically
+    # Sort deterministically by profile order
     sorted_iids = sorted(
         identity_map.keys(),
         key=lambda iid: (
             order_map[iid][0] or "",
-            -order_map[iid][1],
-            order_map[iid][2],
-            identity_map[iid].concept_qname,
+            order_map[iid][1],
+            iid,
+        )
+    )
+
+    # Build index: (snapshot.financial_year, identity_id) -> evidence
+    year_ev_index: dict[int, dict[str, Any]] = {}
+    for s in snapshots:
+        if s.status != "OBSERVED":
+            year_ev_index[s.financial_year] = {}
+            continue
+        
+        ev_by_iid = {}
+        for ev in s.evidence:
+            # Apply period_class_filter if specified
+            if period_class_filter is not None and ev.period_class != period_class_filter:
+                continue
+
+            # Check if this concept is in our profile
+            if ev.qname not in profile_by_qname:
+                continue
+
+            profile_row = profile_by_qname[ev.qname]
+            section = profile_row.statement_section or "Statement of Profit and Loss"
+            is_dup = False
+            
+            identity = derive_identity_from_evidence(ev, statement_section=section, include_ordinal=False)
+            iid = identity.identity_id
+            ev_by_iid[iid] = ev
+        
+        year_ev_index[s.financial_year] = ev_by_iid
+
+    # Sort deterministically by profile order
+    sorted_iids = sorted(
+        identity_map.keys(),
+        key=lambda iid: (
+            order_map[iid][0] or "",
+            order_map[iid][1],
             iid,
         )
     )
 
     line_items = []
     sections_list = []
+
     for iid in sorted_iids:
         identity = identity_map[iid]
         section = identity.statement_section
@@ -152,7 +177,7 @@ def assemble_statement_panel(snapshots: list[HistoricalFilingSnapshot]) -> State
         obs_dict = {}
         for s in snapshots:
             fy = s.financial_year
-            if s.status == "UNAVAILABLE" or not s.presentation:
+            if s.status == "UNAVAILABLE":
                 obs_dict[fy] = Observation(
                     identity_id=iid,
                     financial_year=fy,
@@ -169,7 +194,11 @@ def assemble_statement_panel(snapshots: list[HistoricalFilingSnapshot]) -> State
                 )
                 continue
 
-            ev = year_ev_index[fy].get(iid)
+            # Find the evidence for this identity in this snapshot
+            ev = None
+            if fy in year_ev_index:
+                ev = year_ev_index[fy].get(iid)
+
             if ev:
                 obs_dict[fy] = Observation(
                     identity_id=iid,
@@ -201,15 +230,16 @@ def assemble_statement_panel(snapshots: list[HistoricalFilingSnapshot]) -> State
                     dimensions=identity.dimensions,
                 )
 
-        line_items.append(
-            StatementLineItem(
-                statement_section=section,
-                label=label_map[iid],
-                source_concept_qname=identity.concept_qname,
-                identity_id=iid,
-                observations=obs_dict,
+            line_items.append(
+                StatementLineItem(
+                    statement_section=section,
+                    label=label_map[iid],
+                    source_concept_qname=identity.concept_qname,
+                    identity_id=iid,
+                    identity=identity,
+                    observations=obs_dict,
+                )
             )
-        )
 
     return StatementPanel(
         symbol=symbol,
@@ -218,14 +248,34 @@ def assemble_statement_panel(snapshots: list[HistoricalFilingSnapshot]) -> State
         years=financial_years,
         sections=tuple(sections_list),
         line_items=line_items,
+        snapshot_metadata=tuple(
+            {
+                "financial_year": s.financial_year,
+                "period_end": s.period_end.isoformat(),
+                "filing_id": s.filing_id,
+                "symbol": s.symbol,
+                "company_name": s.company_name,
+                "basis": s.basis,
+                "audit_status": s.audit_status,
+                "submission_type": s.submission_type,
+                "xbrl_url": s.xbrl_url,
+                "xbrl_sha256": s.xbrl_sha256,
+                "status": s.status,
+                "evidence_count": len(s.evidence),
+                "presentation_item_count": len(s.presentation.items) if s.presentation else 0,
+                "presentation_link_count": len(s.presentation_links),
+                "warnings": list(s.warnings),
+            }
+            for s in sorted(snapshots, key=lambda x: x.financial_year)
+        ),
     )
 
 
 class _DecimalEncoder(json.JSONEncoder):
-    def default(self, obj: Any) -> Any:
-        if isinstance(obj, Decimal):
-            return str(obj)
-        return super().default(obj)
+    def default(self, o: Any) -> Any:
+        if isinstance(o, Decimal):
+            return str(o)
+        return super().default(o)
 
 
 def panel_to_json(panel: StatementPanel) -> str:
@@ -234,7 +284,7 @@ def panel_to_json(panel: StatementPanel) -> str:
             "identity_id": o.identity_id,
             "financial_year": o.financial_year,
             "filing_id": o.filing_id,
-            "value": o.value,
+            "value": str(o.value) if o.value is not None else None,
             "raw_value": o.raw_value,
             "status": o.status,
             "unit": o.unit,
@@ -261,50 +311,93 @@ def panel_to_json(panel: StatementPanel) -> str:
             }
             for li in panel.line_items
         ],
+        "snapshot_metadata": [dict(m) for m in panel.snapshot_metadata],
     }
     return json.dumps(out, cls=_DecimalEncoder, indent=2, ensure_ascii=False)
 
 
+_CSV_COLUMNS: list[str] = [
+    "identity_id",
+    "statement_section",
+    "local_name",
+    "concept_qname",
+    "namespace_uri",
+    "unit_measure",
+    "context_signature",
+    "dimensions",
+    "label",
+    "financial_year",
+    "status",
+    "value",
+    "raw_value",
+    "unit",
+    "period_class",
+    "source_ordinal",
+    "evidence_id",
+    "xbrl_sha256",
+    "filing_id",
+]
+
+
 def panel_to_csv(panel: StatementPanel) -> str:
-    output = io.StringIO()
-    writer = csv.writer(output)
-
-    header = ["statement_section", "label", "source_concept_qname", "identity_id"]
-    for y in panel.years:
-        header.extend([f"FY{y}_status", f"FY{y}_value", f"FY{y}_raw_value", f"FY{y}_evidence_id"])
-    writer.writerow(header)
-
-    for li in panel.line_items:
-        row = [
-            li.statement_section or "",
-            li.label or "",
-            li.source_concept_qname,
-            li.identity_id,
-        ]
-        for y in panel.years:
-            obs = li.observations[y]
-            row.append(obs.status)
-            row.append(str(obs.value) if obs.value is not None else "")
-            row.append(obs.raw_value or "")
-            row.append(obs.evidence_id or "")
-        writer.writerow(row)
-
-    return output.getvalue()
+    """Deterministic tabular projection of the panel.
+    
+    Nested structures are serialized as JSON-encoded strings within a single
+    cell (dimensions) or pipe-delimited lists (unit measures). No information
+    is silently discarded; empty fields become empty strings.
+    """
+    buf = io.StringIO()
+    writer = csv.writer(buf, lineterminator="\n")
+    writer.writerow(_CSV_COLUMNS)
+    for item in panel.line_items:
+        identity = item.identity
+        obs = item.observations
+        for fy in panel.years:
+            obs = item.observations.get(fy)
+            if obs is None:
+                continue
+            row = [
+                identity.identity_id,
+                identity.statement_section or "",
+                identity.local_name,
+                identity.concept_qname,
+                identity.namespace_uri,
+                identity.unit_measure or "",
+                identity.context_signature or "",
+                json.dumps([list(d) for d in identity.dimensions], sort_keys=True, ensure_ascii=False),
+                item.label or "",
+                str(fy),
+                obs.status,
+                str(obs.value) if obs.value is not None else "",
+                obs.raw_value or "",
+                obs.unit or "",
+                obs.period_class or "",
+                str(obs.source_ordinal) if obs.source_ordinal is not None else "",
+                obs.evidence_id or "",
+                obs.xbrl_sha256 or "",
+                obs.filing_id or "",
+            ]
+            writer.writerow(row)
+    return buf.getvalue()
 
 
 def panel_to_report(panel: StatementPanel) -> str:
+    """Human-readable markdown report of the panel."""
     lines = []
     lines.append(f"# Financial Statement Panel: {panel.symbol}")
     lines.append(f"**Basis:** {panel.basis} | **Audit Status:** {panel.audit_status}")
     lines.append("")
-
+    lines.append("DISCLAIMER: Values are raw XBRL facts. No canonical financial mapping has been applied.")
+    lines.append("Concept names are observed local names, not financial labels.")
+    lines.append("")
+    
     years_header = " | ".join(f"FY{y}" for y in panel.years)
     sep_header = "|".join("---" for _ in panel.years)
 
     for section in panel.sections:
         lines.append(f"## {section}")
         lines.append(f"| Label | Concept | {years_header} |")
-        lines.append(f"|---|---|{sep_header}|")
+        lines.append(f"|---|---|{'|'.join(['---'] * len(panel.years))}|")
 
         section_items = [li for li in panel.line_items if li.statement_section == section]
         for li in section_items:

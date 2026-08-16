@@ -7,7 +7,7 @@
     "basis": "consolidated",
     "taxonomy": "in-capmkt-ent-2026-01-31",
     "namespace": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
-    "description": "Manually curated presentation profile mapping TCS Consolidated P&L HTML rows to XBRL concepts from in-capmkt taxonomy"
+    "description": "Manually curated presentation profile mapping TCS Consolidated P&L HTML rows to XBRL concepts from in-capmkt taxonomy. Only full_financial_year period class included."
   },
   "rows": [
     {
@@ -15,7 +15,7 @@
       "label": "Income",
       "statement_section": "Statement of Profit and Loss",
       "concept_qnames": [],
-      "context_class": "quarter",
+      "context_class": "full_financial_year",
       "is_section_header": true,
       "is_subtotal": false,
       "is_total": false
@@ -24,8 +24,10 @@
       "order": 2,
       "label": "Revenue from operations",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}RevenueFromOperations"],
-      "context_class": "quarter",
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}RevenueFromOperations"
+      ],
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
@@ -34,8 +36,10 @@
       "order": 3,
       "label": "Other income",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherIncome"],
-      "context_class": "quarter",
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherIncome"
+      ],
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
@@ -45,7 +49,7 @@
       "label": "Total income",
       "statement_section": "Statement of Profit and Loss",
       "concept_qnames": [],
-      "context_class": "quarter",
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": true,
       "is_total": false
@@ -55,7 +59,7 @@
       "label": "Expenses",
       "statement_section": "Statement of Profit and Loss",
       "concept_qnames": [],
-      "context_class": "quarter",
+      "context_class": "full_financial_year",
       "is_section_header": true,
       "is_subtotal": false,
       "is_total": false
@@ -64,8 +68,10 @@
       "order": 6,
       "label": "Cost of materials consumed",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CostOfMaterialsConsumed"],
-      "context_class": "quarter",
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CostOfMaterialsConsumed"
+      ],
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
@@ -74,8 +80,10 @@
       "order": 7,
       "label": "Purchases of stock-in-trade",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchasesOfStockInTrade"],
-      "context_class": "quarter",
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchasesOfStockInTrade"
+      ],
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
@@ -84,8 +92,10 @@
       "order": 8,
       "label": "Changes in inventories of finished goods, work-in-progress and stock-in-trade",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade"],
-      "context_class": "quarter",
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade"
+      ],
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
@@ -94,8 +104,10 @@
       "order": 9,
       "label": "Employee benefit expense",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EmployeeBenefitExpense"],
-      "context_class": "quarter",
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EmployeeBenefitExpense"
+      ],
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
@@ -104,17 +116,9 @@
       "order": 10,
       "label": "Finance costs",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}FinanceCosts"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 10,
-      "label": "Finance costs",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}FinanceCosts"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}FinanceCosts"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -124,17 +128,9 @@
       "order": 11,
       "label": "Depreciation, depletion and amortisation expense",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 11,
-      "label": "Depreciation, depletion and amortisation expense",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -145,7 +141,7 @@
       "label": "Other Expenses",
       "statement_section": "Statement of Profit and Loss",
       "concept_qnames": [],
-      "context_class": "quarter",
+      "context_class": "full_financial_year",
       "is_section_header": true,
       "is_subtotal": false,
       "is_total": false
@@ -154,8 +150,10 @@
       "order": 13,
       "label": "Cost of equipment and software licences",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CostOfEquipmentAndSoftwareLicences"],
-      "context_class": "quarter",
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CostOfEquipmentAndSoftwareLicences"
+      ],
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
@@ -164,17 +162,9 @@
       "order": 14,
       "label": "Other expenses",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 14,
-      "label": "Other expenses",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -185,7 +175,7 @@
       "label": "Total other expenses",
       "statement_section": "Statement of Profit and Loss",
       "concept_qnames": [],
-      "context_class": "quarter",
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": true,
       "is_total": false
@@ -194,17 +184,9 @@
       "order": 16,
       "label": "Total expenses",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Expenses"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": true,
-      "is_total": false
-    },
-    {
-      "order": 16,
-      "label": "Total expenses",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Expenses"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Expenses"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": true,
@@ -214,17 +196,9 @@
       "order": 17,
       "label": "Total profit before exceptional items and tax",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeExceptionalItemsAndTax"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": true,
-      "is_total": false
-    },
-    {
-      "order": 17,
-      "label": "Total profit before exceptional items and tax",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeExceptionalItemsAndTax"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeExceptionalItemsAndTax"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": true,
@@ -234,17 +208,9 @@
       "order": 18,
       "label": "Exceptional items",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ExceptionalItemsBeforeTax"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 18,
-      "label": "Exceptional items",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ExceptionalItemsBeforeTax"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ExceptionalItemsBeforeTax"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -254,17 +220,9 @@
       "order": 19,
       "label": "Total profit before tax",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": true,
-      "is_total": false
-    },
-    {
-      "order": 19,
-      "label": "Total profit before tax",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": true,
@@ -274,17 +232,9 @@
       "order": 20,
       "label": "Current tax",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTax"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 20,
-      "label": "Current tax",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTax"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTax"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -294,17 +244,9 @@
       "order": 21,
       "label": "Deferred tax",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTax"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 21,
-      "label": "Deferred tax",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTax"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTax"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -314,17 +256,9 @@
       "order": 22,
       "label": "Total tax expenses",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpense"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": true,
-      "is_total": false
-    },
-    {
-      "order": 22,
-      "label": "Total tax expenses",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpense"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpense"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": true,
@@ -334,17 +268,9 @@
       "order": 23,
       "label": "Net movement in regulatory deferral account balances related to profit or loss and the related deferred tax movement",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 23,
-      "label": "Net movement in regulatory deferral account balances related to profit or loss and the related deferred tax movement",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -354,17 +280,9 @@
       "order": 24,
       "label": "Net Profit Loss for the period from continuing operations",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriodFromContinuingOperations"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": true,
-      "is_total": false
-    },
-    {
-      "order": 24,
-      "label": "Net Profit Loss for the period from continuing operations",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriodFromContinuingOperations"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriodFromContinuingOperations"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": true,
@@ -374,17 +292,9 @@
       "order": 25,
       "label": "Profit (loss) from discontinued operations before tax",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsBeforeTax"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 25,
-      "label": "Profit (loss) from discontinued operations before tax",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsBeforeTax"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsBeforeTax"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -394,17 +304,9 @@
       "order": 26,
       "label": "Tax expense of discontinued operations",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpenseOfDiscontinuedOperations"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 26,
-      "label": "Tax expense of discontinued operations",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpenseOfDiscontinuedOperations"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpenseOfDiscontinuedOperations"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -414,27 +316,9 @@
       "order": 27,
       "label": "Net profit (loss) from discontinued operation after tax",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsAfterTax"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 27,
-      "label": "Share of profit (loss) of associates and joint ventures accounted for using equity method",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 27,
-      "label": "Share of profit (loss) of associates and joint ventures accounted for using equity method",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsAfterTax"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -442,99 +326,59 @@
     },
     {
       "order": 28,
-      "label": "Total profit (loss) for period",
+      "label": "Share of profit (loss) of associates and joint ventures accounted for using equity method",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": true
-    },
-    {
-      "order": 28,
-      "label": "Total profit (loss) for period",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod"
+      ],
       "context_class": "full_financial_year",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": true
-    },
-    {
-      "order": 29,
-      "label": "Other comprehensive income net of taxes",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherComprehensiveIncomeNetOfTaxes"],
-      "context_class": "quarter",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
     },
     {
       "order": 29,
+      "label": "Total profit (loss) for period",
+      "statement_section": "Statement of Profit and Loss",
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod"
+      ],
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": true
+    },
+    {
+      "order": 30,
       "label": "Other comprehensive income net of taxes",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherComprehensiveIncomeNetOfTaxes"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherComprehensiveIncomeNetOfTaxes"
+      ],
       "context_class": "full_financial_year",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 30,
-      "label": "Total Comprehensive Income for the period",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriod"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": true
-    },
-    {
-      "order": 30,
-      "label": "Total Comprehensive Income for the period",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriod"],
-      "context_class": "full_financial_year",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": true
-    },
-    {
-      "order": 31,
-      "label": "Profit or loss, attributable to owners of parent",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToOwnersOfParent"],
-      "context_class": "quarter",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
     },
     {
       "order": 31,
-      "label": "Profit or loss, attributable to owners of parent",
+      "label": "Total Comprehensive Income for the period",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToOwnersOfParent"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriod"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
-      "is_total": false
+      "is_total": true
     },
     {
       "order": 32,
-      "label": "Total profit or loss, attributable to non-controlling interests",
+      "label": "Profit or loss, attributable to owners of parent",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToNonControllingInterests"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 32,
-      "label": "Total profit or loss, attributable to non-controlling interests",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToNonControllingInterests"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToOwnersOfParent"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -542,19 +386,11 @@
     },
     {
       "order": 33,
-      "label": "Comprehensive income for the period attributable to owners of parent",
+      "label": "Total profit or loss, attributable to non-controlling interests",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 33,
-      "label": "Comprehensive income for the period attributable to owners of parent",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToNonControllingInterests"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -562,19 +398,11 @@
     },
     {
       "order": 34,
-      "label": "Total comprehensive income for the period attributable to owners of parent non-controlling interests",
+      "label": "Comprehensive income for the period attributable to owners of parent",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 34,
-      "label": "Total comprehensive income for the period attributable to owners of parent non-controlling interests",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -582,19 +410,11 @@
     },
     {
       "order": 35,
-      "label": "Basic earnings (loss) per share from continuing operations",
+      "label": "Total comprehensive income for the period attributable to owners of parent non-controlling interests",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BasicEarningsLossPerShareFromContinuingOperations"],
-      "context_class": "quarter",
-      "is_section_header": false,
-      "is_subtotal": false,
-      "is_total": false
-    },
-    {
-      "order": 35,
-      "label": "Basic earnings (loss) per share from continuing operations",
-      "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BasicEarningsLossPerShareFromContinuingOperations"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
@@ -602,19 +422,23 @@
     },
     {
       "order": 36,
-      "label": "Diluted earnings (loss) per share from continuing operations",
+      "label": "Basic earnings (loss) per share from continuing operations",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DilutedEarningsLossPerShareFromContinuingOperations"],
-      "context_class": "quarter",
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BasicEarningsLossPerShareFromContinuingOperations"
+      ],
+      "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false
     },
     {
-      "order": 36,
+      "order": 37,
       "label": "Diluted earnings (loss) per share from continuing operations",
       "statement_section": "Statement of Profit and Loss",
-      "concept_qnames": ["{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DilutedEarningsLossPerShareFromContinuingOperations"],
+      "concept_qnames": [
+        "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DilutedEarningsLossPerShareFromContinuingOperations"
+      ],
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
