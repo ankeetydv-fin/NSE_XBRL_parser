@@ -1,0 +1,2950 @@
+{
+  "audit_status": "audited",
+  "basis": "consolidated",
+  "financial_years": [
+    2025,
+    2026
+  ],
+  "line_item_count": 66,
+  "line_items": [
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}RevenueFromOperations",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "f2c7dc39ba3b4635847ef918caa8f7c3297245b82266dd3260416975bb06c38f",
+        "local_name": "RevenueFromOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "f2c7dc39ba3b4635847ef918caa8f7c3297245b82266dd3260416975bb06c38f",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "df64e578acc688d5",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "f2c7dc39ba3b4635847ef918caa8f7c3297245b82266dd3260416975bb06c38f",
+          "period_class": "quarter",
+          "raw_value": "706980000000",
+          "source_ordinal": 27,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "706980000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherIncome",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "0c95c9a56366144368da8f42241bb721afb94180d7602e117d176149602b16ad",
+        "local_name": "OtherIncome",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "0c95c9a56366144368da8f42241bb721afb94180d7602e117d176149602b16ad",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "907aca46f9076caa",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "0c95c9a56366144368da8f42241bb721afb94180d7602e117d176149602b16ad",
+          "period_class": "quarter",
+          "raw_value": "7570000000",
+          "source_ordinal": 28,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "7570000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CostOfMaterialsConsumed",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "fe79fb68e7e2618b984987fdd743ae8fd7b1fa957cd5ffbe8b98b9d2f7464867",
+        "local_name": "CostOfMaterialsConsumed",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "fe79fb68e7e2618b984987fdd743ae8fd7b1fa957cd5ffbe8b98b9d2f7464867",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "9abdc5a2edd49bd4",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "fe79fb68e7e2618b984987fdd743ae8fd7b1fa957cd5ffbe8b98b9d2f7464867",
+          "period_class": "quarter",
+          "raw_value": "0",
+          "source_ordinal": 30,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchasesOfStockInTrade",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "5f4784bcc26e294d57372978fc89ff389de0633e97f8ef1a057581e731684c45",
+        "local_name": "PurchasesOfStockInTrade",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "5f4784bcc26e294d57372978fc89ff389de0633e97f8ef1a057581e731684c45",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "7bf9612a7234854c",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "5f4784bcc26e294d57372978fc89ff389de0633e97f8ef1a057581e731684c45",
+          "period_class": "quarter",
+          "raw_value": "0",
+          "source_ordinal": 31,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "8e561994e9d9ebffb7f3bdb3227c760e8c382534915e9f84667130fa852e5985",
+        "local_name": "ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "8e561994e9d9ebffb7f3bdb3227c760e8c382534915e9f84667130fa852e5985",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "c6bd35a665cb9c20",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "8e561994e9d9ebffb7f3bdb3227c760e8c382534915e9f84667130fa852e5985",
+          "period_class": "quarter",
+          "raw_value": "0",
+          "source_ordinal": 32,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EmployeeBenefitExpense",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "f8081a93b0dd169514e80444f4389d233d2aab65d7cf72fc81630a24ff5c5b67",
+        "local_name": "EmployeeBenefitExpense",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "f8081a93b0dd169514e80444f4389d233d2aab65d7cf72fc81630a24ff5c5b67",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "a8dad94bf7116635",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "f8081a93b0dd169514e80444f4389d233d2aab65d7cf72fc81630a24ff5c5b67",
+          "period_class": "quarter",
+          "raw_value": "401430000000",
+          "source_ordinal": 33,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "401430000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}FinanceCosts",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "e28752468ccf8709c2db3cf5f3930b535d2341be6e8338e6ef88221164ebb0fd",
+        "local_name": "FinanceCosts",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "e28752468ccf8709c2db3cf5f3930b535d2341be6e8338e6ef88221164ebb0fd",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "a885d704454141a8",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "e28752468ccf8709c2db3cf5f3930b535d2341be6e8338e6ef88221164ebb0fd",
+          "period_class": "quarter",
+          "raw_value": "2650000000",
+          "source_ordinal": 34,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "2650000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "61ca81723a395badec04c6ca7d78718c90a632968fe639163cd770d8a5158651",
+        "local_name": "DepreciationDepletionAndAmortisationExpense",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "61ca81723a395badec04c6ca7d78718c90a632968fe639163cd770d8a5158651",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "795237d616ba8275",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "61ca81723a395badec04c6ca7d78718c90a632968fe639163cd770d8a5158651",
+          "period_class": "quarter",
+          "raw_value": "14060000000",
+          "source_ordinal": 35,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "14060000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "0419b7a16138127d97a7050f42964dd7de199749885948ff22609152687b735e",
+        "local_name": "OtherExpenses",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "0419b7a16138127d97a7050f42964dd7de199749885948ff22609152687b735e",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "5a76e0fe140a5562",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "0419b7a16138127d97a7050f42964dd7de199749885948ff22609152687b735e",
+          "period_class": "quarter",
+          "raw_value": "112790000000",
+          "source_ordinal": 36,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "112790000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Expenses",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "82f93cb8dfd8783276092d25f903c8b202c0616a1901218c5f5683d4cbbd2789",
+        "local_name": "Expenses",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "82f93cb8dfd8783276092d25f903c8b202c0616a1901218c5f5683d4cbbd2789",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "291b97c19ab20655",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "82f93cb8dfd8783276092d25f903c8b202c0616a1901218c5f5683d4cbbd2789",
+          "period_class": "quarter",
+          "raw_value": "530930000000",
+          "source_ordinal": 37,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "530930000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeExceptionalItemsAndTax",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "58819776fdc90d8c248dd8516a25cec5b1644930b670b5258308b30e8ae9cd79",
+        "local_name": "ProfitBeforeExceptionalItemsAndTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "58819776fdc90d8c248dd8516a25cec5b1644930b670b5258308b30e8ae9cd79",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "68a2532e34a1724d",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "58819776fdc90d8c248dd8516a25cec5b1644930b670b5258308b30e8ae9cd79",
+          "period_class": "quarter",
+          "raw_value": "183620000000",
+          "source_ordinal": 38,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "183620000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ExceptionalItemsBeforeTax",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "d5ae3f91106e43e4a112b7b7558d5299c7651acff77dc9aabc6ab642bc8e240d",
+        "local_name": "ExceptionalItemsBeforeTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "d5ae3f91106e43e4a112b7b7558d5299c7651acff77dc9aabc6ab642bc8e240d",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "1658a62dd04bdc41",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "d5ae3f91106e43e4a112b7b7558d5299c7651acff77dc9aabc6ab642bc8e240d",
+          "period_class": "quarter",
+          "raw_value": "0",
+          "source_ordinal": 39,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "9ce245f22da853bbe12af7a99136ebdf3e61ed6d95d4ab77958f8a8de1db7d1f",
+        "local_name": "ProfitBeforeTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "9ce245f22da853bbe12af7a99136ebdf3e61ed6d95d4ab77958f8a8de1db7d1f",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "5dc0100a9432943f",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "9ce245f22da853bbe12af7a99136ebdf3e61ed6d95d4ab77958f8a8de1db7d1f",
+          "period_class": "quarter",
+          "raw_value": "183620000000",
+          "source_ordinal": 40,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "183620000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTax",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "ddf5872c9f6119ce430ad123752252048de55bee0f829cfb25dbfb47fe9c3870",
+        "local_name": "CurrentTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "ddf5872c9f6119ce430ad123752252048de55bee0f829cfb25dbfb47fe9c3870",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "2e5bc3280e870ee8",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "ddf5872c9f6119ce430ad123752252048de55bee0f829cfb25dbfb47fe9c3870",
+          "period_class": "quarter",
+          "raw_value": "48320000000",
+          "source_ordinal": 41,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "48320000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTax",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "ae90c25f13a3fa2ee76a3da3eb095039759322077fc57f139fb228413ae39534",
+        "local_name": "DeferredTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "ae90c25f13a3fa2ee76a3da3eb095039759322077fc57f139fb228413ae39534",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "e643918fc2d9664b",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "ae90c25f13a3fa2ee76a3da3eb095039759322077fc57f139fb228413ae39534",
+          "period_class": "quarter",
+          "raw_value": "-2540000000",
+          "source_ordinal": 42,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "-2540000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpense",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "96527e08b2057e9237bb28fecbf5512e71707a52b2db0d4c3a36b16136a97554",
+        "local_name": "TaxExpense",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "96527e08b2057e9237bb28fecbf5512e71707a52b2db0d4c3a36b16136a97554",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "cfc7d701fd208c7e",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "96527e08b2057e9237bb28fecbf5512e71707a52b2db0d4c3a36b16136a97554",
+          "period_class": "quarter",
+          "raw_value": "45780000000",
+          "source_ordinal": 43,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "45780000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "5166a47c348678358226bf173b13075bd24b5d6f8ac51e7c6373d58dca0753da",
+        "local_name": "NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "5166a47c348678358226bf173b13075bd24b5d6f8ac51e7c6373d58dca0753da",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "10fe1294c12513cf",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "5166a47c348678358226bf173b13075bd24b5d6f8ac51e7c6373d58dca0753da",
+          "period_class": "quarter",
+          "raw_value": "0",
+          "source_ordinal": 44,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriodFromContinuingOperations",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "27f96bf5b3284c04fdcb8701e821cce7560a481196845c7f82cba0647a648970",
+        "local_name": "ProfitLossForPeriodFromContinuingOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "27f96bf5b3284c04fdcb8701e821cce7560a481196845c7f82cba0647a648970",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "94e309ecf52c9cd3",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "27f96bf5b3284c04fdcb8701e821cce7560a481196845c7f82cba0647a648970",
+          "period_class": "quarter",
+          "raw_value": "137840000000",
+          "source_ordinal": 45,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "137840000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsBeforeTax",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "2c2b8ba34eb8fe7a0b6ebaca9e31ff6c0a2817a704a67a183990e75f1ef8ee1b",
+        "local_name": "ProfitLossFromDiscontinuedOperationsBeforeTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "2c2b8ba34eb8fe7a0b6ebaca9e31ff6c0a2817a704a67a183990e75f1ef8ee1b",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "72f5afc0e3a7a95a",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "2c2b8ba34eb8fe7a0b6ebaca9e31ff6c0a2817a704a67a183990e75f1ef8ee1b",
+          "period_class": "quarter",
+          "raw_value": "0",
+          "source_ordinal": 46,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpenseOfDiscontinuedOperations",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "16dd69bc4f08f2f9dceccc84a1eb97be91eea906d01516a21af3a8771981e66b",
+        "local_name": "TaxExpenseOfDiscontinuedOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "16dd69bc4f08f2f9dceccc84a1eb97be91eea906d01516a21af3a8771981e66b",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "c5bc7a98876f9cbf",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "16dd69bc4f08f2f9dceccc84a1eb97be91eea906d01516a21af3a8771981e66b",
+          "period_class": "quarter",
+          "raw_value": "0",
+          "source_ordinal": 47,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsAfterTax",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "3ccdd08a75f47a2b998e47fa2c70f15e90999ddbeba9e685c6ca590f9031aaba",
+        "local_name": "ProfitLossFromDiscontinuedOperationsAfterTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "3ccdd08a75f47a2b998e47fa2c70f15e90999ddbeba9e685c6ca590f9031aaba",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "e488afb0c8fbbfbb",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "3ccdd08a75f47a2b998e47fa2c70f15e90999ddbeba9e685c6ca590f9031aaba",
+          "period_class": "quarter",
+          "raw_value": "0",
+          "source_ordinal": 48,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "01d83fa47618100564f1b397c9a89911b77598dd168d7ff50db0a4675cea0fa5",
+        "local_name": "ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "01d83fa47618100564f1b397c9a89911b77598dd168d7ff50db0a4675cea0fa5",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "78aaf05e59ad4883",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "01d83fa47618100564f1b397c9a89911b77598dd168d7ff50db0a4675cea0fa5",
+          "period_class": "quarter",
+          "raw_value": "0",
+          "source_ordinal": 49,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "bf92ad2bb99e02caaa91c30761b459fa081f163318a0279dd9f44e5ab1d0d933",
+        "local_name": "ProfitLossForPeriod",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "bf92ad2bb99e02caaa91c30761b459fa081f163318a0279dd9f44e5ab1d0d933",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "688171a6d833b3c9",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "bf92ad2bb99e02caaa91c30761b459fa081f163318a0279dd9f44e5ab1d0d933",
+          "period_class": "quarter",
+          "raw_value": "137840000000",
+          "source_ordinal": 50,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "137840000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherComprehensiveIncomeNetOfTaxes",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "8c7180bb2aba2b2b22288069252963ca6a1f7793966d15180dcc264108941259",
+        "local_name": "OtherComprehensiveIncomeNetOfTaxes",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "8c7180bb2aba2b2b22288069252963ca6a1f7793966d15180dcc264108941259",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "126a2ffb710e9843",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "8c7180bb2aba2b2b22288069252963ca6a1f7793966d15180dcc264108941259",
+          "period_class": "quarter",
+          "raw_value": "6610000000",
+          "source_ordinal": 51,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "6610000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriod",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "1ff3045e89bc0baa75d5349a4b3c6866e1856b99b636d651a341a4ffde409311",
+        "local_name": "ComprehensiveIncomeForThePeriod",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "1ff3045e89bc0baa75d5349a4b3c6866e1856b99b636d651a341a4ffde409311",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "eb806b41b2519d48",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "1ff3045e89bc0baa75d5349a4b3c6866e1856b99b636d651a341a4ffde409311",
+          "period_class": "quarter",
+          "raw_value": "144450000000",
+          "source_ordinal": 52,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "144450000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToOwnersOfParent",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "583e0b0bb9306fd85f95581d828b0b5250af3db978ba4ddda93bce504420bb29",
+        "local_name": "ProfitOrLossAttributableToOwnersOfParent",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "583e0b0bb9306fd85f95581d828b0b5250af3db978ba4ddda93bce504420bb29",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "a1cd3c22d17f2b01",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "583e0b0bb9306fd85f95581d828b0b5250af3db978ba4ddda93bce504420bb29",
+          "period_class": "quarter",
+          "raw_value": "137180000000",
+          "source_ordinal": 53,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "137180000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToNonControllingInterests",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "791b2f15a71f6de73762c72f16adcebc94113c90b828f213e64cf4a051340b80",
+        "local_name": "ProfitOrLossAttributableToNonControllingInterests",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "791b2f15a71f6de73762c72f16adcebc94113c90b828f213e64cf4a051340b80",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "5bd46b05b500cae2",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "791b2f15a71f6de73762c72f16adcebc94113c90b828f213e64cf4a051340b80",
+          "period_class": "quarter",
+          "raw_value": "660000000",
+          "source_ordinal": 54,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "660000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "f53d251ca5e9f705cd031a1fe9ff83c62ed0b5206497e3218029bc3374527ad0",
+        "local_name": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "f53d251ca5e9f705cd031a1fe9ff83c62ed0b5206497e3218029bc3374527ad0",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "1644261db4e2dd6c",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "f53d251ca5e9f705cd031a1fe9ff83c62ed0b5206497e3218029bc3374527ad0",
+          "period_class": "quarter",
+          "raw_value": "143540000000",
+          "source_ordinal": 55,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "143540000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "1e7f6a51c914781836663ec6b5bf1ea8de252970a3fce138d7e4dd639ccbc096",
+        "local_name": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "1e7f6a51c914781836663ec6b5bf1ea8de252970a3fce138d7e4dd639ccbc096",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "f5608091b5372ce2",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "1e7f6a51c914781836663ec6b5bf1ea8de252970a3fce138d7e4dd639ccbc096",
+          "period_class": "quarter",
+          "raw_value": "910000000",
+          "source_ordinal": 56,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "910000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BasicEarningsLossPerShareFromContinuingOperations",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "f502a09da227a84b668b44ed112905b5045171f642323524a7d32214e3272d13",
+        "local_name": "BasicEarningsLossPerShareFromContinuingOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "f502a09da227a84b668b44ed112905b5045171f642323524a7d32214e3272d13",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "057f48e20f1a9c5a",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "f502a09da227a84b668b44ed112905b5045171f642323524a7d32214e3272d13",
+          "period_class": "quarter",
+          "raw_value": "37.92",
+          "source_ordinal": 59,
+          "status": "OBSERVED",
+          "unit": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares",
+          "value": "37.92",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DilutedEarningsLossPerShareFromContinuingOperations",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "a0c82b98cf35ca21b104931806cb3be219448a61935df1b75835799e58e8d8c6",
+        "local_name": "DilutedEarningsLossPerShareFromContinuingOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "a0c82b98cf35ca21b104931806cb3be219448a61935df1b75835799e58e8d8c6",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "b4ba8aa26eecd7c2",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "a0c82b98cf35ca21b104931806cb3be219448a61935df1b75835799e58e8d8c6",
+          "period_class": "quarter",
+          "raw_value": "37.92",
+          "source_ordinal": 60,
+          "status": "OBSERVED",
+          "unit": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares",
+          "value": "37.92",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}RevenueFromOperations",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "4c5306d70c8a7885e0fe42e057c9ea7f8daf50871178c26d93315bd9004f43f3",
+        "local_name": "RevenueFromOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "4c5306d70c8a7885e0fe42e057c9ea7f8daf50871178c26d93315bd9004f43f3",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "1ca922c6444a74aa",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "4c5306d70c8a7885e0fe42e057c9ea7f8daf50871178c26d93315bd9004f43f3",
+          "period_class": "full_financial_year",
+          "raw_value": "2670210000000",
+          "source_ordinal": 72,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "2670210000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherIncome",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "c45df53f42a77cdef18f6fec85ae6041fb1c3839a951815f4a6fc3b7c17526ed",
+        "local_name": "OtherIncome",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "c45df53f42a77cdef18f6fec85ae6041fb1c3839a951815f4a6fc3b7c17526ed",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "4d9f96f752988460",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "c45df53f42a77cdef18f6fec85ae6041fb1c3839a951815f4a6fc3b7c17526ed",
+          "period_class": "full_financial_year",
+          "raw_value": "44020000000",
+          "source_ordinal": 73,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "44020000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CostOfMaterialsConsumed",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "8995a1338de4e1c9724f900fdc075daec25885ae51797c9c5b92ee030749dceb",
+        "local_name": "CostOfMaterialsConsumed",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "8995a1338de4e1c9724f900fdc075daec25885ae51797c9c5b92ee030749dceb",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "5cea6e389f46208f",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "8995a1338de4e1c9724f900fdc075daec25885ae51797c9c5b92ee030749dceb",
+          "period_class": "full_financial_year",
+          "raw_value": "0",
+          "source_ordinal": 75,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchasesOfStockInTrade",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "671f02d4386785dd65b2766d9959f0c4294b69f0ce07320431610dcb88ea1da5",
+        "local_name": "PurchasesOfStockInTrade",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "671f02d4386785dd65b2766d9959f0c4294b69f0ce07320431610dcb88ea1da5",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "c21966bedd98b513",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "671f02d4386785dd65b2766d9959f0c4294b69f0ce07320431610dcb88ea1da5",
+          "period_class": "full_financial_year",
+          "raw_value": "0",
+          "source_ordinal": 76,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "92f8188c1b4a7a9d6d8fcd794d5c06b216d1ee8e33b7b987e02de4bad08493da",
+        "local_name": "ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "92f8188c1b4a7a9d6d8fcd794d5c06b216d1ee8e33b7b987e02de4bad08493da",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "ea84e3bd360de42e",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "92f8188c1b4a7a9d6d8fcd794d5c06b216d1ee8e33b7b987e02de4bad08493da",
+          "period_class": "full_financial_year",
+          "raw_value": "0",
+          "source_ordinal": 77,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EmployeeBenefitExpense",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "c7de340684eb90180404b95527830fe85ec317e8635bab217b1a71b1077632aa",
+        "local_name": "EmployeeBenefitExpense",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "c7de340684eb90180404b95527830fe85ec317e8635bab217b1a71b1077632aa",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "6c9e99bf5932b006",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "c7de340684eb90180404b95527830fe85ec317e8635bab217b1a71b1077632aa",
+          "period_class": "full_financial_year",
+          "raw_value": "1549940000000",
+          "source_ordinal": 78,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "1549940000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}FinanceCosts",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "10222f6ffabaf79db944eca67726871c88f2fd090ce0e53ac3013a474cc0f38c",
+        "local_name": "FinanceCosts",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "10222f6ffabaf79db944eca67726871c88f2fd090ce0e53ac3013a474cc0f38c",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "10bd0377e905154f",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "10222f6ffabaf79db944eca67726871c88f2fd090ce0e53ac3013a474cc0f38c",
+          "period_class": "full_financial_year",
+          "raw_value": "12270000000",
+          "source_ordinal": 79,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "12270000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "f0d9cc89daf680cb158e2c571bce0237297cdb63a0dc5086cf21039987b2cb1f",
+        "local_name": "DepreciationDepletionAndAmortisationExpense",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "f0d9cc89daf680cb158e2c571bce0237297cdb63a0dc5086cf21039987b2cb1f",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "81ad4a4e72331964",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "f0d9cc89daf680cb158e2c571bce0237297cdb63a0dc5086cf21039987b2cb1f",
+          "period_class": "full_financial_year",
+          "raw_value": "55600000000",
+          "source_ordinal": 80,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "55600000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "7eb6e211793193154dff26684c598088b7f6f2dc16be76211afffd5adc8fad10",
+        "local_name": "OtherExpenses",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "7eb6e211793193154dff26684c598088b7f6f2dc16be76211afffd5adc8fad10",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "3bdd076f14a87a21",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "7eb6e211793193154dff26684c598088b7f6f2dc16be76211afffd5adc8fad10",
+          "period_class": "full_financial_year",
+          "raw_value": "396290000000",
+          "source_ordinal": 81,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "396290000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Expenses",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "acbab3b545f2548c6721c8702cf0e5f8b111b5edf53699595f0ef271099b0e3f",
+        "local_name": "Expenses",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "acbab3b545f2548c6721c8702cf0e5f8b111b5edf53699595f0ef271099b0e3f",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "7798e721e1af4861",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "acbab3b545f2548c6721c8702cf0e5f8b111b5edf53699595f0ef271099b0e3f",
+          "period_class": "full_financial_year",
+          "raw_value": "2014100000000",
+          "source_ordinal": 82,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "2014100000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeExceptionalItemsAndTax",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "6ee29b5e40345936501c6a540332e0017f17a018d0365857e738ffd27f1eb746",
+        "local_name": "ProfitBeforeExceptionalItemsAndTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "6ee29b5e40345936501c6a540332e0017f17a018d0365857e738ffd27f1eb746",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "2e6ee17bce903565",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "6ee29b5e40345936501c6a540332e0017f17a018d0365857e738ffd27f1eb746",
+          "period_class": "full_financial_year",
+          "raw_value": "700130000000",
+          "source_ordinal": 83,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "700130000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ExceptionalItemsBeforeTax",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "cb96b8a94df9421899c2c0620a6a08fff125121773e341536bd79c595d27f909",
+        "local_name": "ExceptionalItemsBeforeTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "cb96b8a94df9421899c2c0620a6a08fff125121773e341536bd79c595d27f909",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "b503f601bb25ed08",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "cb96b8a94df9421899c2c0620a6a08fff125121773e341536bd79c595d27f909",
+          "period_class": "full_financial_year",
+          "raw_value": "-45260000000",
+          "source_ordinal": 84,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "-45260000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "d01aaf7954ff486b4fee27ca5a12c3d1ff0457fcd341e57eab0f2d522c70ddfe",
+        "local_name": "ProfitBeforeTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "d01aaf7954ff486b4fee27ca5a12c3d1ff0457fcd341e57eab0f2d522c70ddfe",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "d4f2cc26a49bda1f",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "d01aaf7954ff486b4fee27ca5a12c3d1ff0457fcd341e57eab0f2d522c70ddfe",
+          "period_class": "full_financial_year",
+          "raw_value": "654870000000",
+          "source_ordinal": 85,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "654870000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTax",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "ac7c0dbcf5fb9a8b0514c0a140f2186db6d7e0da5ac700410683ac8cb1cb0885",
+        "local_name": "CurrentTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "ac7c0dbcf5fb9a8b0514c0a140f2186db6d7e0da5ac700410683ac8cb1cb0885",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "3ad267484f60b318",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "ac7c0dbcf5fb9a8b0514c0a140f2186db6d7e0da5ac700410683ac8cb1cb0885",
+          "period_class": "full_financial_year",
+          "raw_value": "163880000000",
+          "source_ordinal": 86,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "163880000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTax",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "a159d5961c0ad2a53e32be7a15dbad6c18a31dc41ac2d822de3ce77a6a05ca1b",
+        "local_name": "DeferredTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "a159d5961c0ad2a53e32be7a15dbad6c18a31dc41ac2d822de3ce77a6a05ca1b",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "64656df6c0e0aa62",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "a159d5961c0ad2a53e32be7a15dbad6c18a31dc41ac2d822de3ce77a6a05ca1b",
+          "period_class": "full_financial_year",
+          "raw_value": "-3550000000",
+          "source_ordinal": 87,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "-3550000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpense",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "a3fe79e1a811fa1f038f5f2957d115f1179fef074b5e4a46bf6533aeb1a93c3c",
+        "local_name": "TaxExpense",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "a3fe79e1a811fa1f038f5f2957d115f1179fef074b5e4a46bf6533aeb1a93c3c",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "d86aff80af2922f3",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "a3fe79e1a811fa1f038f5f2957d115f1179fef074b5e4a46bf6533aeb1a93c3c",
+          "period_class": "full_financial_year",
+          "raw_value": "160330000000",
+          "source_ordinal": 88,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "160330000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "f03bc0268711d5ff53bc78d61f799379ec841888420b2206f2193d5790f1e8e0",
+        "local_name": "NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "f03bc0268711d5ff53bc78d61f799379ec841888420b2206f2193d5790f1e8e0",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "006e900eaa314ee1",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "f03bc0268711d5ff53bc78d61f799379ec841888420b2206f2193d5790f1e8e0",
+          "period_class": "full_financial_year",
+          "raw_value": "0",
+          "source_ordinal": 89,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriodFromContinuingOperations",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "109d48559cecd4f8b5fcb7b3289aff453d074efffc628a234220190f07f48d16",
+        "local_name": "ProfitLossForPeriodFromContinuingOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "109d48559cecd4f8b5fcb7b3289aff453d074efffc628a234220190f07f48d16",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "908b686f707427aa",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "109d48559cecd4f8b5fcb7b3289aff453d074efffc628a234220190f07f48d16",
+          "period_class": "full_financial_year",
+          "raw_value": "494540000000",
+          "source_ordinal": 90,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "494540000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsBeforeTax",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "18c707fe6dd8e6a78a421535ca30831aa88803552407fc4d3085a868f58845f3",
+        "local_name": "ProfitLossFromDiscontinuedOperationsBeforeTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "18c707fe6dd8e6a78a421535ca30831aa88803552407fc4d3085a868f58845f3",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "60a663cb67fdfdcf",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "18c707fe6dd8e6a78a421535ca30831aa88803552407fc4d3085a868f58845f3",
+          "period_class": "full_financial_year",
+          "raw_value": "0",
+          "source_ordinal": 91,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpenseOfDiscontinuedOperations",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "9c9453589c83a34fab95f68541173aecdda05541dfc73221765d0cdcc50a8b05",
+        "local_name": "TaxExpenseOfDiscontinuedOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "9c9453589c83a34fab95f68541173aecdda05541dfc73221765d0cdcc50a8b05",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "b7b694682ec0d366",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "9c9453589c83a34fab95f68541173aecdda05541dfc73221765d0cdcc50a8b05",
+          "period_class": "full_financial_year",
+          "raw_value": "0",
+          "source_ordinal": 92,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsAfterTax",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "79e47d73b2e4171417636210380788ad1606065d97010e0730a3bb26ffd85384",
+        "local_name": "ProfitLossFromDiscontinuedOperationsAfterTax",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "79e47d73b2e4171417636210380788ad1606065d97010e0730a3bb26ffd85384",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "6ebd22b76e282c37",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "79e47d73b2e4171417636210380788ad1606065d97010e0730a3bb26ffd85384",
+          "period_class": "full_financial_year",
+          "raw_value": "0",
+          "source_ordinal": 93,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "6b5d4d15be38de9e1f9a545f8947cbecc94a2d741ee387b3925f01eda3f6a835",
+        "local_name": "ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "6b5d4d15be38de9e1f9a545f8947cbecc94a2d741ee387b3925f01eda3f6a835",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "a03836ea34814740",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "6b5d4d15be38de9e1f9a545f8947cbecc94a2d741ee387b3925f01eda3f6a835",
+          "period_class": "full_financial_year",
+          "raw_value": "0",
+          "source_ordinal": 94,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "0",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "cb3f3a810a427d30d7bf5f19030299c4ddd49cec0a6616c020a5d20432c549a4",
+        "local_name": "ProfitLossForPeriod",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "cb3f3a810a427d30d7bf5f19030299c4ddd49cec0a6616c020a5d20432c549a4",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "899ed187bb7a706b",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "cb3f3a810a427d30d7bf5f19030299c4ddd49cec0a6616c020a5d20432c549a4",
+          "period_class": "full_financial_year",
+          "raw_value": "494540000000",
+          "source_ordinal": 95,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "494540000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherComprehensiveIncomeNetOfTaxes",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "fbbf070ee49a89e88aa8629c84bd905afa207edf5440bbafddf4aa11063ca143",
+        "local_name": "OtherComprehensiveIncomeNetOfTaxes",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "fbbf070ee49a89e88aa8629c84bd905afa207edf5440bbafddf4aa11063ca143",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "f9b6541997391a6c",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "fbbf070ee49a89e88aa8629c84bd905afa207edf5440bbafddf4aa11063ca143",
+          "period_class": "full_financial_year",
+          "raw_value": "27500000000",
+          "source_ordinal": 96,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "27500000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriod",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "dc0aa444813cbb0d542e8cd221265d8c880120ff5f4f4dfb1453e007b5285488",
+        "local_name": "ComprehensiveIncomeForThePeriod",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "dc0aa444813cbb0d542e8cd221265d8c880120ff5f4f4dfb1453e007b5285488",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "4c971d9f713ae0f5",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "dc0aa444813cbb0d542e8cd221265d8c880120ff5f4f4dfb1453e007b5285488",
+          "period_class": "full_financial_year",
+          "raw_value": "522040000000",
+          "source_ordinal": 97,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "522040000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToOwnersOfParent",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "c39933cb84d384d75dab7431631215c94d9166a78d19b1e06c71105ba308f7f2",
+        "local_name": "ProfitOrLossAttributableToOwnersOfParent",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "c39933cb84d384d75dab7431631215c94d9166a78d19b1e06c71105ba308f7f2",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "520ce96d8c9ef32d",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "c39933cb84d384d75dab7431631215c94d9166a78d19b1e06c71105ba308f7f2",
+          "period_class": "full_financial_year",
+          "raw_value": "492100000000",
+          "source_ordinal": 98,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "492100000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToNonControllingInterests",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "a16c76739d4b89b2166a31f7235dcc5d71e974995b708805476bd6134c1d393f",
+        "local_name": "ProfitOrLossAttributableToNonControllingInterests",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "a16c76739d4b89b2166a31f7235dcc5d71e974995b708805476bd6134c1d393f",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "37b0d3c62da28914",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "a16c76739d4b89b2166a31f7235dcc5d71e974995b708805476bd6134c1d393f",
+          "period_class": "full_financial_year",
+          "raw_value": "2440000000",
+          "source_ordinal": 99,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "2440000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "bff94e1400266a4f54edef7d85aa7638f3305c3b7499c7146b75b8c77bbf1442",
+        "local_name": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "bff94e1400266a4f54edef7d85aa7638f3305c3b7499c7146b75b8c77bbf1442",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "d5c30073d6c56d6a",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "bff94e1400266a4f54edef7d85aa7638f3305c3b7499c7146b75b8c77bbf1442",
+          "period_class": "full_financial_year",
+          "raw_value": "519210000000",
+          "source_ordinal": 100,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "519210000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "313ca3a89afb4f61beb3fdd01dafef70b0161db34580c31f2652c3db8bfd60ec",
+        "local_name": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "313ca3a89afb4f61beb3fdd01dafef70b0161db34580c31f2652c3db8bfd60ec",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "26dc98810027e1f2",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "313ca3a89afb4f61beb3fdd01dafef70b0161db34580c31f2652c3db8bfd60ec",
+          "period_class": "full_financial_year",
+          "raw_value": "2830000000",
+          "source_ordinal": 101,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "2830000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BasicEarningsLossPerShareFromContinuingOperations",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "15515abc2cf48fa5a4dcb1e516e223560c96fb402269faad9199c18115669efe",
+        "local_name": "BasicEarningsLossPerShareFromContinuingOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "15515abc2cf48fa5a4dcb1e516e223560c96fb402269faad9199c18115669efe",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "9f7b91d17d1b4ef5",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "15515abc2cf48fa5a4dcb1e516e223560c96fb402269faad9199c18115669efe",
+          "period_class": "full_financial_year",
+          "raw_value": "136.01",
+          "source_ordinal": 105,
+          "status": "OBSERVED",
+          "unit": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares",
+          "value": "136.01",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DilutedEarningsLossPerShareFromContinuingOperations",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [],
+        "identity_id": "cf25f0f2d110e45eacd4bfc56bb0c57c1722e2dc0f06ea2c1e436c5e66219617",
+        "local_name": "DilutedEarningsLossPerShareFromContinuingOperations",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "cf25f0f2d110e45eacd4bfc56bb0c57c1722e2dc0f06ea2c1e436c5e66219617",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": null,
+          "evidence_id": "9e78d9bd11c5bd6e",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "cf25f0f2d110e45eacd4bfc56bb0c57c1722e2dc0f06ea2c1e436c5e66219617",
+          "period_class": "full_financial_year",
+          "raw_value": "136.01",
+          "source_ordinal": 106,
+          "status": "OBSERVED",
+          "unit": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares",
+          "value": "136.01",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [
+          [
+            "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DetailsOfOtherExpensesAxis",
+            "explicit",
+            "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses1Member",
+            "",
+            "scenario"
+          ]
+        ],
+        "identity_id": "3fa2bbe77ea22ff0a332495de0af545b6d739d6bd983d8f8b5b80fc9f0091acf",
+        "local_name": "OtherExpenses",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "3fa2bbe77ea22ff0a332495de0af545b6d739d6bd983d8f8b5b80fc9f0091acf",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": [
+            [
+              "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DetailsOfOtherExpensesAxis",
+              "explicit",
+              "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses1Member",
+              "",
+              "scenario"
+            ]
+          ],
+          "evidence_id": "0291ec75dab84dea",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "3fa2bbe77ea22ff0a332495de0af545b6d739d6bd983d8f8b5b80fc9f0091acf",
+          "period_class": "quarter",
+          "raw_value": "14440000000",
+          "source_ordinal": 115,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "14440000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses",
+        "context_signature": "duration|quarter|2026-01-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [
+          [
+            "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DetailsOfOtherExpensesAxis",
+            "explicit",
+            "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses2Member",
+            "",
+            "scenario"
+          ]
+        ],
+        "identity_id": "730fc44c02c5d757f99e56c651e9ef04bc7c86ba9cdcba01b0924d74d4e7d039",
+        "local_name": "OtherExpenses",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "730fc44c02c5d757f99e56c651e9ef04bc7c86ba9cdcba01b0924d74d4e7d039",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": [
+            [
+              "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DetailsOfOtherExpensesAxis",
+              "explicit",
+              "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses2Member",
+              "",
+              "scenario"
+            ]
+          ],
+          "evidence_id": "27059111ce32f21a",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "730fc44c02c5d757f99e56c651e9ef04bc7c86ba9cdcba01b0924d74d4e7d039",
+          "period_class": "quarter",
+          "raw_value": "98350000000",
+          "source_ordinal": 117,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "98350000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [
+          [
+            "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DetailsOfOtherExpensesAxis",
+            "explicit",
+            "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses1Member",
+            "",
+            "scenario"
+          ]
+        ],
+        "identity_id": "3369953c1f76430f44f6c0f61e4e6eb0c5e326a5c394c5e19a0d5a8ebaf9c061",
+        "local_name": "OtherExpenses",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "3369953c1f76430f44f6c0f61e4e6eb0c5e326a5c394c5e19a0d5a8ebaf9c061",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": [
+            [
+              "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DetailsOfOtherExpensesAxis",
+              "explicit",
+              "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses1Member",
+              "",
+              "scenario"
+            ]
+          ],
+          "evidence_id": "92bbabfe7dd848d4",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "3369953c1f76430f44f6c0f61e4e6eb0c5e326a5c394c5e19a0d5a8ebaf9c061",
+          "period_class": "full_financial_year",
+          "raw_value": "43990000000",
+          "source_ordinal": 119,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "43990000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    },
+    {
+      "identity": {
+        "concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses",
+        "context_signature": "duration|full_financial_year|2025-04-01|2026-03-31||http://www.sebi.gov.in/in-capmkt/ScripCode|532540",
+        "dimensions": [
+          [
+            "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DetailsOfOtherExpensesAxis",
+            "explicit",
+            "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses2Member",
+            "",
+            "scenario"
+          ]
+        ],
+        "identity_id": "55f8884f9ea9badb80b3276c331e3f1f1ab10b530b4ac9a4b177f55c2cd19bc3",
+        "local_name": "OtherExpenses",
+        "namespace_uri": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+        "statement_section": null,
+        "unit_measure": "{http://www.xbrl.org/2003/iso4217}INR"
+      },
+      "label": null,
+      "observations": {
+        "2025": {
+          "dimensions": null,
+          "evidence_id": null,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "financial_year": 2025,
+          "identity_id": "55f8884f9ea9badb80b3276c331e3f1f1ab10b530b4ac9a4b177f55c2cd19bc3",
+          "period_class": null,
+          "raw_value": null,
+          "source_ordinal": null,
+          "status": "ABSENT",
+          "unit": null,
+          "value": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b"
+        },
+        "2026": {
+          "dimensions": [
+            [
+              "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DetailsOfOtherExpensesAxis",
+              "explicit",
+              "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses2Member",
+              "",
+              "scenario"
+            ]
+          ],
+          "evidence_id": "6733a79c06a3e534",
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "financial_year": 2026,
+          "identity_id": "55f8884f9ea9badb80b3276c331e3f1f1ab10b530b4ac9a4b177f55c2cd19bc3",
+          "period_class": "full_financial_year",
+          "raw_value": "352300000000",
+          "source_ordinal": 121,
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "value": "352300000000",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9"
+        }
+      }
+    }
+  ],
+  "snapshot_metadata": [
+    {
+      "audit_status": "audited",
+      "basis": "consolidated",
+      "company_name": "Tata Consultancy Services Limited",
+      "evidence_count": 391,
+      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+      "financial_year": 2025,
+      "period_end": "2025-03-31",
+      "presentation_item_count": 705,
+      "presentation_link_count": 0,
+      "status": "OBSERVED",
+      "submission_type": "Original",
+      "symbol": "TCS",
+      "warnings": [],
+      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+      "xbrl_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1412101_11042025074137_WEB.xml"
+    },
+    {
+      "audit_status": "audited",
+      "basis": "consolidated",
+      "company_name": "Tata Consultancy Services Limited",
+      "evidence_count": 432,
+      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+      "financial_year": 2026,
+      "period_end": "2026-03-31",
+      "presentation_item_count": 742,
+      "presentation_link_count": 0,
+      "status": "OBSERVED",
+      "submission_type": "Original",
+      "symbol": "TCS",
+      "warnings": [],
+      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+      "xbrl_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1648408_09042026114218_WEB.xml"
+    }
+  ],
+  "symbol": "TCS"
+}
