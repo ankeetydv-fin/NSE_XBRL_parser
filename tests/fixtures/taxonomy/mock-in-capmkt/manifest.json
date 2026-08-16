@@ -1,0 +1,22 @@
+{
+  "taxonomy_version": "2026-01-31",
+  "canonical_namespace_base": "http://www.sebi.gov.in/xbrl/2026-01-31/",
+  "entry_point": "schema/in-capmkt-ent-2026-01-31.xsd",
+  "expected_schema_ref_sha256": "9e1180688b3c9fcf03dd7d2bf7d2ce9fde8ddbf3b32c9272678e8e9453bc3898",
+  "source_channel": "mock",
+  "acquired_at": "2026-08-16T00:00:00Z",
+  "acquired_by": "test-suite",
+  "files": [
+    {"path": "schema/in-capmkt-ent-2026-01-31.xsd", "sha256": "94ead10cc8a56377f3c2511196d80d167f2c317fc56b7ed00c3f6366902d2edf"},
+    {"path": "label/label.xml", "sha256": "bb9070eab0391d087fec12a02fc72f138efa0cc34d2138871bd4406b9561a4f0"},
+    {"path": "presentation/presentation.xml", "sha256": "2b2a813b6b1b04951d50f71095e58a4f02096c50c224f87b9269705b4ba0080d"},
+    {"path": "calculation/calculation.xml", "sha256": "f4f10d9fd442ae7ea06fb13af365fe60f6dc2b60c79ba2ebfcad12089c094913"},
+    {"path": "definition/definition.xml", "sha256": "f41272894221eb18f9858c7f4d1d959dffb1431b67d9b3d44f6f43461c1e2b5d"},
+    {"path": "catalog.xml", "sha256": "4a438ee8d97d88895c32f3746b0fd9347d607e257089798897e771ad733ed49e"},
+    {"path": "META-INF/taxonomyPackage.xml", "sha256": "39fe06248155c0a3344c925d94b13b82cf6b965d26806afd8550720f0a7a6955"}
+  ],
+  "catalog_rules": [
+    {"uriStartString": "http://www.sebi.gov.in/xbrl/2026-01-31/", "rewritePrefix": "./"}
+  ],
+  "notes": "MOCK taxonomy for Phase 3C testing - NOT FOR PRODUCTION USE"
+}

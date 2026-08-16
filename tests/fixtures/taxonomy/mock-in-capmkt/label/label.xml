@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<link:linkbase
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:ic="http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+
+    <link:roleRef roleURI="http://www.sebi.gov.in/xbrl/role/statement/ProfitLoss" xlink:href="in-capmkt-ent-2026-01-31.xsd#role_ProfitLoss"/>
+    <link:roleRef roleURI="http://www.sebi.gov.in/xbrl/role/statement/BalanceSheet" xlink:href="in-capmkt-ent-2026-01-31.xsd#role_BalanceSheet"/>
+
+    <link:labelLink xlink:role="http://www.sebi.gov.in/xbrl/role/statement/ProfitLoss">
+        <link:label xlink:type="resource" xlink:label="lab_RevenueFromOperations" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="en">Revenue from Operations</link:label>
+        <link:label xlink:type="resource" xlink:label="lab_ProfitLossForPeriod" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="en">Profit for the Period</link:label>
+        <link:label xlink:type="resource" xlink:label="lab_BasicEarningsLossPerShareFromContinuingOperations" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="en">Basic Earnings per Share</link:label>
+        <link:labelArc xlink:type="arc" xlink:from="ic_RevenueFromOperations" xlink:to="lab_RevenueFromOperations" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"/>
+        <link:labelArc xlink:type="arc" xlink:from="ic_ProfitLossForPeriod" xlink:to="lab_ProfitLossForPeriod" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"/>
+        <link:labelArc xlink:type="arc" xlink:from="ic_BasicEarningsLossPerShareFromContinuingOperations" xlink:to="lab_BasicEarningsLossPerShareFromContinuingOperations" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"/>
+        <link:loc xlink:type="locator" xlink:href="in-capmkt-ent-2026-01-31.xsd#ic_RevenueFromOperations" xlink:label="ic_RevenueFromOperations"/>
+        <link:loc xlink:type="locator" xlink:href="in-capmkt-ent-2026-01-31.xsd#ic_ProfitLossForPeriod" xlink:label="ic_ProfitLossForPeriod"/>
+        <link:loc xlink:type="locator" xlink:href="in-capmkt-ent-2026-01-31.xsd#ic_BasicEarningsLossPerShareFromContinuingOperations" xlink:label="ic_BasicEarningsLossPerShareFromContinuingOperations"/>
+    </link:labelLink>
+
+    <link:labelLink xlink:role="http://www.sebi.gov.in/xbrl/role/statement/BalanceSheet">
+        <link:label xlink:type="resource" xlink:label="lab_Assets" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="en">Total Assets</link:label>
+        <link:label xlink:type="resource" xlink:label="lab_Liabilities" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="en">Total Liabilities</link:label>
+        <link:label xlink:type="resource" xlink:label="lab_Equity" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="en">Total Equity</link:label>
+        <link:labelArc xlink:type="arc" xlink:from="ic_Assets" xlink:to="lab_Assets" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"/>
+        <link:labelArc xlink:type="arc" xlink:from="ic_Liabilities" xlink:to="lab_Liabilities" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"/>
+        <link:labelArc xlink:type="arc" xlink:from="ic_Equity" xlink:to="lab_Equity" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label"/>
+        <link:loc xlink:type="locator" xlink:href="in-capmkt-ent-2026-01-31.xsd#ic_Assets" xlink:label="ic_Assets"/>
+        <link:loc xlink:type="locator" xlink:href="in-capmkt-ent-2026-01-31.xsd#ic_Liabilities" xlink:label="ic_Liabilities"/>
+        <link:loc xlink:type="locator" xlink:href="in-capmkt-ent-2026-01-31.xsd#ic_Equity" xlink:label="ic_Equity"/>
+    </link:labelLink>
+
+</link:linkbase>

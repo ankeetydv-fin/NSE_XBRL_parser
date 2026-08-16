@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<link:linkbase
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:ic="http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+
+    <link:roleRef roleURI="http://www.sebi.gov.in/xbrl/role/statement/ProfitLoss" xlink:href="in-capmkt-ent-2026-01-31.xsd#role_ProfitLoss"/>
+
+    <link:calculationLink xlink:role="http://www.sebi.gov.in/xbrl/role/statement/ProfitLoss">
+        <link:loc xlink:type="locator" xlink:href="in-capmkt-ent-2026-01-31.xsd#ic_RevenueFromOperations" xlink:label="ic_RevenueFromOperations"/>
+        <link:loc xlink:type="locator" xlink:href="in-capmkt-ent-2026-01-31.xsd#ic_ProfitLossForPeriod" xlink:label="ic_ProfitLossForPeriod"/>
+        <link:calculationArc xlink:type="arc" xlink:from="ic_ProfitLossForPeriod" xlink:to="ic_RevenueFromOperations" xlink:arcrole="http://www.xbrl.org/2003/arcrole/summation-item" weight="1.0"/>
+    </link:calculationLink>
+
+</link:linkbase>

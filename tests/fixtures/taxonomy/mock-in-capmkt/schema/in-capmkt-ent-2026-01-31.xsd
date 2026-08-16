@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:ic="http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt"
+    xmlns:xbrli="http://www.xbrl.org/2003/instance"
+    targetNamespace="http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <!-- Role types -->
+    <link:roleType roleURI="http://www.sebi.gov.in/xbrl/role/statement/ProfitLoss">
+        <link:definition>Statement of Profit and Loss</link:definition>
+    </link:roleType>
+    <link:roleType roleURI="http://www.sebi.gov.in/xbrl/role/statement/BalanceSheet">
+        <link:definition>Balance Sheet</link:definition>
+    </link:roleType>
+
+    <!-- Concepts -->
+    <xs:element name="RevenueFromOperations" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="ProfitLossForPeriod" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="Assets" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="debit"/>
+    <xs:element name="Liabilities" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="Equity" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="BasicEarningsLossPerShareFromContinuingOperations" type="xbrli:perShareItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="SegmentRevenue" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="DisclosureOfNotesOnFinancialResultsExplanatoryTextBlock" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="DisclosureOfNotesOnSegmentsExplanatoryTextBlock" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="InterSegmentRevenue" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="DebtEquityRatio" type="xbrli:decimalItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant"/>
+    <xs:element name="DebtServiceCoverageRatio" type="xbrli:decimalItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant"/>
+    <xs:element name="InterestServiceCoverageRatio" type="xbrli:decimalItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant"/>
+    <xs:element name="DisclosureOfNotesOnAssetsAndLiabilitiesExplanatoryTextBlock" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="AmountOfRelatedPartyTransaction" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="NameOfCounterParty" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="PANOfCounterParty" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="NameOfListedEntityOrSubsidiaryEnteringIntoTheTransaction" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="PANOfListedEntityOrSubsidiaryEnteringIntoTheTransaction" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="RelationshipOfTheCounterpartyWithTheListedEntityOrItsSubsidiary" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="TypeOfRelatedPartyTransaction" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="DetailsOfOtherRelatedPartyTransaction" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="RemarksOnApprovalByAuditCommittee" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="ValueOfTheRelatedPartyTransactionAsApprovedByTheAuditCommittee" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="LatestDateOnWhichRelatedPartyTransactionsPolicyIsUpdated" type="xbrli:dateItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant"/>
+    <xs:element name="WebsiteLinkForUpdatedRelatedPartyTransactionsPolicyOfTheCompany" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="WhetherStatementOnDeviationOrVariationForProceedsOfPublicIssueOrRightIssueOrPreferentialIssueOrQIPEtcIsApplicableToTheCompanyForTheCurrentQuarter" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="WhetherTheCompanyHasAnyRelatedParty" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="WhetherTheCompanyHasEnteredIntoAnyRelatedPartyTransactionDuringThePeriod" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="WhetherTheCompanyIsAHighValueDebtListedEntityAccordingTo1AOfRegulation15" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="WhetherTheDisclosureForTheDefaultOnLoansAndDebtSecuritiesIsApplicableToTheEntity" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="WhetherTheUpdatedRelatedPartyTransactionsPolicyHasBeenUploadedOnTheWebsiteOfTheCompanyInComplianceWithRegulation23" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="NoteForNonApplicabilityOfTheDisclosureForTheDefaultOnLoansAndDebtSecuritiesToTheEntity" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="WeDeclareThatTheAcceptanceOfFixedDepositsByTheBanksOrNonBankingFinanceCompanyAreAtTheTermsUniformlyApplicableOrOfferedToAllShareholdersOrPublic" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="WeDeclareThatTheScheduledCommercialBankAsPerRBICircularRBIDBR20151619Dated03March2016HasAllowedAdditionalInterestOfOnePerCentPerAnnumOverAndAboveTheRateOfInterestMentionedInTheScheduleOfInterestRatesOnSavings" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="DescriptionOfSingleSegment" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="DescriptionOfReportableSegment" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="NonControllingInterest" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="ProfitOrLossAttributableToOwnersOfParent" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="ProfitOrLossAttributableToNonControllingInterests" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="SegmentAssets" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="debit"/>
+    <xs:element name="SegmentFinanceCosts" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="debit"/>
+    <xs:element name="SegmentLiabilities" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="SegmentProfitBeforeTax" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="SegmentProfitLossBeforeTaxAndFinanceCosts" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="SegmentRevenueFromOperations" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="credit"/>
+    <xs:element name="UnAllocableAssets" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="debit"/>
+    <xs:element name="UnAllocableLiabilities" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="OtherUnallocableExpenditureNetOffUnAllocableIncome" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration" xbrli:balance="debit"/>
+    <xs:element name="InterestServiceCoverageRatio" type="xbrli:decimalItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant"/>
+    <xs:element name="CurrentTaxAssets" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="debit"/>
+    <xs:element name="DeferredGovernmentGrantsCurrent" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="RegulatoryDeferralAccountCreditBalancesAndRelatedDeferredTaxLiability" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="TotalOutstandingDuesOfCreditorsOtherThanMicroEnterpriseAndSmallEnterpriseNoncurrent" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="TotalOutstandingDuesOfMicroEnterpriseAndSmallEnterpriseNoncurrent" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="TradePayablesNoncurrent" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="credit"/>
+    <xs:element name="TradeReceivablesNoncurrent" type="xbrli:monetaryItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant" xbrli:balance="debit"/>
+    <xs:element name="IfTheCompanyIsAHighValueDebtListedEntityAccordingTo1AOfRegulation15ThenWhetherComplyingWithProvisoToSubReguation9OfRegulation23" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="InterestRateOfLoansOrInterCorporateDepositsOrAdvancesOrInvestments" type="xbrli:decimalItemType" substitutionGroup="xbrli:item" xbrli:periodType="instant"/>
+    <xs:element name="NatureOfTheLoansOrInterCorporateDepositsOrAdvancesOrInvestments" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="PurposeForWhichTheFundsWillBeUtilisedByTheUltimateRecipientOfFundsForEndusage" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="TenureOfLoansOrInterCorporateDepositsOrAdvancesOrInvestments" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+    <xs:element name="TypeOfLoansOrInterCorporateDepositsOrAdvancesOrInvestmentsSecuredOrUnsecured" type="xbrli:stringItemType" substitutionGroup="xbrli:item" xbrli:periodType="duration"/>
+
+</xs:schema>

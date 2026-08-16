@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog"
+         prefer="public">
+    <rewriteURI uriStartString="http://www.sebi.gov.in/xbrl/2026-01-31/" rewritePrefix="../"/>
+</catalog>

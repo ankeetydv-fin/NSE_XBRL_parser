@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taxonomyPackage
+    xmlns="http://xbrl.org/PWD/2020-02-12/taxonomy-package"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    name="mock-in-capmkt-2026-01-31"
+    version="2026-01-31"
+    publisher="NSE XBRL Parser Test Suite"
+    publisherURL="https://github.com/test/mock-taxonomy"
+    publicationDate="2026-08-16"
+    description="Mock in-capmkt taxonomy for Phase 3C testing. MOCK - NOT FOR PRODUCTION USE.">
+
+    <identifiers>
+        <identifier>http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt</identifier>
+    </identifiers>
+
+    <entryPoints>
+        <entryPoint>
+            <href>../schema/in-capmkt-ent-2026-01-31.xsd</href>
+        </entryPoint>
+    </entryPoints>
+
+    <remapping>
+        <rewrite>
+            <startWith>http://www.sebi.gov.in/xbrl/2026-01-31/</startWith>
+            <replaceWith>../</replaceWith>
+        </rewrite>
+    </remapping>
+
+</taxonomyPackage>
