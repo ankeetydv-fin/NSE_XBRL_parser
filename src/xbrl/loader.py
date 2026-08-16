@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import io
 import re
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
@@ -19,18 +20,42 @@ _XMLNS_DEFAULT_RE = re.compile(r'xmlns\s*=\s*["\']([^"\']+)["\']')
 
 _XBRL_INSTANCE_NS = "http://www.xbrl.org/2003/instance"
 
+_SNIPPET_RE = re.compile(
+    r'<(\w+):([\w.-]+)([^>]*)>(.*?)</\1:\2>',
+    re.DOTALL,
+)
+_CONTEXT_REF_RE = re.compile(r'contextRef="([^"]*)"')
+_ID_RE = re.compile(r'\bid="([^"]*)"')
 
-def _compute_sha256(path: Path) -> str:
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(CHUNK_SIZE), b""):
-            h.update(chunk)
-    return h.hexdigest()
+
+def _build_snippet_indexes(raw_text: str):
+    fact_index: dict[tuple[str, str], str] = {}
+    context_index: dict[str, str] = {}
+    unit_index: dict[str, str] = {}
+    for m in _SNIPPET_RE.finditer(raw_text):
+        local = m.group(2)
+        attrs = m.group(3)
+        snippet = m.group(0)
+        cr = _CONTEXT_REF_RE.search(attrs)
+        if cr is not None:
+            fact_index.setdefault((local, cr.group(1)), snippet)
+            continue
+        idm = _ID_RE.search(attrs)
+        if idm is None:
+            continue
+        if local == "context":
+            context_index.setdefault(idm.group(1), snippet)
+        elif local == "unit":
+            unit_index.setdefault(idm.group(1), snippet)
+    return fact_index, context_index, unit_index
 
 
-def _detect_declared_encoding(path: Path) -> str | None:
-    with open(path, "rb") as f:
-        head = f.read(1024)
+def _compute_sha256(raw_bytes: bytes) -> str:
+    return hashlib.sha256(raw_bytes).hexdigest()
+
+
+def _detect_declared_encoding(raw_bytes: bytes) -> str | None:
+    head = raw_bytes[:1024]
     try:
         text = head.decode("utf-8", errors="replace")
     except Exception:
@@ -39,23 +64,11 @@ def _detect_declared_encoding(path: Path) -> str | None:
     return match.group(1) if match else None
 
 
-def _extract_namespace_map(path: Path) -> dict[str, str]:
-    """Recover prefix -> URI declarations from the raw document text.
-
-    ElementTree resolves QNames at parse time and drops ``xmlns``
-    declarations from element attributes, so the prefix map is recovered
-    from the raw bytes instead.
-    """
-    with open(path, "rb") as f:
-        raw = f.read()
-    try:
-        text = raw.decode("utf-8", errors="replace")
-    except Exception:
-        return {}
+def _extract_namespace_map(raw_text: str) -> dict[str, str]:
     nsmap: dict[str, str] = {}
-    for m in _XMLNS_PREFIXED_RE.finditer(text):
+    for m in _XMLNS_PREFIXED_RE.finditer(raw_text):
         nsmap.setdefault(m.group(1), m.group(2))
-    for m in _XMLNS_DEFAULT_RE.finditer(text):
+    for m in _XMLNS_DEFAULT_RE.finditer(raw_text):
         nsmap.setdefault("", m.group(1))
     return nsmap
 
@@ -70,6 +83,10 @@ class XbrlDocument:
     declared_encoding: str | None
     root: ET.Element
     namespace_map: dict[str, str] = field(default_factory=dict)
+    raw_text: str = ""
+    fact_snippet_index: dict[tuple[str, str], str] = field(default_factory=dict)
+    context_snippet_index: dict[str, str] = field(default_factory=dict)
+    unit_snippet_index: dict[str, str] = field(default_factory=dict)
 
 
 def load_document(path: str | Path) -> XbrlDocument:
@@ -87,7 +104,9 @@ def load_document(path: str | Path) -> XbrlDocument:
     """
     path = Path(path)
     try:
-        tree = ET.parse(str(path))
+        with open(path, "rb") as f:
+            raw_bytes = f.read()
+        tree = ET.parse(io.BytesIO(raw_bytes))
     except (ET.ParseError, OSError) as e:
         raise XBRLParseError(
             f"Malformed or unreadable XML at {path}: {e}",
@@ -95,17 +114,21 @@ def load_document(path: str | Path) -> XbrlDocument:
             cause=e,
         )
 
-    root = tree.getroot()
-
-    namespace_map = _extract_namespace_map(path)
+    raw_text = raw_bytes.decode("utf-8", errors="replace")
+    fact_index, context_index, unit_index = _build_snippet_indexes(raw_text)
+    namespace_map = _extract_namespace_map(raw_text)
 
     return XbrlDocument(
         path=path,
-        file_size=path.stat().st_size,
-        sha256=_compute_sha256(path),
-        declared_encoding=_detect_declared_encoding(path),
-        root=root,
+        file_size=len(raw_bytes),
+        sha256=_compute_sha256(raw_bytes),
+        declared_encoding=_detect_declared_encoding(raw_bytes),
+        root=tree.getroot(),
         namespace_map=namespace_map,
+        raw_text=raw_text,
+        fact_snippet_index=fact_index,
+        context_snippet_index=context_index,
+        unit_snippet_index=unit_index,
     )
 
 

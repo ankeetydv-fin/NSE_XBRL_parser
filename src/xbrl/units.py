@@ -16,15 +16,7 @@ XBRLI_NS = "http://www.xbrl.org/2003/instance"
 
 
 def _extract_unit_snippet(doc: XbrlDocument, unit_id: str) -> str:
-    raw = doc.path.read_text(encoding="utf-8", errors="replace")
-    import re
-    pattern = rf'<xbrli:unit[^>]*id="{re.escape(unit_id)}"[^>]*>.*?</xbrli:unit>'
-    m = re.search(pattern, raw, re.DOTALL)
-    if m:
-        return m.group(0)
-    pattern2 = rf'<\w+:unit[^>]*id="{re.escape(unit_id)}"[^>]*>.*?</\w+:unit>'
-    m = re.search(pattern2, raw, re.DOTALL)
-    return m.group(0) if m else ""
+    return doc.unit_snippet_index.get(unit_id, "")
 
 
 def parse_units(doc: XbrlDocument, nsmap: dict[str, str]) -> list[Unit]:

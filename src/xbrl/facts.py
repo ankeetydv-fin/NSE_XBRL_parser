@@ -39,15 +39,11 @@ def _is_structural_element(tag: str) -> bool:
     return tag in structural
 
 
-def _extract_fact_snippet(doc_path, concept_qname: str, context_ref: str) -> Optional[str]:
-    import re
-    raw = doc_path.read_text(encoding="utf-8", errors="replace")
+def _extract_fact_snippet(doc: XbrlDocument, concept_qname: str, context_ref: str) -> Optional[str]:
     local = concept_qname
     if local.startswith("{") and "}" in local:
         local = local[local.index("}") + 1:]
-    pattern = rf'<\w+:{re.escape(local)}[^>]*contextRef="{re.escape(context_ref)}"[^>]*>.*?</\w+:{re.escape(local)}>'
-    m = re.search(pattern, raw, re.DOTALL)
-    return m.group(0) if m else None
+    return doc.fact_snippet_index.get((local, context_ref))
 
 
 def _compute_interpreted_value(raw_value: str, scale: str | None) -> Decimal | None:
@@ -65,7 +61,7 @@ def _compute_interpreted_value(raw_value: str, scale: str | None) -> Decimal | N
 
 
 def extract_facts(
-    doc,
+    doc: XbrlDocument,
     contexts: dict[str, object],
     units: dict[str, object],
     filing_id: str,
@@ -152,7 +148,7 @@ def extract_facts(
         )
 
         # Extract raw XML snippet
-        raw_snippet = _extract_fact_snippet(doc.path, concept_qname, context_ref or "")
+        raw_snippet = _extract_fact_snippet(doc, concept_qname, context_ref or "")
 
         fact = RawFact(
             fact_id=fact_id,
