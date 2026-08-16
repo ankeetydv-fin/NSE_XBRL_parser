@@ -333,11 +333,22 @@ def test_dimension_inventory_tcs():
 # Refinement 2.1: fixture provenance hash matches metadata.json
 # ---------------------------------------------------------------------------
 
+# Expected period_end for each fixture
+FIXTURE_PERIOD_END = {
+    "tcs_consolidated.xml": "2026-03-31",
+    "tcs_standalone.xml": "2026-03-31",
+    "lt_consolidated.xml": "2026-03-31",
+    "lt_standalone_revision.xml": "2026-03-31",
+    "itc_consolidated.xml": "2026-03-31",
+}
+
+
 def test_fixture_provenance_hash_matches_metadata(fixture_name):
     symbol, basis = FIXTURE_IDENTITY[fixture_name]
-    meta = _find_metadata(symbol, basis)
+    expected_period_end = FIXTURE_PERIOD_END.get(fixture_name)
+    meta = _find_metadata(symbol, basis, expected_period_end)
     assert meta is not None, (
-        f"metadata.json not found for {symbol}/{basis} under {DATA_XBRL_DIR}; "
+        f"metadata.json not found for {symbol}/{basis} (period_end={expected_period_end}) under {DATA_XBRL_DIR}; "
         "cannot verify provenance"
     )
     fixture_sha = hashlib.sha256((FIXTURE_DIR / fixture_name).read_bytes()).hexdigest()
@@ -347,14 +358,15 @@ def test_fixture_provenance_hash_matches_metadata(fixture_name):
     )
 
 
-def _find_metadata(symbol: str, basis: str) -> dict | None:
+def _find_metadata(symbol: str, basis: str, expected_period_end: str | None = None) -> dict | None:
     if not DATA_XBRL_DIR.exists():
         return None
     for meta_path in DATA_XBRL_DIR.rglob("metadata.json"):
         with open(meta_path, encoding="utf-8") as f:
             data = json.load(f)
         if data.get("symbol") == symbol and data.get("basis") == basis:
-            return data
+            if expected_period_end is None or data.get("period_end") == expected_period_end:
+                return data
     return None
 
 
