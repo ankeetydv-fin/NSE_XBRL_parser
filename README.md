@@ -1,127 +1,406 @@
 # NSE XBRL Parser
 
-Deterministic, standards-aware XBRL 2.1 fact extractor for NSE Reg 33 Ind AS
-financial results. No external XBRL library; pure Python 3.13 + stdlib.
+Deterministic, standards-aware XBRL 2.1 fact extractor for NSE Reg 33 Ind AS financial results. Pure Python 3.10+ stdlib + `requests` — **no external XBRL library**.
 
-## Phases
+## Status
 
-### Phase 1: Discovery & Infrastructure
-- `download_xbrl` integrity layer: revision selection, SHA-256 provenance,
-  byte-exact fixture materialization
-- Tests: 99 passing
+| Phase | Description | Tests |
+|-------|-------------|-------|
+| **1** | NSE API discovery, revision selection, streaming download with SHA-256 provenance | 99 passing |
+| **2A** | Read-only XML inspection, namespace extraction, canonical fingerprints | 69 passing |
+| **2B** | Corpus reconnaissance (5 real specimens, documented) | — |
+| **2C** | Generic XBRL 2.1 fact engine + NSE adapter (domain axes, RPT templates, DescriptionOf pairing) | 39 passing |
+| **2D** | Period classification, dimension semantics, basis propagation, resolver layer | 39 passing |
+| **2.5** | Snippet-index optimization (design doc: 180x speedup claimed for TCS standalone) | — |
+| **3A** | Auditable evidence layer (`FinancialFactEvidence` with JSON/CSV/report output) | 37 passing |
+| **Semantic Registry** | Concept registry built from evidence (experimental) | 22 passing |
 
-### Phase 2A: XBRL Discovery
-- `recon.py` / `inspect.py` / `report.py`: read-only inspection utilities
-- Namespace map extraction (regex fallback for dropped `xmlns`)
-- `fingerprint.py`: canonical context/unit fingerprints
-- Fixtures: 5 real specimens (TCS, LT, ITC) + provenance tests
+**Total: 305 tests passing** (as of 2026-08-16)
 
-### Phase 2B: Reconnaissance (Completed)
-**Corpus**: 5 NSE Reg 33 Ind AS XBRL instance documents (period end 2026-03-31)
-- All reference same taxonomy: `http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt`
-- SchemaRef: `in-capmkt-ent-2026-01-31.xsd`
+## Installation
+
+```bash
+# Requires Python 3.10+
+pip install -r requirements.txt
+# requests>=2.31.0, pytest>=7.4.0
+```
+
+**No XBRL library required.** Pure stdlib: `xml.etree.ElementTree`, `decimal`, `dataclasses`, `pathlib`, `hashlib`, `json`, `csv`, `datetime`, `urllib`, `zoneinfo`.
+
+## Quick Start
+
+```python
+# Extract facts from a local XBRL file
+from src.xbrl import extract_document, adapt_nse
+
+result = extract_document('tests/fixtures/xbrl/tcs_consolidated.xml')
+print(f'{len(result.facts)} facts, {len(result.contexts)} contexts, {len(result.units)} units')
+# Output: 432 facts, 84 contexts, 3 units
+
+# NSE-specific adapter (domain axes, RPT templates, DescriptionOf pairing)
+nse = adapt_nse(result)
+print(f'Domain axes: {nse.conventions["domain_axes"]}')
+
+# Phase 3A: Evidence layer (lossless, auditable)
+from src.xbrl.evidence import build_evidence, FilingMetadata
+from src.xbrl.resolver import extract_and_resolve
+from datetime import date
+
+resolved = extract_and_resolve(
+    'tests/fixtures/xbrl/tcs_consolidated.xml',
+    reporting_period_end=date(2026, 3, 31),
+    basis='consolidated'
+)
+
+metadata = FilingMetadata(
+    filing_id='tcs_consolidated',
+    symbol='TCS',
+    company_name='Tata Consultancy Services',
+    period_end=date(2026, 3, 31),
+    basis='consolidated',
+    audit_status='audited',
+    xbrl_url='https://nsearchives.nseindia.com/corporate/xbrl/.../filing.xml',
+    source_xml_sha256=resolved.document_sha256,
+    source_xml_path=str(resolved.path),
+)
+
+evidence = build_evidence(resolved, metadata)
+print(f'Evidence rows: {len(evidence)}')  # 432
+
+# Outputs
+from src.xbrl.evidence import evidence_to_json, evidence_to_csv, write_evidence_report
+
+json_output = evidence_to_json(evidence)
+csv_output = evidence_to_csv(evidence)
+report = write_evidence_report(evidence, limit=10)
+```
+
+## Architecture
+
+### Phased Pipeline
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│ Phase 1: NSE Discovery & Download                                   │
+│   src/nse/{client,discovery,downloader,revision,normalization,      │
+│         models,errors}.py                                           │
+│   → FilingResult, XBRLDownloadResult, metadata.json + filing.xml    │
+├─────────────────────────────────────────────────────────────────────┤
+│ Phase 2A: XBRL Inspection (read-only)                               │
+│   src/xbrl/{loader,recon,fingerprint}.py                            │
+│   → ReconReport, ContextInfo, FactInfo, UnitInfo                    │
+├─────────────────────────────────────────────────────────────────────┤
+│ Phase 2B: Corpus Reconnaissance (documented)                        │
+│   docs/xbrl_reconnaissance.md                                       │
+├─────────────────────────────────────────────────────────────────────┤
+│ Phase 2C: Generic Fact Engine + NSE Adapter                         │
+│   src/xbrl/{models,contexts,units,facts,fact_engine,adapter/nse}.py │
+│   → FactExtractionResult, NSEExtraction                             │
+├─────────────────────────────────────────────────────────────────────┤
+│ Phase 2D: Context Semantics & Resolver                              │
+│   src/xbrl/{contexts,resolver}.py                                   │
+│   → ResolvedExtraction, ResolvedContext, ResolvedFact               │
+├─────────────────────────────────────────────────────────────────────┤
+│ Phase 2.5: Snippet Index Optimization                               │
+│   O(1) fact/context/unit snippet lookup; 180x speedup (design doc)  │
+├─────────────────────────────────────────────────────────────────────┤
+│ Phase 3A: Financial Fact Evidence Layer                             │
+│   src/xbrl/evidence.py                                              │
+│   → FinancialFactEvidence (JSON/CSV/report)                         │
+├─────────────────────────────────────────────────────────────────────┤
+│ Semantic Registry (experimental)                                    │
+│   src/xbrl/semantic_registry.py                                     │
+│   → Concept registry from evidence                                  │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+### Design Principles
+
+- **Zero `float()`** in `src/xbrl/` — all numeric interpretation via `Decimal` (enforced by `audit_static.py`)
+- **No canonical financial mapping** — preserves raw XBRL concepts only
+- **Fail-loud validation** — count mismatches raise `XBRLStructureError`; evidence generation raises `EvidenceGenerationError` on any provenance/structural inconsistency
+- **Byte-exact provenance** — SHA-256 on every download and fixture; `.gitattributes` enforces `-text` (no line-ending conversion)
+- **Deterministic output** — sorted keys, no randomness, `source_ordinal` ordering
+
+## Project Structure
+
+```
+XBRL_parser/
+├── src/
+│   ├── nse/                    # Phase 1: NSE API pipeline
+│   │   ├── client.py           # NSE Integrated Filing API client
+│   │   ├── discovery.py        # Filing discovery & selection (with CLI)
+│   │   ├── downloader.py       # Streaming download with SHA-256 (function only)
+│   │   ├── revision.py         # Latest submission selection
+│   │   ├── normalization.py    # Date/basis/audit normalization
+│   │   ├── models.py           # FilingResult, XBRLDownloadResult
+│   │   └── errors.py           # NSE-specific exceptions
+│   │
+│   └── xbrl/                   # Phases 2A–3A: XBRL processing
+│       ├── loader.py           # Strict XML load + snippet indexes
+│       ├── recon.py            # Read-only inspection (Phase 2A)
+│       ├── fingerprint.py      # Canonical context/unit fingerprints
+│       ├── models.py           # Frozen slotted dataclasses
+│       ├── contexts.py         # Context parsing + period classification
+│       ├── units.py            # Unit parsing + fingerprints
+│       ├── facts.py            # Fact extraction
+│       ├── fact_engine.py      # Orchestrator + count validation
+│       ├── resolver.py         # Phase 2D resolution layer
+│       ├── evidence.py         # Phase 3A evidence layer
+│       ├── report.py           # Phase 2B report generator
+│       ├── semantic_registry.py # Experimental concept registry
+│       ├── adapter/
+│       │   └── nse.py          # NSE-specific conventions
+│       └── errors.py           # XBRL-specific exceptions
+│
+├── tests/
+│   ├── fixtures/xbrl/
+│   │   ├── *.xml               # 5 real specimens (TCS, LT, ITC)
+│   │   └── synthetic/          # 19+ edge-case fixtures
+│   ├── test_client.py              # 11 tests
+│   ├── test_discovery.py           # 20 tests
+│   ├── test_downloader.py          # 14 tests
+│   ├── test_normalization.py       # 42 tests
+│   ├── test_recon.py               # 69 tests
+│   ├── test_revision_selection.py  # 12 tests
+│   ├── test_fact_engine.py         # 27 tests (22 stress cases)
+│   ├── test_nse_adapter.py         # 12 tests
+│   ├── test_phase2d.py             # 39 tests
+│   ├── test_evidence.py            # 37 tests (T01–T35 + 2 report tests)
+│   ├── test_semantic_registry.py   # 22 tests
+│   └── conftest.py
+│
+├── data/
+│   ├── raw/nse/                # Byte-exact downloads + metadata
+│   │   ├── xbrl/<symbol>/<period>/<basis>/<audit>/<submission>/
+│   │   └── <symbol>/<period>/<timestamp>_p<page>.json
+│   └── scratch/                # Ephemeral (gitignored)
+│
+├── docs/
+│   ├── xbrl_reconnaissance.md  # Phase 2B corpus analysis (32 KB)
+│   ├── phase2d_design.md
+│   ├── phase2d_post_implementation_audit.md
+│   ├── phase3a_design.md
+│   ├── phase2_5_xbrl_information_reconnaissance.md
+│   ├── phase3b_reconnaissance.md
+│   ├── phase3b_semantic_boundary.md
+│   ├── phase3c_taxonomy_contract.md
+│   ├── phase3c_post_implementation_audit.md
+│   └── arelle_taxonomy_recovery.md
+│
+├── audit_static.py             # Static checks: zero float, no canonical mapping, etc.
+├── requirements.txt
+├── pytest.ini
+├── .gitignore
+├── .gitattributes
+└── PHASE2D_AUDIT_REPORT.md
+```
+
+## Corpus (Phase 2B)
+
+Five NSE Reg 33 Ind AS XBRL instance documents (period end 2026-03-31), all referencing taxonomy `http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt` (schemaRef: `in-capmkt-ent-2026-01-31.xsd`):
+
+| Specimen | Facts | Contexts | Text Facts* | Basis | Submission |
+|----------|-------|----------|-------------|-------|------------|
+| TCS Consolidated | 432 | 84 | 10 | consolidated | Original |
+| TCS Standalone | 11,611 | 3,172 | 8,061 | standalone | Original |
+| LT Consolidated | 501 | 126 | — | consolidated | Original |
+| LT Standalone | 9,737 | 2,409 | 6,284 | standalone | Revision (latest) |
+| ITC Consolidated | 398 | 66 | — | consolidated | Original |
+
+*Text fact counts from Phase 2B report (`docs/xbrl_reconnaissance.md`); "—" = not documented in report.
+
+**Key corpus findings:**
 - Zero `scale` / `sign` attributes; negativity is purely lexical
 - `decimals` is precision marker (e.g. `-7`), never multiplier
 - No presentation linkbase; statement boundaries not inferable
-- TCS standalone: 11,611 facts (8,061 text); TCS consolidated: 432 facts
-- Line-item encoding: **typedMember with domain values** (see Phase 2C correction)
-- Arelle 2.2 (PyPI) fails import on Python >= 3.10 (`collections.MutableSet`)
+- Line-item encoding: `xbrldi:typedMember` with domain values (not empty explicitMember)
 
-**Outputs**:
-- `docs/xbrl_reconnaissance.md` (32 KB, 23 sections)
-- `data/scratch/arelle/arelle_import_failure.txt` (verbatim error)
-- 69 recon tests passing
-
-### Phase 2C: Generic Fact Engine + NSE Adapter (Completed)
-
-**Generic XBRL 2.1 layer** (`src/xbrl/*`):
-- `models.py`: frozen slotted dataclasses (`DimensionMember`, `Context`, `Unit`,
-  `RawFact`, `FactExtractionResult`, `ExtractionValidation`)
-- `contexts.py`, `units.py`, `facts.py`, `fact_engine.py`: parse + validate
-- `loader.py`: strict XML load with namespace map extraction
-- **Count validation**: independent XML element count vs parsed count; mismatch
-  raises `XBRLStructureError`
-- Zero `float()` in `src/xbrl/`; all numeric `Decimal`
-
-**NSE Adapter** (`src/xbrl/adapter/nse.py`):
-- Domain-axis line items (typedMember domain values, not empty explicitMember)
-- RPT template repetition (max lines per concept/axis)
-- DescriptionOf{Concept} pairing via shared context + document order
-- Context-ID families (One/Four/I/D prefixes)
-- Axis sets (16 axes, identical across TCS/LT/ITC)
-
-**Critical Correction to Phase 2B**:
-The raw XML uses `xbrldi:typedMember` with child domain elements
-(`OtherCurrentLiabilitiesDomain1/2/3...`), not empty explicitMember. Phase 2B's
-recon layer dropped typed values → "semantic duplicates" and "360 exact dup
-groups" were artifacts. True structure: one context per line item with distinct
-typed value. Engine fixed; adapter updated.
-
-**Tests**: 205 total (25 fact engine + 12 adapter + 168 prior) — all pass
-- 22 stress cases for fact engine
-- 9 adapter convention tests
-- All 5 specimen counts match Phase 2B baseline
-
-**Arelle Referee** (non-blocking, separate Python 3.11 env):
-| Attempt | Result |
-|---|---|
-| PyPI `arelle==2.2` | Import fails (`collections.MutableSet` removed) |
-| GitHub `arelle-release` 2.44.3.dev22 | Imports OK; facts to `undefinedFacts` (taxonomy URL unavailable) |
-
-Full outcome: `data/scratch/arelle2/Arelle_referee_outcome.md`
-
-### Phase 2D: Context Semantics (Completed)
-- `contexts.py`: period semantics (`fy_end_instant`, `other_instant`,
-  `interim_instant`, `fy_end_duration`, `other_duration`, `interim_duration`)
-  driven by comparative-year handling, not hard-coded fiscal bounds
-- `units.py`: canonical unit fingerprinting with measure normalization
-- `facts.py`: `other_instant`/`other_duration` fields; explicit
-  `dimensions` tuple per fact (axis, member, kind, container)
-- Typed-member facts expose `raw_typed_value` verbatim XML (previously dropped)
-- Resolved layer `resolver.py`: `ResolvedContext`/`ResolvedFact` with
-  context/unit resolution and semantic classification
-- Design: `docs/phase2d_design.md`; audit: `PHASE2D_AUDIT_REPORT.md`
-- Tests: 246 passing
-
-### Phase 2.5: Information Reconnaissance (Completed)
-- Corpus-wide fact census: namespace, value-type, period, dimensions, units
-- Verdict: no taxonomy-dependent extraction, no canonical mapping, no
-  statement reconstruction required for pure evidence collection
-- Performance: single-pass snippet-index load (O(1) fact/context/unit
-  snippet lookup); TCS standalone resolution 147.4s → 0.82s
-- Design: `docs/phase2_5_xbrl_information_reconnaissance.md`
-
-### Phase 3A: Financial Fact Evidence Layer (Completed)
-- `evidence.py`: `FinancialFactEvidence` rows (one per fact) with
-  `evidence_id = fact_id`, verbatim raw XML snippets, dimension evidence
-  (explicit + typed member inner XML), `FilingMetadata` provenance,
-  deterministic JSON/CSV projections, and a human-readable evidence report
-  that displays XBRL concepts only (never canonical financial labels)
-- Fail-loud design: `EvidenceGenerationError` on any provenance or
-  structural inconsistency; zero disk I/O during generation
-- Constraints enforced by static audit + tests: no aggregation, no float,
-  no LLM, no taxonomy/Arelle, no canonical mapping
-- Design: `docs/phase3a_design.md`
-- Tests: 283 passing
-
-## Usage
+## CLI Tools (Module Entry Points)
 
 ```bash
-# Run all tests
-pytest -q
+# Discover NSE filing metadata
+python -m src.nse.discovery \
+  --symbol TCS \
+  --period-end 2026-03-31 \
+  --basis consolidated \
+  --audit audited \
+  [--issuer "Tata Consultancy Services"] \
+  [--no-verify-urls] \
+  [-v]
 
-# Extract facts from an XBRL instance
-python -c "
-from src.xbrl import extract_document, adapt_nse
-result = extract_document('tests/fixtures/xbrl/tcs_consolidated.xml')
-print(f'{len(result.facts)} facts, {len(result.contexts)} contexts, {len(result.units)} units')
-nse = adapt_nse(result)
-print(f'Domain axes: {nse.conventions[\"domain_axes\"]}')
-"
+# Download XBRL with SHA-256 provenance
+# No CLI entry point — use download_xbrl() function from src.nse.downloader
 ```
+
+> **Note**: `discovery.py` has a CLI (`python -m src.nse.discovery`). `downloader.py` exposes only the `download_xbrl()` function — no `__main__` entry point. No `pyproject.toml`/`setup.py` exists; no installed console scripts.
+
+## Core API Reference
+
+### Fact Engine (`src.xbrl.fact_engine`)
+
+```python
+from src.xbrl import extract_document
+from src.xbrl.models import FactExtractionResult
+
+result: FactExtractionResult = extract_document(
+    path: str | Path,
+    filing_id: str | None = None,
+    reporting_period_end: date | None = None,  # inferred from 31-Mar instants if omitted
+    basis: str | None = None,                   # caller-supplied only; never inferred
+) -> FactExtractionResult
+```
+
+**Returns `FactExtractionResult` with:**
+- `filing_id`, `path`, `document_sha256`
+- `contexts: tuple[Context, ...]` — with `period_class` (fy_end_instant, interim_instant, full_financial_year, quarter, year_to_date, previous_year_duration, other_duration, other_instant, forever, unknown)
+- `units: tuple[Unit, ...]` — with canonical fingerprints
+- `facts: tuple[RawFact, ...]` — exact lexical values, `Decimal` interpretation, dimension tuples
+- `validation: ExtractionValidation` — independent XML count vs parsed count; mismatch → `XBRLStructureError`
+
+### NSE Adapter (`src.xbrl.adapter.nse`)
+
+```python
+from src.xbrl import adapt_nse
+from src.xbrl.adapter.nse import NSEExtraction, NSEFactView
+
+nse: NSEExtraction = adapt_nse(result: FactExtractionResult)
+```
+
+**Adds NSE-specific conventions:**
+- `nse.views: tuple[NSEFactView, ...]` — per-fact `line_item_group_key`, `line_item_index`, `description_fact_ordinal`
+- `nse.conventions["domain_axes"]` — axes carrying typed-member domain values
+- `nse.conventions["rpt_template_repetition"]` — max lines per (concept, domain axis)
+- `nse.conventions["context_id_families"]` — One/Four/I/D prefix counts
+- `nse.conventions["axis_sets"]` — 16 axes (identical across TCS/LT/ITC)
+
+### Evidence Layer (`src.xbrl.evidence`)
+
+```python
+from src.xbrl.evidence import (
+    build_evidence, FilingMetadata, FinancialFactEvidence,
+    evidence_to_json, evidence_to_csv, write_evidence_report
+)
+from src.xbrl.resolver import extract_and_resolve
+
+resolved = extract_and_resolve(path, reporting_period_end, basis)
+metadata = FilingMetadata(...)  # from Phase 2A metadata.json
+evidence: tuple[FinancialFactEvidence, ...] = build_evidence(resolved, metadata)
+
+# Outputs (all deterministic)
+json_str = evidence_to_json(evidence)      # Decimal as string, sorted keys
+csv_str = evidence_to_csv(evidence)        # Nested dims as JSON cell, pipe-delimited units
+report = write_evidence_report(evidence)   # Human-readable with disclaimer
+```
+
+**`FinancialFactEvidence` fields (immutable, frozen):**
+- Identity: `evidence_id`, `fact_id`, `filing_id`, `source_ordinal`
+- XBRL: `qname`, `namespace_uri`, `local_name`
+- Value: `raw_value`, `interpreted_value` (Decimal/None), `decimals`, `scale`, `nil`, `value_type`
+- Context: `context_ref`, `context_fingerprint`, `period_type`, `period_class`, `start_date`, `end_date`, `instant`, `entity_scheme`, `entity_identifier`
+- Dimensions: `tuple[DimensionEvidence, ...]` — each with `dimension_qname`, `member_kind`, `member_qname`, `member_value`, `raw_typed_value`, `container`, `axis_qname`
+- Unit: `unit_ref`, `unit_fingerprint`, `unit_measures`, `unit_numerator`, `unit_denominator`, `unit_is_divide`
+- Provenance: `symbol`, `company_name`, `period_end`, `basis`, `audit_status`, `xbrl_url`, `source_xml_sha256`, `source_xml_path`
+- Raw XML: `raw_fact_xml`, `raw_context_xml`, `raw_unit_xml`
+
+### Semantic Registry (`src.xbrl.semantic_registry`) — Experimental
+
+```python
+from src.xbrl.semantic_registry import build_registry_from_evidence
+
+registry = build_registry_from_evidence(evidence_rows)
+# Registry maps concepts to semantic types, statement roles, etc.
+```
+
+## Outputs
+
+| Output | Format | Description |
+|--------|--------|-------------|
+| `FactExtractionResult` | Python object | Core extraction with validation |
+| `NSEExtraction` | Python object | NSE-adapted views + conventions |
+| `FinancialFactEvidence` | Python object | Auditable evidence rows |
+| JSON | String | Lossless, `Decimal` as string, sorted keys |
+| CSV | String | Tabular projection; nested dims as JSON cell |
+| Report | String | Human-readable with disclaimer |
+
+**Example JSON snippet:**
+```json
+{
+  "evidence_id": "a1b2c3d4e5f6g7h8",
+  "fact_id": "a1b2c3d4e5f6g7h8",
+  "qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod",
+  "raw_value": "137840000000",
+  "interpreted_value": "137840000000",
+  "decimals": "-7",
+  "nil": false,
+  "value_type": "numeric",
+  "period_class": "full_financial_year",
+  "dimensions": [],
+  "unit_measures": ["iso4217:INR"]
+}
+```
+
+**Report disclaimer (always included):**
+> The displayed facts are XBRL facts, NOT canonical financial statement line items. No semantic mapping has been applied. Concept names are observed local names, not financial labels.
+
+## Limitations
+
+| Area | Status | Details |
+|------|--------|---------|
+| **License** | Not specified | No LICENSE file |
+| **Packaging** | Not published | No `pyproject.toml`/`setup.py`; no PyPI release |
+| **Console scripts** | Partial | `discovery` has CLI; `downloader` function-only; no installed scripts |
+| **Arelle validation** | Blocked | PyPI `arelle==2.2` fails on Python ≥3.10 (`collections.MutableSet`) |
+| **Taxonomy resolution** | Not supported | NSE does not ship taxonomy; schemaRef is relative |
+| **iXBRL parsing** | Not implemented | Fetched but not parsed (no iXBRL processor) |
+| **Phase 3B (Semantic mapping)** | Planned | Blocked on 2026 taxonomy publication |
+| **Phase 3C/3D (Statements)** | Planned | Requires Phase 3B |
+| **CI/CD** | None | No CI configuration in repository |
+| **Python version** | 3.10+ | Uses `zoneinfo` (3.9+), `dataclasses.slots` (3.10+) — tested on 3.11 |
+
+## Testing
+
+```bash
+# Run all tests (requires src on PYTHONPATH via tests/conftest.py)
+python -m pytest -q
+
+# Phase-specific
+python -m pytest tests/test_client.py -v              # 11 tests
+python -m pytest tests/test_discovery.py -v           # 20 tests
+python -m pytest tests/test_downloader.py -v          # 14 tests
+python -m pytest tests/test_normalization.py -v       # 42 tests
+python -m pytest tests/test_recon.py -v               # 69 tests
+python -m pytest tests/test_revision_selection.py -v  # 12 tests
+python -m pytest tests/test_fact_engine.py -v         # 27 tests (22 stress cases)
+python -m pytest tests/test_nse_adapter.py -v         # 12 tests
+python -m pytest tests/test_phase2d.py -v             # 39 tests
+python -m pytest tests/test_evidence.py -v            # 37 tests (T01–T35 + 2 report tests)
+python -m pytest tests/test_semantic_registry.py -v   # 22 tests
+
+# Static audit (zero float, no canonical mapping, etc.)
+python audit_static.py
+```
+
+**Fixtures:**
+- 5 real specimens in `tests/fixtures/xbrl/` (byte-exact copies from `data/raw/nse/xbrl/`)
+- 19+ synthetic fixtures in `tests/fixtures/xbrl/synthetic/` (nil, forever, typedMember, prefix aliasing, malformed, duplicate context IDs, dimension ordering, etc.)
+
+## Current Status (2026-08-16)
+
+- ✅ **305 tests passing** (0 failures, 0 skipped)
+- ✅ Phase 1–2D implementation complete
+- ✅ Phase 2.5 optimization complete (snippet indexes; speedup from design doc)
+- ✅ Phase 3A evidence layer complete (JSON/CSV/report, fail-loud)
+- ✅ Semantic Registry experimental module (22 tests)
+- 📋 Phase 3B/3C/3D: Design only (not implemented)
+- 📋 Packaging, licensing, CI/CD: Not yet addressed
 
 ## Repository Hygiene
 
-- `.gitignore`: excludes `data/scratch/` (Arelle artifacts, temp files)
+- `.gitignore`: excludes `data/scratch/`, `__pycache__/`, `.pytest_cache/`, `*.part`
 - `.gitattributes`: `* -text` (byte-exact SHA-256 preservation for XML fixtures)
-- No secrets committed; PyPI/venv tokens only in runtime environments
+- No secrets committed; API tokens only in runtime environments
+
+---
+
+*No external XBRL library. No LLM. No canonical financial mapping. Pure Python stdlib + `requests`.*
