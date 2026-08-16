@@ -38,13 +38,13 @@ class NSEExtraction:
 
 def _is_domain_axis_fact(fact: RawFact) -> bool:
     """Check if fact sits under a typed-member domain axis (line item)."""
-    return any(d.typed_value for d in fact.dimensions)
+    return any(d.member_kind == "typed" and d.member_value for d in fact.dimensions)
 
 
 def _domain_axis_of(fact: RawFact) -> Optional[str]:
     """Return the domain axis qname if the fact has a typed-member dimension."""
     for d in fact.dimensions:
-        if d.typed_value:
+        if d.member_kind == "typed" and d.member_value:
             return d.dimension_qname
     return None
 

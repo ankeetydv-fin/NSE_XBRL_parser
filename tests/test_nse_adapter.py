@@ -58,7 +58,7 @@ def test_domain_axis_detection():
         if f.local_name == "OtherCurrentLiabilities" and f.context_ref.startswith("I_OtherCurrentLiabilities")
     ]
     assert len(ocl) == 3
-    vals = {next(d.typed_value for d in f.dimensions if d.typed_value) for f in ocl}
+    vals = {next(d.member_value for d in f.dimensions if d.member_kind == "typed" and d.member_value) for f in ocl}
     assert len(vals) == 3
 
 

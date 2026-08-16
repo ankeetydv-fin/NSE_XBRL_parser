@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+    xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+    xmlns:test="http://example.com/test"
+    xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <xbrli:schemaRef xlink:href="test.xsd" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+  <!-- Same dimension in segment -->
+  <xbrli:context id="c_segment">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://example.com/scheme">123</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:instant>2026-03-31</xbrli:instant>
+    </xbrli:period>
+    <xbrli:segment>
+      <xbrldi:explicitMember dimension="test:TestAxis">test:TestMember</xbrldi:explicitMember>
+    </xbrli:segment>
+  </xbrli:context>
+  <!-- Same dimension in scenario -->
+  <xbrli:context id="c_scenario">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://example.com/scheme">123</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:instant>2026-03-31</xbrli:instant>
+    </xbrli:period>
+    <xbrli:scenario>
+      <xbrldi:explicitMember dimension="test:TestAxis">test:TestMember</xbrldi:explicitMember>
+    </xbrli:scenario>
+  </xbrli:context>
+  <xbrli:unit id="INR">
+    <xbrli:measure>iso4217:INR</xbrli:measure>
+  </xbrli:unit>
+  <test:Revenue contextRef="c_segment" unitRef="INR" decimals="0">100000</test:Revenue>
+  <test:Revenue contextRef="c_scenario" unitRef="INR" decimals="0">100000</test:Revenue>
+</xbrli:xbrl>

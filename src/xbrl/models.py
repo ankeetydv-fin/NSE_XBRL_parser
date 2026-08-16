@@ -14,13 +14,35 @@ from pathlib import Path
 from typing import Literal, Tuple
 
 
+PeriodClass = Literal[
+    "fy_end_instant",
+    "previous_fy_end_instant",
+    "interim_instant",
+    "full_financial_year",
+    "quarter",
+    "year_to_date",
+    "previous_year_duration",
+    "other_duration",
+    "other_instant",
+    "forever",
+    "unknown",
+]
+
+
+DimensionMemberKind = Literal["explicit", "typed"]
+DimensionContainer = Literal["segment", "scenario"]
+
+
 @dataclass(frozen=True, slots=True)
 class DimensionMember:
     """A single dimension-member pair from segment/scenario."""
 
-    dimension_qname: str            # resolved Clark notation "{uri}local"
-    member_qname: str | None        # explicitMember text (resolved); None for typedMember
-    typed_value: str | None         # typedMember text; None for explicitMember
+    dimension_qname: str
+    member_kind: DimensionMemberKind
+    member_qname: str | None
+    member_value: str | None
+    container: DimensionContainer
+    axis_qname: str | None
 
 
 @dataclass(frozen=True, slots=True)
@@ -31,6 +53,7 @@ class Context:
     entity_scheme: str | None
     entity_identifier: str | None
     period_type: Literal["instant", "duration", "forever", "unknown"]
+    period_class: PeriodClass
     instant: date | None
     start_date: date | None
     end_date: date | None
@@ -39,6 +62,8 @@ class Context:
     fingerprint_key: Tuple                          # transparent canonical tuple
     raw_xml_snippet: str | None
     source_ordinal: int                            # document position of context element
+    basis: str | None = None                       # caller-supplied, never inferred
+    ambiguity_note: str | None = None              # classification ambiguity if any
 
 
 @dataclass(frozen=True, slots=True)
@@ -121,7 +146,7 @@ def make_context_fingerprint(context: Context) -> Tuple[str, Tuple]:
         context.end_date.isoformat() if context.end_date else "",
         context.instant.isoformat() if context.instant else "",
         tuple(
-            (d.dimension_qname, d.member_qname or "", d.typed_value or "")
+            (d.dimension_qname, d.member_kind, d.member_qname or "", d.member_value or "", d.container)
             for d in context.dimensions
         ),
     )

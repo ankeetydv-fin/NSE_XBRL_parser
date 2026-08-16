@@ -6,6 +6,7 @@ Performs independent count validation and raises on mismatch.
 
 from __future__ import annotations
 
+from datetime import date
 from pathlib import Path
 from typing import Optional
 
@@ -52,15 +53,35 @@ def _build_filing_id(path: Path) -> str:
         return path.stem
 
 
+def _infer_reporting_period_end(contexts: list[Context]) -> Optional[date]:
+    """Infer the reporting period end from contexts.
+
+    Looks for 31-Mar instants and picks the maximum one as the current FY end.
+    """
+    from datetime import date
+    march_31_instants = [
+        ctx.instant for ctx in contexts
+        if ctx.period_type == "instant" and ctx.instant and ctx.instant.month == 3 and ctx.instant.day == 31
+    ]
+    if march_31_instants:
+        return max(march_31_instants)
+    return None
+
+
 def extract_document(
     path: str | Path,
     filing_id: Optional[str] = None,
+    reporting_period_end: Optional[date] = None,
+    basis: Optional[str] = None,
 ) -> FactExtractionResult:
     """Extract all facts from an XBRL instance document with validation.
 
     Args:
         path: Path to the XBRL instance XML file.
         filing_id: Optional filing identifier. If not provided, derived from path.
+        reporting_period_end: Filing's period end date for period classification.
+                              If not provided, inferred from contexts.
+        basis: Caller-supplied basis hint (consolidated/standalone). Not inferred.
 
     Returns:
         FactExtractionResult with contexts, units, facts, and validation.
@@ -69,6 +90,7 @@ def extract_document(
         XBRLParseError: Document is not well-formed XML.
         XBRLStructureError: Parsed counts don't match XML element counts.
     """
+    from datetime import date
     doc = load_document(path)
 
     if filing_id is None:
@@ -76,8 +98,15 @@ def extract_document(
 
     nsmap = doc.namespace_map
 
-    # Parse contexts and units
-    contexts_list = parse_contexts(doc, nsmap)
+    # Parse contexts and units - first pass to get reporting_period_end if needed
+    # We need to parse twice if reporting_period_end is not provided
+    if reporting_period_end is None:
+        # First pass without classification
+        temp_contexts = parse_contexts(doc, nsmap, reporting_period_end=None, basis=basis)
+        reporting_period_end = _infer_reporting_period_end(temp_contexts)
+
+    # Final parse with classification
+    contexts_list = parse_contexts(doc, nsmap, reporting_period_end=reporting_period_end, basis=basis)
     units_list = parse_units(doc, nsmap)
 
     # Assign ordinals and build lookup dicts
@@ -89,6 +118,7 @@ def extract_document(
             entity_scheme=ctx.entity_scheme,
             entity_identifier=ctx.entity_identifier,
             period_type=ctx.period_type,
+            period_class=ctx.period_class,
             instant=ctx.instant,
             start_date=ctx.start_date,
             end_date=ctx.end_date,
@@ -97,6 +127,8 @@ def extract_document(
             fingerprint_key=ctx.fingerprint_key,
             raw_xml_snippet=ctx.raw_xml_snippet,
             source_ordinal=i,
+            basis=ctx.basis,
+            ambiguity_note=ctx.ambiguity_note,
         )
         contexts[ctx.context_id] = ctx_with_ordinal
 

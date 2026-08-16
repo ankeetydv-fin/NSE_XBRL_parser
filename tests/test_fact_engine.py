@@ -174,7 +174,8 @@ def test_dimensioned_fact():
     dim = fact.dimensions[0]
     assert dim.dimension_qname.endswith("ReportableSegmentsAxis")
     assert dim.member_qname.endswith("ReportableSegments1Member")
-    assert dim.typed_value is None
+    assert dim.member_kind == "explicit"
+    assert dim.member_value is None
 
 
 def test_undimensioned_fact():
@@ -199,7 +200,7 @@ def test_exact_duplicate_preserved():
     assert len(set(fact_ids)) == len(fact_ids)
     # Each repetition sits under a distinct typed domain value (line item)
     typed_values = [
-        tuple(d.typed_value for d in f.dimensions if d.typed_value)
+        tuple(d.member_value for d in f.dimensions if d.member_kind == "typed" and d.member_value)
         for f in facts
     ]
     assert len({v for v in typed_values}) == len(facts)
@@ -428,8 +429,9 @@ def test_cross_company_consistency():
         for f in seg_facts:
             for d in f.dimensions:
                 if d.dimension_qname.endswith("ReportableSegmentsAxis"):
+                    assert d.member_kind == "explicit", f"{name}: segment should be explicitMember"
                     assert d.member_qname is not None, f"{name}: segment member missing"
-                    assert d.typed_value is None, f"{name}: segment should be explicitMember"
+                    assert d.member_value is None, f"{name}: segment should be explicitMember"
     # DescriptionOf pairing should work in all three
     for name, r in results.items():
         desc_facts = [f for f in r.facts if f.local_name.startswith("DescriptionOf")]
@@ -495,7 +497,8 @@ def test_typed_member():
     ctx = next(c for c in result.contexts if c.context_id == "c_typed")
     assert ctx.dimensions
     dim = ctx.dimensions[0]
-    assert dim.typed_value == "typed-value-123"
+    assert dim.member_kind == "typed"
+    assert dim.member_value == "typed-value-123"
     assert dim.member_qname is None
 
 

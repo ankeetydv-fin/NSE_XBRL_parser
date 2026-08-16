@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+    xmlns:test="http://example.com/test"
+    xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <xbrli:schemaRef xlink:href="test.xsd" xlink:type="simple" xmlns:xlink="http://www.w3.org/1999/xlink"/>
+  <xbrli:context id="c_prev_year">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://example.com/scheme">123</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:startDate>2024-04-01</xbrli:startDate>
+      <xbrli:endDate>2025-03-31</xbrli:endDate>
+    </xbrli:period>
+  </xbrli:context>
+  <xbrli:unit id="INR">
+    <xbrli:measure>iso4217:INR</xbrli:measure>
+  </xbrli:unit>
+  <test:Revenue contextRef="c_prev_year" unitRef="INR" decimals="0">100000</test:Revenue>
+</xbrli:xbrl>
