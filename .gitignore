@@ -6,3 +6,4 @@ data/scratch/
 *.egg-info/
 build/
 dist/
+data/raw/nse/**/p1.json
