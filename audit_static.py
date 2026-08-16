@@ -60,3 +60,37 @@ for py_file in src_dir.rglob('*.py'):
             line_no = source[:m.start()].count('\n') + 1
             context = source[max(0,m.start()-50):m.end()+50].replace('\n', ' ')
             print(f'  {py_file}:{line_no}: "{pattern}" -> ...{context}...')
+
+print()
+print('=== Phase 3A evidence layer checks ===')
+evidence_file = src_dir / 'evidence.py'
+evidence_src = evidence_file.read_text() if evidence_file.exists() else ''
+evidence_tree = ast.parse(evidence_src) if evidence_src else None
+
+phase3a_issues = []
+
+if evidence_src:
+    for forbidden_import in ('arelle', 'openai', 'anthropic', 'edgartools', 'taxonomy', 'sec_edgar'):
+        if forbidden_import in evidence_src.lower():
+            phase3a_issues.append(f'{evidence_file}: forbidden import/mention "{forbidden_import}"')
+    for forbidden_word in ('P&L', 'profit_after_tax', 'ebitda', 'net_profit'):
+        if forbidden_word in evidence_src:
+            phase3a_issues.append(f'{evidence_file}: forbidden token "{forbidden_word}"')
+    if evidence_tree is not None:
+        for node in ast.walk(evidence_tree):
+            if isinstance(node, ast.Call):
+                func = node.func
+                if isinstance(func, ast.Name) and func.id in ('sum', 'reduce', 'float'):
+                    phase3a_issues.append(f'{evidence_file}:{node.lineno}: {func.id}() call')
+            if isinstance(node, ast.Import) or isinstance(node, ast.ImportFrom):
+                names = [a.name.split('.')[0].lower() for a in node.names]
+                for name in names:
+                    if name in ('arelle', 'openai', 'anthropic', 'edgartools'):
+                        phase3a_issues.append(f'{evidence_file}:{node.lineno}: import {name}')
+else:
+    phase3a_issues.append(f'{evidence_file}: file missing')
+
+for issue in phase3a_issues:
+    print(f'  FAIL: {issue}')
+if not phase3a_issues:
+    print('  CLEAR: no aggregation, LLM, taxonomy, float, or canonical-label logic in evidence layer')

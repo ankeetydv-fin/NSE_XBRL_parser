@@ -70,6 +70,40 @@ typed value. Engine fixed; adapter updated.
 
 Full outcome: `data/scratch/arelle2/Arelle_referee_outcome.md`
 
+### Phase 2D: Context Semantics (Completed)
+- `contexts.py`: period semantics (`fy_end_instant`, `other_instant`,
+  `interim_instant`, `fy_end_duration`, `other_duration`, `interim_duration`)
+  driven by comparative-year handling, not hard-coded fiscal bounds
+- `units.py`: canonical unit fingerprinting with measure normalization
+- `facts.py`: `other_instant`/`other_duration` fields; explicit
+  `dimensions` tuple per fact (axis, member, kind, container)
+- Typed-member facts expose `raw_typed_value` verbatim XML (previously dropped)
+- Resolved layer `resolver.py`: `ResolvedContext`/`ResolvedFact` with
+  context/unit resolution and semantic classification
+- Design: `docs/phase2d_design.md`; audit: `PHASE2D_AUDIT_REPORT.md`
+- Tests: 246 passing
+
+### Phase 2.5: Information Reconnaissance (Completed)
+- Corpus-wide fact census: namespace, value-type, period, dimensions, units
+- Verdict: no taxonomy-dependent extraction, no canonical mapping, no
+  statement reconstruction required for pure evidence collection
+- Performance: single-pass snippet-index load (O(1) fact/context/unit
+  snippet lookup); TCS standalone resolution 147.4s → 0.82s
+- Design: `docs/phase2_5_xbrl_information_reconnaissance.md`
+
+### Phase 3A: Financial Fact Evidence Layer (Completed)
+- `evidence.py`: `FinancialFactEvidence` rows (one per fact) with
+  `evidence_id = fact_id`, verbatim raw XML snippets, dimension evidence
+  (explicit + typed member inner XML), `FilingMetadata` provenance,
+  deterministic JSON/CSV projections, and a human-readable evidence report
+  that displays XBRL concepts only (never canonical financial labels)
+- Fail-loud design: `EvidenceGenerationError` on any provenance or
+  structural inconsistency; zero disk I/O during generation
+- Constraints enforced by static audit + tests: no aggregation, no float,
+  no LLM, no taxonomy/Arelle, no canonical mapping
+- Design: `docs/phase3a_design.md`
+- Tests: 283 passing
+
 ## Usage
 
 ```bash
