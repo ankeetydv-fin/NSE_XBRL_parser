@@ -1,0 +1,14 @@
+{
+  "audit_status": "audited",
+  "basis": "consolidated",
+  "content_length": 94742,
+  "content_type": "application/xml",
+  "http_status": 200,
+  "period_end": "2025-03-31",
+  "retrieved_at": "2026-08-17T12:52:04.143736",
+  "seq_id": "92864",
+  "sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+  "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1447370_22052025061857_WEB.xml",
+  "submission_type": "Original",
+  "symbol": "ITC"
+}
