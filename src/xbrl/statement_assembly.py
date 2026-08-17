@@ -17,7 +17,7 @@ from .historical import (
     _first_unit_measure,
     _dim_key,
 )
-from .presentation_profile import load_merged_profile, PresentationProfile, ProfileRow
+from .presentation_profile import load_merged_profile, PresentationProfile, ProfileRow, HierarchyEntry, StatementHierarchy
 
 logger = logging.getLogger(__name__)
 
@@ -41,6 +41,12 @@ class StatementPanel:
     sections: tuple[str, ...]
     line_items: list[StatementLineItem]
     snapshot_metadata: tuple[dict, ...]
+    hierarchy: Optional[dict[str, HierarchyEntry]] = None
+
+    def to_hierarchical(self) -> Any:
+        """Return the hierarchical view of this panel (Phase 5A)."""
+        from .statement_hierarchy import build_hierarchical_panel
+        return build_hierarchical_panel(self)
 
 
 def _derive_context_signature_from_profile(
@@ -155,6 +161,7 @@ def assemble_statement_panel(
     snapshots: list[HistoricalFilingSnapshot],
     period_class_filter: str | None = "full_financial_year",
     profile: "PresentationProfile | None" = None,
+    hierarchy: "StatementHierarchy | None" = None,
 ) -> StatementPanel:
     """Assemble a statement panel from snapshots using a presentation profile.
 
@@ -170,11 +177,14 @@ def assemble_statement_panel(
     (profiles/common_indas_pl.json) is used as a safe default; callers that
     need a company-specific profile must pass one explicitly (e.g. via
     load_company_profile or load_merged_profile).
+
+    If a hierarchy is provided, it will be validated against the profile and
+    attached to the returned panel for hierarchical rendering.
     """
     if not snapshots:
         return StatementPanel(
             symbol="", basis="", audit_status="", years=(), sections=(), line_items=[],
-            snapshot_metadata=(),
+            snapshot_metadata=(), hierarchy=None,
         )
 
     financial_years = tuple(sorted({s.financial_year for s in snapshots}))
@@ -185,6 +195,11 @@ def assemble_statement_panel(
     # Load the common base P&L profile if not provided.
     if profile is None:
         profile = load_merged_profile("profiles/common_indas_pl.json")
+
+    hierarchy_map = None
+    if hierarchy is not None:
+        hierarchy.validate_against(profile)
+        hierarchy_map = dict(hierarchy.by_key)
 
     # Build mappings from profile
     # profile_by_line_item_key: line_item_key -> ProfileRow (for data rows only)
@@ -427,6 +442,7 @@ def assemble_statement_panel(
             }
             for s in sorted(snapshots, key=lambda x: x.financial_year)
         ),
+        hierarchy=hierarchy_map,
     )
 
 

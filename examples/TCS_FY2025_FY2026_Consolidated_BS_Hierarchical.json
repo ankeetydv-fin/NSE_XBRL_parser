@@ -1,0 +1,4098 @@
+{
+  "symbol": "TCS",
+  "basis": "consolidated",
+  "audit_status": "audited",
+  "years": [
+    2025,
+    2026
+  ],
+  "sections": [
+    "Balance Sheet"
+  ],
+  "hierarchy": [
+    {
+      "key": "Balance Sheet::1::ASSETS",
+      "parent_line_item_key": null,
+      "depth": 1,
+      "section_type": "header",
+      "label": "ASSETS",
+      "order": 1
+    },
+    {
+      "key": "Balance Sheet::2::Non-current assets",
+      "parent_line_item_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "header",
+      "label": "Non-current assets",
+      "order": 2
+    },
+    {
+      "key": "PropertyPlantAndEquipment",
+      "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Property, plant and equipment",
+      "order": 3
+    },
+    {
+      "key": "CapitalWorkInProgress",
+      "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Capital work-in-progress",
+      "order": 4
+    },
+    {
+      "key": "Goodwill",
+      "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Goodwill",
+      "order": 5
+    },
+    {
+      "key": "OtherIntangibleAssets",
+      "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Other intangible assets",
+      "order": 6
+    },
+    {
+      "key": "IntangibleAssetsUnderDevelopment",
+      "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Intangible assets under development",
+      "order": 7
+    },
+    {
+      "key": "InvestmentsAccountedForUsingEquityMethod",
+      "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Investments accounted for using equity method",
+      "order": 8
+    },
+    {
+      "key": "Balance Sheet::9::Non-current financial assets",
+      "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "header",
+      "label": "Non-current financial assets",
+      "order": 9
+    },
+    {
+      "key": "NoncurrentInvestments",
+      "parent_line_item_key": "Balance Sheet::9::Non-current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Non-current investments",
+      "order": 10
+    },
+    {
+      "key": "LoansNoncurrent",
+      "parent_line_item_key": "Balance Sheet::9::Non-current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Loans (non-current)",
+      "order": 11
+    },
+    {
+      "key": "OtherNoncurrentFinancialAssets",
+      "parent_line_item_key": "Balance Sheet::9::Non-current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other non-current financial assets",
+      "order": 12
+    },
+    {
+      "key": "DeferredTaxAssetsNet",
+      "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Deferred tax assets (net)",
+      "order": 13
+    },
+    {
+      "key": "OtherNoncurrentAssets",
+      "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Other non-current assets",
+      "order": 14
+    },
+    {
+      "key": "NoncurrentAssets",
+      "parent_line_item_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "subtotal",
+      "label": "Total non-current assets",
+      "order": 15
+    },
+    {
+      "key": "Balance Sheet::16::Current assets",
+      "parent_line_item_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "header",
+      "label": "Current assets",
+      "order": 16
+    },
+    {
+      "key": "Inventories",
+      "parent_line_item_key": "Balance Sheet::16::Current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Inventories",
+      "order": 17
+    },
+    {
+      "key": "Balance Sheet::18::Current financial assets",
+      "parent_line_item_key": "Balance Sheet::16::Current assets",
+      "depth": 3,
+      "section_type": "header",
+      "label": "Current financial assets",
+      "order": 18
+    },
+    {
+      "key": "CurrentInvestments",
+      "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Current investments",
+      "order": 19
+    },
+    {
+      "key": "TradeReceivablesCurrent",
+      "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Trade receivables",
+      "order": 20
+    },
+    {
+      "key": "CashAndCashEquivalents",
+      "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Cash and cash equivalents",
+      "order": 21
+    },
+    {
+      "key": "BankBalanceOtherThanCashAndCashEquivalents",
+      "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Bank balances other than cash and cash equivalents",
+      "order": 22
+    },
+    {
+      "key": "LoansCurrent",
+      "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Loans (current)",
+      "order": 23
+    },
+    {
+      "key": "OtherCurrentFinancialAssets",
+      "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other current financial assets",
+      "order": 24
+    },
+    {
+      "key": "CurrentTaxAssets",
+      "parent_line_item_key": "Balance Sheet::16::Current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Current tax assets (net)",
+      "order": 25
+    },
+    {
+      "key": "OtherCurrentAssets",
+      "parent_line_item_key": "Balance Sheet::16::Current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Other current assets",
+      "order": 26
+    },
+    {
+      "key": "CurrentAssets",
+      "parent_line_item_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "subtotal",
+      "label": "Total current assets",
+      "order": 27
+    },
+    {
+      "key": "Assets",
+      "parent_line_item_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "total",
+      "label": "TOTAL ASSETS",
+      "order": 28
+    },
+    {
+      "key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "parent_line_item_key": null,
+      "depth": 1,
+      "section_type": "header",
+      "label": "EQUITY AND LIABILITIES",
+      "order": 29
+    },
+    {
+      "key": "Balance Sheet::30::Equity",
+      "parent_line_item_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "depth": 2,
+      "section_type": "header",
+      "label": "Equity",
+      "order": 30
+    },
+    {
+      "key": "EquityShareCapital",
+      "parent_line_item_key": "Balance Sheet::30::Equity",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Equity share capital",
+      "order": 31
+    },
+    {
+      "key": "OtherEquity",
+      "parent_line_item_key": "Balance Sheet::30::Equity",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Other equity",
+      "order": 32
+    },
+    {
+      "key": "EquityAttributableToOwnersOfParent",
+      "parent_line_item_key": "Balance Sheet::30::Equity",
+      "depth": 3,
+      "section_type": "subtotal",
+      "label": "Equity attributable to owners of parent",
+      "order": 33
+    },
+    {
+      "key": "NonControllingInterest",
+      "parent_line_item_key": "Balance Sheet::30::Equity",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Non-controlling interests",
+      "order": 34
+    },
+    {
+      "key": "Equity",
+      "parent_line_item_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "depth": 2,
+      "section_type": "subtotal",
+      "label": "Total equity",
+      "order": 35
+    },
+    {
+      "key": "Balance Sheet::36::Liabilities",
+      "parent_line_item_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "depth": 2,
+      "section_type": "header",
+      "label": "Liabilities",
+      "order": 36
+    },
+    {
+      "key": "Balance Sheet::37::Non-current liabilities",
+      "parent_line_item_key": "Balance Sheet::36::Liabilities",
+      "depth": 3,
+      "section_type": "header",
+      "label": "Non-current liabilities",
+      "order": 37
+    },
+    {
+      "key": "BorrowingsNoncurrent",
+      "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Non-current borrowings",
+      "order": 38
+    },
+    {
+      "key": "OtherNoncurrentFinancialLiabilities",
+      "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other non-current financial liabilities",
+      "order": 39
+    },
+    {
+      "key": "ProvisionsNoncurrent",
+      "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Provisions (non-current)",
+      "order": 40
+    },
+    {
+      "key": "DeferredTaxLiabilitiesNet",
+      "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Deferred tax liabilities (net)",
+      "order": 41
+    },
+    {
+      "key": "OtherNoncurrentLiabilities",
+      "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other non-current liabilities",
+      "order": 42
+    },
+    {
+      "key": "NoncurrentLiabilities",
+      "parent_line_item_key": "Balance Sheet::36::Liabilities",
+      "depth": 3,
+      "section_type": "subtotal",
+      "label": "Total non-current liabilities",
+      "order": 43
+    },
+    {
+      "key": "Balance Sheet::44::Current liabilities",
+      "parent_line_item_key": "Balance Sheet::36::Liabilities",
+      "depth": 3,
+      "section_type": "header",
+      "label": "Current liabilities",
+      "order": 44
+    },
+    {
+      "key": "BorrowingsCurrent",
+      "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Current borrowings",
+      "order": 45
+    },
+    {
+      "key": "TradePayablesCurrent",
+      "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Trade payables",
+      "order": 46
+    },
+    {
+      "key": "OtherCurrentFinancialLiabilities",
+      "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other current financial liabilities",
+      "order": 47
+    },
+    {
+      "key": "ProvisionsCurrent",
+      "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Provisions (current)",
+      "order": 48
+    },
+    {
+      "key": "CurrentTaxLiabilities",
+      "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Current tax liabilities (net)",
+      "order": 49
+    },
+    {
+      "key": "OtherCurrentLiabilities",
+      "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other current liabilities",
+      "order": 50
+    },
+    {
+      "key": "CurrentLiabilities",
+      "parent_line_item_key": "Balance Sheet::36::Liabilities",
+      "depth": 3,
+      "section_type": "subtotal",
+      "label": "Total current liabilities",
+      "order": 51
+    },
+    {
+      "key": "EquityAndLiabilities",
+      "parent_line_item_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "depth": 2,
+      "section_type": "total",
+      "label": "TOTAL EQUITY AND LIABILITIES",
+      "order": 52
+    }
+  ],
+  "tree": [
+    {
+      "key": "Balance Sheet::1::ASSETS",
+      "label": "ASSETS",
+      "section_type": "header",
+      "depth": 1,
+      "parent_line_item_key": null,
+      "order": 1,
+      "children": [
+        {
+          "key": "Balance Sheet::2::Non-current assets",
+          "label": "Non-current assets",
+          "section_type": "header",
+          "depth": 2,
+          "parent_line_item_key": "Balance Sheet::1::ASSETS",
+          "order": 2,
+          "children": [
+            {
+              "key": "PropertyPlantAndEquipment",
+              "label": "Property, plant and equipment",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+              "order": 3,
+              "children": [],
+              "line_item_key": "PropertyPlantAndEquipment",
+              "observations": {
+                "2025": {
+                  "identity_id": "10355e7cddcf8fb57d6825bb1273bb0e54eb0876972242f7083fb73b78471908",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "109780000000",
+                  "raw_value": "109780000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 116,
+                  "evidence_id": "23c3054769387495",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PropertyPlantAndEquipment"
+                },
+                "2026": {
+                  "identity_id": "10355e7cddcf8fb57d6825bb1273bb0e54eb0876972242f7083fb73b78471908",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "110320000000",
+                  "raw_value": "110320000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 122,
+                  "evidence_id": "99532ad1a1043e66",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PropertyPlantAndEquipment"
+                }
+              }
+            },
+            {
+              "key": "CapitalWorkInProgress",
+              "label": "Capital work-in-progress",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+              "order": 4,
+              "children": [],
+              "line_item_key": "CapitalWorkInProgress",
+              "observations": {
+                "2025": {
+                  "identity_id": "fd586729a6705bf6deaed274654658870bebb9d3232663e416d56fd21005f8e6",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "15460000000",
+                  "raw_value": "15460000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 117,
+                  "evidence_id": "5063455b6603addb",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CapitalWorkInProgress"
+                },
+                "2026": {
+                  "identity_id": "fd586729a6705bf6deaed274654658870bebb9d3232663e416d56fd21005f8e6",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "26650000000",
+                  "raw_value": "26650000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 123,
+                  "evidence_id": "839ecacb5dae59ba",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CapitalWorkInProgress"
+                }
+              }
+            },
+            {
+              "key": "Goodwill",
+              "label": "Goodwill",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+              "order": 5,
+              "children": [],
+              "line_item_key": "Goodwill",
+              "observations": {
+                "2025": {
+                  "identity_id": "a7bba5ad16e4c491e3314d62f03ec2b934cc7d1708b68c63acfe94714beb67ee",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "18600000000",
+                  "raw_value": "18600000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 118,
+                  "evidence_id": "43ed2d290a1eb645",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Goodwill"
+                },
+                "2026": {
+                  "identity_id": "a7bba5ad16e4c491e3314d62f03ec2b934cc7d1708b68c63acfe94714beb67ee",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "91080000000",
+                  "raw_value": "91080000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 125,
+                  "evidence_id": "a44697369df74e29",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Goodwill"
+                }
+              }
+            },
+            {
+              "key": "OtherIntangibleAssets",
+              "label": "Other intangible assets",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+              "order": 6,
+              "children": [],
+              "line_item_key": "OtherIntangibleAssets",
+              "observations": {
+                "2025": {
+                  "identity_id": "4e8a410b043f03b3fbb64525ccdd1c6c188e04eae3f983cba1a3ae16e1036fb3",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "102150000000",
+                  "raw_value": "102150000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 119,
+                  "evidence_id": "1baf6d0ab6998a37",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherIntangibleAssets"
+                },
+                "2026": {
+                  "identity_id": "4e8a410b043f03b3fbb64525ccdd1c6c188e04eae3f983cba1a3ae16e1036fb3",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "112030000000",
+                  "raw_value": "112030000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 126,
+                  "evidence_id": "542bd6402b90dfd1",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherIntangibleAssets"
+                }
+              }
+            },
+            {
+              "key": "IntangibleAssetsUnderDevelopment",
+              "label": "Intangible assets under development",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+              "order": 7,
+              "children": [],
+              "line_item_key": "IntangibleAssetsUnderDevelopment",
+              "observations": {
+                "2025": {
+                  "identity_id": "16408852583dd77e522f0ad76b1eb83133319428d8a942371004b263414db076",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": null,
+                  "raw_value": null,
+                  "display_value": null,
+                  "status": "ABSENT",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": null,
+                  "evidence_id": null,
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": null,
+                  "dimensions": null,
+                  "source_concept_qname": null
+                },
+                "2026": {
+                  "identity_id": "16408852583dd77e522f0ad76b1eb83133319428d8a942371004b263414db076",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "0",
+                  "raw_value": "0",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 127,
+                  "evidence_id": "a8dc4dfabe67b34c",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IntangibleAssetsUnderDevelopment"
+                }
+              }
+            },
+            {
+              "key": "InvestmentsAccountedForUsingEquityMethod",
+              "label": "Investments accounted for using equity method",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+              "order": 8,
+              "children": [],
+              "line_item_key": "InvestmentsAccountedForUsingEquityMethod",
+              "observations": {
+                "2025": {
+                  "identity_id": "a50593b9ffe0ddb6c95d79747dfc7ab6b9458418c48fc76615738ee6426e3e81",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": null,
+                  "raw_value": null,
+                  "display_value": null,
+                  "status": "ABSENT",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": null,
+                  "evidence_id": null,
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": null,
+                  "dimensions": null,
+                  "source_concept_qname": null
+                },
+                "2026": {
+                  "identity_id": "a50593b9ffe0ddb6c95d79747dfc7ab6b9458418c48fc76615738ee6426e3e81",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "0",
+                  "raw_value": "0",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 129,
+                  "evidence_id": "9980c126061158f8",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InvestmentsAccountedForUsingEquityMethod"
+                }
+              }
+            },
+            {
+              "key": "Balance Sheet::9::Non-current financial assets",
+              "label": "Non-current financial assets",
+              "section_type": "header",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+              "order": 9,
+              "children": [
+                {
+                  "key": "NoncurrentInvestments",
+                  "label": "Non-current investments",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::9::Non-current financial assets",
+                  "order": 10,
+                  "children": [],
+                  "line_item_key": "NoncurrentInvestments",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "024dc2042618519d95deff8fedd983cbdfc71823ce5d25ca5584ab237cd182ba",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "2750000000",
+                      "raw_value": "2750000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 120,
+                      "evidence_id": "97012c4a94c95b22",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NoncurrentInvestments"
+                    },
+                    "2026": {
+                      "identity_id": "024dc2042618519d95deff8fedd983cbdfc71823ce5d25ca5584ab237cd182ba",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "2180000000",
+                      "raw_value": "2180000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 130,
+                      "evidence_id": "d428e08b67dccd12",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NoncurrentInvestments"
+                    }
+                  }
+                },
+                {
+                  "key": "LoansNoncurrent",
+                  "label": "Loans (non-current)",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::9::Non-current financial assets",
+                  "order": 11,
+                  "children": [],
+                  "line_item_key": "LoansNoncurrent",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "57fb81d9268255831ecb334c8a4bf2680942ec294eeb3577589d69b0798e8aa7",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "250000000",
+                      "raw_value": "250000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 122,
+                      "evidence_id": "5a826059ad42a17d",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}LoansNoncurrent"
+                    },
+                    "2026": {
+                      "identity_id": "57fb81d9268255831ecb334c8a4bf2680942ec294eeb3577589d69b0798e8aa7",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "7750000000",
+                      "raw_value": "7750000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 132,
+                      "evidence_id": "19b8eb9baeb4ed94",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}LoansNoncurrent"
+                    }
+                  }
+                },
+                {
+                  "key": "OtherNoncurrentFinancialAssets",
+                  "label": "Other non-current financial assets",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::9::Non-current financial assets",
+                  "order": 12,
+                  "children": [],
+                  "line_item_key": "OtherNoncurrentFinancialAssets",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "c70921f171a95aca86f9745bab7b85b9044961d5d2dd12432518240186cd247c",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "27310000000",
+                      "raw_value": "27310000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 123,
+                      "evidence_id": "5350d048458fb0ab",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentFinancialAssets"
+                    },
+                    "2026": {
+                      "identity_id": "c70921f171a95aca86f9745bab7b85b9044961d5d2dd12432518240186cd247c",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "29440000000",
+                      "raw_value": "29440000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 133,
+                      "evidence_id": "ae7716acff32e508",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentFinancialAssets"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "key": "DeferredTaxAssetsNet",
+              "label": "Deferred tax assets (net)",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+              "order": 13,
+              "children": [],
+              "line_item_key": "DeferredTaxAssetsNet",
+              "observations": {
+                "2025": {
+                  "identity_id": "0e5ebe36f4f3ebce7d33f198468d44380c19d9b405e23197cb386475244b5a90",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "35780000000",
+                  "raw_value": "35780000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 125,
+                  "evidence_id": "aa853b37cae17c42",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DeferredTaxAssetsNet"
+                },
+                "2026": {
+                  "identity_id": "0e5ebe36f4f3ebce7d33f198468d44380c19d9b405e23197cb386475244b5a90",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "44650000000",
+                  "raw_value": "44650000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 135,
+                  "evidence_id": "3bdf5e96c6a7d1c2",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTaxAssetsNet"
+                }
+              }
+            },
+            {
+              "key": "OtherNoncurrentAssets",
+              "label": "Other non-current assets",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::2::Non-current assets",
+              "order": 14,
+              "children": [],
+              "line_item_key": "OtherNoncurrentAssets",
+              "observations": {
+                "2025": {
+                  "identity_id": "565cc1808477b4332814cf258a9a261e5e3db84769fa24658a4a3e05e0b06aeb",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "52810000000",
+                  "raw_value": "52810000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 126,
+                  "evidence_id": "eafa0c3ee49874a8",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentAssets"
+                },
+                "2026": {
+                  "identity_id": "565cc1808477b4332814cf258a9a261e5e3db84769fa24658a4a3e05e0b06aeb",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "40440000000",
+                  "raw_value": "40440000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 136,
+                  "evidence_id": "97c7d47d7a8bfbc3",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentAssets"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "key": "NoncurrentAssets",
+          "label": "Total non-current assets",
+          "section_type": "subtotal",
+          "depth": 2,
+          "parent_line_item_key": "Balance Sheet::1::ASSETS",
+          "order": 15,
+          "children": [],
+          "line_item_key": "NoncurrentAssets",
+          "observations": {
+            "2025": {
+              "identity_id": "0b331ec724960c0a9faf71eb42ff0d23b2de5f0ce22483379a533eed9573e717",
+              "financial_year": 2025,
+              "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+              "value": "366180000000",
+              "raw_value": "366180000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 127,
+              "evidence_id": "66bb9b7ef25fdb5c",
+              "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NoncurrentAssets"
+            },
+            "2026": {
+              "identity_id": "0b331ec724960c0a9faf71eb42ff0d23b2de5f0ce22483379a533eed9573e717",
+              "financial_year": 2026,
+              "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+              "value": "466670000000",
+              "raw_value": "466670000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 137,
+              "evidence_id": "f0207a6e3c980cee",
+              "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NoncurrentAssets"
+            }
+          }
+        },
+        {
+          "key": "Balance Sheet::16::Current assets",
+          "label": "Current assets",
+          "section_type": "header",
+          "depth": 2,
+          "parent_line_item_key": "Balance Sheet::1::ASSETS",
+          "order": 16,
+          "children": [
+            {
+              "key": "Inventories",
+              "label": "Inventories",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::16::Current assets",
+              "order": 17,
+              "children": [],
+              "line_item_key": "Inventories",
+              "observations": {
+                "2025": {
+                  "identity_id": "ba7d4fa606259f5aec6d98d8d6d43e0e3488bf18486757a41e215f6e59d2966a",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "210000000",
+                  "raw_value": "210000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 128,
+                  "evidence_id": "e65a0fc95e297957",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Inventories"
+                },
+                "2026": {
+                  "identity_id": "ba7d4fa606259f5aec6d98d8d6d43e0e3488bf18486757a41e215f6e59d2966a",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "290000000",
+                  "raw_value": "290000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 138,
+                  "evidence_id": "30fed55c020c8b7a",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Inventories"
+                }
+              }
+            },
+            {
+              "key": "Balance Sheet::18::Current financial assets",
+              "label": "Current financial assets",
+              "section_type": "header",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::16::Current assets",
+              "order": 18,
+              "children": [
+                {
+                  "key": "CurrentInvestments",
+                  "label": "Current investments",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+                  "order": 19,
+                  "children": [],
+                  "line_item_key": "CurrentInvestments",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "87c143c0c0af32fe8ad4c580fec9c5200b0cd2511115e51ff0a97c118c692f00",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "306890000000",
+                      "raw_value": "306890000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 129,
+                      "evidence_id": "aafd610a0a99677f",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentInvestments"
+                    },
+                    "2026": {
+                      "identity_id": "87c143c0c0af32fe8ad4c580fec9c5200b0cd2511115e51ff0a97c118c692f00",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "337700000000",
+                      "raw_value": "337700000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 139,
+                      "evidence_id": "836785f38a7ac8f3",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentInvestments"
+                    }
+                  }
+                },
+                {
+                  "key": "TradeReceivablesCurrent",
+                  "label": "Trade receivables",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+                  "order": 20,
+                  "children": [],
+                  "line_item_key": "TradeReceivablesCurrent",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "d7cd0b56e1c530f5d9256ecac85cd6cec5e8e28a04260f23407e0c89f9b5ec0f",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "590460000000",
+                      "raw_value": "590460000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 130,
+                      "evidence_id": "82cb7adb23ba142e",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TradeReceivablesCurrent"
+                    },
+                    "2026": {
+                      "identity_id": "d7cd0b56e1c530f5d9256ecac85cd6cec5e8e28a04260f23407e0c89f9b5ec0f",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "677140000000",
+                      "raw_value": "677140000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 140,
+                      "evidence_id": "9cdffad61fd29493",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TradeReceivablesCurrent"
+                    }
+                  }
+                },
+                {
+                  "key": "CashAndCashEquivalents",
+                  "label": "Cash and cash equivalents",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+                  "order": 21,
+                  "children": [],
+                  "line_item_key": "CashAndCashEquivalents",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "1892712e1f095ab4ab71d53e1dda9e8cf7c2c82c38fa48671b523e247762bd53",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "83420000000",
+                      "raw_value": "83420000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 131,
+                      "evidence_id": "fbec121e801be1ea",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashAndCashEquivalents"
+                    },
+                    "2026": {
+                      "identity_id": "1892712e1f095ab4ab71d53e1dda9e8cf7c2c82c38fa48671b523e247762bd53",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "64170000000",
+                      "raw_value": "64170000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 141,
+                      "evidence_id": "37fd0cc0ab4d7b10",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashAndCashEquivalents"
+                    }
+                  }
+                },
+                {
+                  "key": "BankBalanceOtherThanCashAndCashEquivalents",
+                  "label": "Bank balances other than cash and cash equivalents",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+                  "order": 22,
+                  "children": [],
+                  "line_item_key": "BankBalanceOtherThanCashAndCashEquivalents",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "9bf9f464cad5bde7c27935ddcfb04c2c3c1b73bc88b639c1c8d216ee89dc279d",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "71210000000",
+                      "raw_value": "71210000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 132,
+                      "evidence_id": "d4a900f9f5817c4f",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BankBalanceOtherThanCashAndCashEquivalents"
+                    },
+                    "2026": {
+                      "identity_id": "9bf9f464cad5bde7c27935ddcfb04c2c3c1b73bc88b639c1c8d216ee89dc279d",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "64910000000",
+                      "raw_value": "64910000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 142,
+                      "evidence_id": "666dd7ebbce16da4",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BankBalanceOtherThanCashAndCashEquivalents"
+                    }
+                  }
+                },
+                {
+                  "key": "LoansCurrent",
+                  "label": "Loans (current)",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+                  "order": 23,
+                  "children": [],
+                  "line_item_key": "LoansCurrent",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "0b458c8bf5d9628b8611d72d2f95bd19fbeb176ed69e015440e2f27f35cdf7df",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "90000000",
+                      "raw_value": "90000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 133,
+                      "evidence_id": "0c6c29e9fb046c9f",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}LoansCurrent"
+                    },
+                    "2026": {
+                      "identity_id": "0b458c8bf5d9628b8611d72d2f95bd19fbeb176ed69e015440e2f27f35cdf7df",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "16590000000",
+                      "raw_value": "16590000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 143,
+                      "evidence_id": "2a202dda46bf99ba",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}LoansCurrent"
+                    }
+                  }
+                },
+                {
+                  "key": "OtherCurrentFinancialAssets",
+                  "label": "Other current financial assets",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::18::Current financial assets",
+                  "order": 24,
+                  "children": [],
+                  "line_item_key": "OtherCurrentFinancialAssets",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "7454278920fd64b704c7571d6c1e5c53e11ce1bda94d1ffba19e8e6dfa81b6d4",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "27420000000",
+                      "raw_value": "27420000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 134,
+                      "evidence_id": "e8f121e8ec6a6e55",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentFinancialAssets"
+                    },
+                    "2026": {
+                      "identity_id": "7454278920fd64b704c7571d6c1e5c53e11ce1bda94d1ffba19e8e6dfa81b6d4",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "18330000000",
+                      "raw_value": "18330000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 144,
+                      "evidence_id": "ce2fa7eb17613391",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentFinancialAssets"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "key": "CurrentTaxAssets",
+              "label": "Current tax assets (net)",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::16::Current assets",
+              "order": 25,
+              "children": [],
+              "line_item_key": "CurrentTaxAssets",
+              "observations": {
+                "2025": {
+                  "identity_id": "8a1f729df9353c749d96e3dfd9eae66c6b59295a79ec47a0efe7ecf021de3c2b",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "2570000000",
+                  "raw_value": "2570000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 136,
+                  "evidence_id": "c97445fd7194c6eb",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentTaxAssets"
+                },
+                "2026": {
+                  "identity_id": "8a1f729df9353c749d96e3dfd9eae66c6b59295a79ec47a0efe7ecf021de3c2b",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "12590000000",
+                  "raw_value": "12590000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 146,
+                  "evidence_id": "13353d2403bc096d",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTaxAssets"
+                }
+              }
+            },
+            {
+              "key": "OtherCurrentAssets",
+              "label": "Other current assets",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::16::Current assets",
+              "order": 26,
+              "children": [],
+              "line_item_key": "OtherCurrentAssets",
+              "observations": {
+                "2025": {
+                  "identity_id": "57a14576071fe410db7c53b7da90217e2ae90c64f65a662109b26cccf8d33d4b",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "147840000000",
+                  "raw_value": "147840000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 137,
+                  "evidence_id": "a5414b3da8a1a879",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentAssets"
+                },
+                "2026": {
+                  "identity_id": "57a14576071fe410db7c53b7da90217e2ae90c64f65a662109b26cccf8d33d4b",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "165330000000",
+                  "raw_value": "165330000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 147,
+                  "evidence_id": "155ac148ca44e87f",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentAssets"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "key": "CurrentAssets",
+          "label": "Total current assets",
+          "section_type": "subtotal",
+          "depth": 2,
+          "parent_line_item_key": "Balance Sheet::1::ASSETS",
+          "order": 27,
+          "children": [],
+          "line_item_key": "CurrentAssets",
+          "observations": {
+            "2025": {
+              "identity_id": "03bb29c34f58caf988b9300cf6033c0669e685491983acfdac9192789cc06034",
+              "financial_year": 2025,
+              "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+              "value": "1230110000000",
+              "raw_value": "1230110000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 138,
+              "evidence_id": "48167a457e25d721",
+              "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentAssets"
+            },
+            "2026": {
+              "identity_id": "03bb29c34f58caf988b9300cf6033c0669e685491983acfdac9192789cc06034",
+              "financial_year": 2026,
+              "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+              "value": "1357050000000",
+              "raw_value": "1357050000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 148,
+              "evidence_id": "243dd65215c94e6a",
+              "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentAssets"
+            }
+          }
+        },
+        {
+          "key": "Assets",
+          "label": "TOTAL ASSETS",
+          "section_type": "total",
+          "depth": 2,
+          "parent_line_item_key": "Balance Sheet::1::ASSETS",
+          "order": 28,
+          "children": [],
+          "line_item_key": "Assets",
+          "observations": {
+            "2025": {
+              "identity_id": "b1958ee7f8878a1870414433cf3ca0873089b609aefe56516b24131d5ec25b00",
+              "financial_year": 2025,
+              "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+              "value": "1596290000000",
+              "raw_value": "1596290000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 141,
+              "evidence_id": "eccbd383d7ff76ab",
+              "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Assets"
+            },
+            "2026": {
+              "identity_id": "b1958ee7f8878a1870414433cf3ca0873089b609aefe56516b24131d5ec25b00",
+              "financial_year": 2026,
+              "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+              "value": "1823720000000",
+              "raw_value": "1823720000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 151,
+              "evidence_id": "e29f494e1efe2e02",
+              "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Assets"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "label": "EQUITY AND LIABILITIES",
+      "section_type": "header",
+      "depth": 1,
+      "parent_line_item_key": null,
+      "order": 29,
+      "children": [
+        {
+          "key": "Balance Sheet::30::Equity",
+          "label": "Equity",
+          "section_type": "header",
+          "depth": 2,
+          "parent_line_item_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+          "order": 30,
+          "children": [
+            {
+              "key": "EquityShareCapital",
+              "label": "Equity share capital",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::30::Equity",
+              "order": 31,
+              "children": [],
+              "line_item_key": "EquityShareCapital",
+              "observations": {
+                "2025": {
+                  "identity_id": "3e0cdeaf2599702ab52a402bee26eaa13b3df1a8ea2e4b56db5a5ac577327c9a",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "3620000000",
+                  "raw_value": "3620000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 142,
+                  "evidence_id": "4c7f1445ad5104ef",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EquityShareCapital"
+                },
+                "2026": {
+                  "identity_id": "3e0cdeaf2599702ab52a402bee26eaa13b3df1a8ea2e4b56db5a5ac577327c9a",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "3620000000",
+                  "raw_value": "3620000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 152,
+                  "evidence_id": "7b62d26585b66322",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EquityShareCapital"
+                }
+              }
+            },
+            {
+              "key": "OtherEquity",
+              "label": "Other equity",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::30::Equity",
+              "order": 32,
+              "children": [],
+              "line_item_key": "OtherEquity",
+              "observations": {
+                "2025": {
+                  "identity_id": "a63a52e5b8cb257af9c513e26283666b74f22c82186f86e143dcf9755daefe37",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "943940000000",
+                  "raw_value": "943940000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 143,
+                  "evidence_id": "78edc8ace82faf54",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherEquity"
+                },
+                "2026": {
+                  "identity_id": "a63a52e5b8cb257af9c513e26283666b74f22c82186f86e143dcf9755daefe37",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "1068780000000",
+                  "raw_value": "1068780000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 153,
+                  "evidence_id": "8b30ac835f04e6fe",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherEquity"
+                }
+              }
+            },
+            {
+              "key": "EquityAttributableToOwnersOfParent",
+              "label": "Equity attributable to owners of parent",
+              "section_type": "subtotal",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::30::Equity",
+              "order": 33,
+              "children": [],
+              "line_item_key": "EquityAttributableToOwnersOfParent",
+              "observations": {
+                "2025": {
+                  "identity_id": "ff84ee830ecc88aad0112df8ab5edf801050907068845f99b45a5c85a524d188",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "947560000000",
+                  "raw_value": "947560000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 144,
+                  "evidence_id": "47cbe1f7e373bc76",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EquityAttributableToOwnersOfParent"
+                },
+                "2026": {
+                  "identity_id": "ff84ee830ecc88aad0112df8ab5edf801050907068845f99b45a5c85a524d188",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "1072400000000",
+                  "raw_value": "1072400000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 154,
+                  "evidence_id": "3dae3e9def036697",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EquityAttributableToOwnersOfParent"
+                }
+              }
+            },
+            {
+              "key": "NonControllingInterest",
+              "label": "Non-controlling interests",
+              "section_type": "data",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::30::Equity",
+              "order": 34,
+              "children": [],
+              "line_item_key": "NonControllingInterest",
+              "observations": {
+                "2025": {
+                  "identity_id": "01f37d8e9b791bc0b768e610a41e27930c0fff95ebe4aff2820c6e64d15eb511",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "10150000000",
+                  "raw_value": "10150000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 145,
+                  "evidence_id": "9b445eaa7e752f8c",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NonControllingInterest"
+                },
+                "2026": {
+                  "identity_id": "01f37d8e9b791bc0b768e610a41e27930c0fff95ebe4aff2820c6e64d15eb511",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "12380000000",
+                  "raw_value": "12380000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 155,
+                  "evidence_id": "ff17bbb5e404b5a8",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NonControllingInterest"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "key": "Equity",
+          "label": "Total equity",
+          "section_type": "subtotal",
+          "depth": 2,
+          "parent_line_item_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+          "order": 35,
+          "children": [],
+          "line_item_key": "Equity",
+          "observations": {
+            "2025": {
+              "identity_id": "8e38f71736e58bce549ec6f6996d1035308613e69fe1bee9041b989ffc9be049",
+              "financial_year": 2025,
+              "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+              "value": "957710000000",
+              "raw_value": "957710000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 146,
+              "evidence_id": "faccd3e73c1dda08",
+              "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Equity"
+            },
+            "2026": {
+              "identity_id": "8e38f71736e58bce549ec6f6996d1035308613e69fe1bee9041b989ffc9be049",
+              "financial_year": 2026,
+              "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+              "value": "1084780000000",
+              "raw_value": "1084780000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 156,
+              "evidence_id": "c14e49784c473ac1",
+              "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Equity"
+            }
+          }
+        },
+        {
+          "key": "Balance Sheet::36::Liabilities",
+          "label": "Liabilities",
+          "section_type": "header",
+          "depth": 2,
+          "parent_line_item_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+          "order": 36,
+          "children": [
+            {
+              "key": "Balance Sheet::37::Non-current liabilities",
+              "label": "Non-current liabilities",
+              "section_type": "header",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::36::Liabilities",
+              "order": 37,
+              "children": [
+                {
+                  "key": "BorrowingsNoncurrent",
+                  "label": "Non-current borrowings",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+                  "order": 38,
+                  "children": [],
+                  "line_item_key": "BorrowingsNoncurrent",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "af046a8b1ca85b758a176f21b7ab7a5fb6687ff65a3afd36eb8b0b26ea2ce881",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "0",
+                      "raw_value": "0",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 147,
+                      "evidence_id": "aeed8cbede36dd99",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BorrowingsNoncurrent"
+                    },
+                    "2026": {
+                      "identity_id": "af046a8b1ca85b758a176f21b7ab7a5fb6687ff65a3afd36eb8b0b26ea2ce881",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "0",
+                      "raw_value": "0",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 157,
+                      "evidence_id": "258631c9aad4ce60",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BorrowingsNoncurrent"
+                    }
+                  }
+                },
+                {
+                  "key": "OtherNoncurrentFinancialLiabilities",
+                  "label": "Other non-current financial liabilities",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+                  "order": 39,
+                  "children": [],
+                  "line_item_key": "OtherNoncurrentFinancialLiabilities",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "5113b69d14ce54cd74e8087e9bd9ab4208bb8a0e9ae3156c74774cac18415d9e",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "85180000000",
+                      "raw_value": "85180000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 151,
+                      "evidence_id": "2d95968e1041d8af",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentFinancialLiabilities"
+                    },
+                    "2026": {
+                      "identity_id": "5113b69d14ce54cd74e8087e9bd9ab4208bb8a0e9ae3156c74774cac18415d9e",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "101670000000",
+                      "raw_value": "101670000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 161,
+                      "evidence_id": "fe02ca3ab06734d3",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentFinancialLiabilities"
+                    }
+                  }
+                },
+                {
+                  "key": "ProvisionsNoncurrent",
+                  "label": "Provisions (non-current)",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+                  "order": 40,
+                  "children": [],
+                  "line_item_key": "ProvisionsNoncurrent",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "62715ed874a3b3594a114a5ca03c29147eb2a95d032b34bea6fe6a93c5d96d79",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "0",
+                      "raw_value": "0",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 153,
+                      "evidence_id": "b9553a85a5be47b8",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProvisionsNoncurrent"
+                    },
+                    "2026": {
+                      "identity_id": "62715ed874a3b3594a114a5ca03c29147eb2a95d032b34bea6fe6a93c5d96d79",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "0",
+                      "raw_value": "0",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 163,
+                      "evidence_id": "c8cfb735df7a08aa",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProvisionsNoncurrent"
+                    }
+                  }
+                },
+                {
+                  "key": "DeferredTaxLiabilitiesNet",
+                  "label": "Deferred tax liabilities (net)",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+                  "order": 41,
+                  "children": [],
+                  "line_item_key": "DeferredTaxLiabilitiesNet",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "a7910bb5c33a605a02ebc40d1b616d15716186cf86dc01716e08ee68a446ddb4",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "9800000000",
+                      "raw_value": "9800000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 154,
+                      "evidence_id": "0a527c4edda35b6b",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DeferredTaxLiabilitiesNet"
+                    },
+                    "2026": {
+                      "identity_id": "a7910bb5c33a605a02ebc40d1b616d15716186cf86dc01716e08ee68a446ddb4",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "12050000000",
+                      "raw_value": "12050000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 164,
+                      "evidence_id": "a3276ab347a47b2b",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTaxLiabilitiesNet"
+                    }
+                  }
+                },
+                {
+                  "key": "OtherNoncurrentLiabilities",
+                  "label": "Other non-current liabilities",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::37::Non-current liabilities",
+                  "order": 42,
+                  "children": [],
+                  "line_item_key": "OtherNoncurrentLiabilities",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "69371ec68be2a7eb152c8167c60951d7a79da3826a43327b11d9490f0eb907c0",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "13590000000",
+                      "raw_value": "13590000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 155,
+                      "evidence_id": "d52fd56f50a7c203",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentLiabilities"
+                    },
+                    "2026": {
+                      "identity_id": "69371ec68be2a7eb152c8167c60951d7a79da3826a43327b11d9490f0eb907c0",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "16080000000",
+                      "raw_value": "16080000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 166,
+                      "evidence_id": "d791d4db70d5d65d",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentLiabilities"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "key": "NoncurrentLiabilities",
+              "label": "Total non-current liabilities",
+              "section_type": "subtotal",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::36::Liabilities",
+              "order": 43,
+              "children": [],
+              "line_item_key": "NoncurrentLiabilities",
+              "observations": {
+                "2025": {
+                  "identity_id": "f7ca5c24f49a0c14ed2db11eee15effc06c8ffbdbccf3f8cd0bb28c310f5e25e",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "108570000000",
+                  "raw_value": "108570000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 156,
+                  "evidence_id": "17f0176f36da2e4f",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NoncurrentLiabilities"
+                },
+                "2026": {
+                  "identity_id": "f7ca5c24f49a0c14ed2db11eee15effc06c8ffbdbccf3f8cd0bb28c310f5e25e",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "129800000000",
+                  "raw_value": "129800000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 167,
+                  "evidence_id": "b7bdf3e03d651a0b",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NoncurrentLiabilities"
+                }
+              }
+            },
+            {
+              "key": "Balance Sheet::44::Current liabilities",
+              "label": "Current liabilities",
+              "section_type": "header",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::36::Liabilities",
+              "order": 44,
+              "children": [
+                {
+                  "key": "BorrowingsCurrent",
+                  "label": "Current borrowings",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+                  "order": 45,
+                  "children": [],
+                  "line_item_key": "BorrowingsCurrent",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "d8d90e5ba0a7b5df0be996f2acee0308a5ad125bb468986c57d44ebe5085ffd3",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "0",
+                      "raw_value": "0",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 157,
+                      "evidence_id": "4a2c8f825b3491dd",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BorrowingsCurrent"
+                    },
+                    "2026": {
+                      "identity_id": "d8d90e5ba0a7b5df0be996f2acee0308a5ad125bb468986c57d44ebe5085ffd3",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "0",
+                      "raw_value": "0",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 168,
+                      "evidence_id": "5af4bde56e32cee3",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BorrowingsCurrent"
+                    }
+                  }
+                },
+                {
+                  "key": "TradePayablesCurrent",
+                  "label": "Trade payables",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+                  "order": 46,
+                  "children": [],
+                  "line_item_key": "TradePayablesCurrent",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "f0fd52cde89dba208addf3cf3d07fc93481b04b652123ea77e659d9b84dd35a5",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "139090000000",
+                      "raw_value": "139090000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 160,
+                      "evidence_id": "fe3fb32dd54defa5",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TradePayablesCurrent"
+                    },
+                    "2026": {
+                      "identity_id": "f0fd52cde89dba208addf3cf3d07fc93481b04b652123ea77e659d9b84dd35a5",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "148080000000",
+                      "raw_value": "148080000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 171,
+                      "evidence_id": "678dbefd5f33ff15",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TradePayablesCurrent"
+                    }
+                  }
+                },
+                {
+                  "key": "OtherCurrentFinancialLiabilities",
+                  "label": "Other current financial liabilities",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+                  "order": 47,
+                  "children": [],
+                  "line_item_key": "OtherCurrentFinancialLiabilities",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "17d50a099bef4b3b2424f759e30e11b05c95b0d8cf32635d6999157e45ca9eb3",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "100960000000",
+                      "raw_value": "100960000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 161,
+                      "evidence_id": "cdfdeaa0d533209a",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentFinancialLiabilities"
+                    },
+                    "2026": {
+                      "identity_id": "17d50a099bef4b3b2424f759e30e11b05c95b0d8cf32635d6999157e45ca9eb3",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "130240000000",
+                      "raw_value": "130240000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 172,
+                      "evidence_id": "4f1dec04b2004e21",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentFinancialLiabilities"
+                    }
+                  }
+                },
+                {
+                  "key": "ProvisionsCurrent",
+                  "label": "Provisions (current)",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+                  "order": 48,
+                  "children": [],
+                  "line_item_key": "ProvisionsCurrent",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "e780fae638e0bdc20eaa17f2c156b2a500ea2ae36e1809431fddc477d8635c40",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "1800000000",
+                      "raw_value": "1800000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 164,
+                      "evidence_id": "7d8e018ad4d0dc5f",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProvisionsCurrent"
+                    },
+                    "2026": {
+                      "identity_id": "e780fae638e0bdc20eaa17f2c156b2a500ea2ae36e1809431fddc477d8635c40",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "13780000000",
+                      "raw_value": "13780000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 175,
+                      "evidence_id": "2496c8f77fe1f31b",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProvisionsCurrent"
+                    }
+                  }
+                },
+                {
+                  "key": "CurrentTaxLiabilities",
+                  "label": "Current tax liabilities (net)",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+                  "order": 49,
+                  "children": [],
+                  "line_item_key": "CurrentTaxLiabilities",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "89a4e06b8ac1797cd5339f12fdbe8d1556713e50a68714d0c77c60894ad22103",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "127150000000",
+                      "raw_value": "127150000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 165,
+                      "evidence_id": "cc0ab228406e42dc",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentTaxLiabilities"
+                    },
+                    "2026": {
+                      "identity_id": "89a4e06b8ac1797cd5339f12fdbe8d1556713e50a68714d0c77c60894ad22103",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "147510000000",
+                      "raw_value": "147510000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 176,
+                      "evidence_id": "f8cbcd69e65d2632",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTaxLiabilities"
+                    }
+                  }
+                },
+                {
+                  "key": "OtherCurrentLiabilities",
+                  "label": "Other current liabilities",
+                  "section_type": "data",
+                  "depth": 4,
+                  "parent_line_item_key": "Balance Sheet::44::Current liabilities",
+                  "order": 50,
+                  "children": [],
+                  "line_item_key": "OtherCurrentLiabilities",
+                  "observations": {
+                    "2025": {
+                      "identity_id": "f839216862a0e8b9de8ad0ea35f25780cf3522a918c24c347a7dfbb800a10db4",
+                      "financial_year": 2025,
+                      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                      "value": "161010000000",
+                      "raw_value": "161010000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 163,
+                      "evidence_id": "68582c95e355918a",
+                      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentLiabilities"
+                    },
+                    "2026": {
+                      "identity_id": "f839216862a0e8b9de8ad0ea35f25780cf3522a918c24c347a7dfbb800a10db4",
+                      "financial_year": 2026,
+                      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                      "value": "169530000000",
+                      "raw_value": "169530000000",
+                      "display_value": null,
+                      "status": "OBSERVED",
+                      "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                      "source_ordinal": 174,
+                      "evidence_id": "2b728d09375f15e2",
+                      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                      "period_class": "fy_end_instant",
+                      "dimensions": null,
+                      "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentLiabilities"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "key": "CurrentLiabilities",
+              "label": "Total current liabilities",
+              "section_type": "subtotal",
+              "depth": 3,
+              "parent_line_item_key": "Balance Sheet::36::Liabilities",
+              "order": 51,
+              "children": [],
+              "line_item_key": "CurrentLiabilities",
+              "observations": {
+                "2025": {
+                  "identity_id": "47164bd3abfecbd0db1d5c74c34bfad2f7abb39d765b13751b837e1661d26fe5",
+                  "financial_year": 2025,
+                  "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+                  "value": "530010000000",
+                  "raw_value": "530010000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 167,
+                  "evidence_id": "dff70f51213bf455",
+                  "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentLiabilities"
+                },
+                "2026": {
+                  "identity_id": "47164bd3abfecbd0db1d5c74c34bfad2f7abb39d765b13751b837e1661d26fe5",
+                  "financial_year": 2026,
+                  "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+                  "value": "609140000000",
+                  "raw_value": "609140000000",
+                  "display_value": null,
+                  "status": "OBSERVED",
+                  "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+                  "source_ordinal": 178,
+                  "evidence_id": "c1121dda32baa2da",
+                  "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+                  "period_class": "fy_end_instant",
+                  "dimensions": null,
+                  "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentLiabilities"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "key": "EquityAndLiabilities",
+          "label": "TOTAL EQUITY AND LIABILITIES",
+          "section_type": "total",
+          "depth": 2,
+          "parent_line_item_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+          "order": 52,
+          "children": [],
+          "line_item_key": "EquityAndLiabilities",
+          "observations": {
+            "2025": {
+              "identity_id": "3976b57f2af27c7c4ffe563f81ab929a163d1b870ee52c8a3982c44a32e66e04",
+              "financial_year": 2025,
+              "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+              "value": "1596290000000",
+              "raw_value": "1596290000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 171,
+              "evidence_id": "b6886fada01ce165",
+              "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EquityAndLiabilities"
+            },
+            "2026": {
+              "identity_id": "3976b57f2af27c7c4ffe563f81ab929a163d1b870ee52c8a3982c44a32e66e04",
+              "financial_year": 2026,
+              "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+              "value": "1823720000000",
+              "raw_value": "1823720000000",
+              "display_value": null,
+              "status": "OBSERVED",
+              "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+              "source_ordinal": 182,
+              "evidence_id": "0c3ea8586800f876",
+              "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+              "period_class": "fy_end_instant",
+              "dimensions": null,
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EquityAndLiabilities"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "line_items": [
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Property, plant and equipment",
+      "source_concept_qname": "PropertyPlantAndEquipment",
+      "identity_id": "10355e7cddcf8fb57d6825bb1273bb0e54eb0876972242f7083fb73b78471908",
+      "observations": {
+        "2025": {
+          "identity_id": "10355e7cddcf8fb57d6825bb1273bb0e54eb0876972242f7083fb73b78471908",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "109780000000",
+          "raw_value": "109780000000",
+          "display_value": "₹10,978 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 116,
+          "evidence_id": "23c3054769387495",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PropertyPlantAndEquipment"
+        },
+        "2026": {
+          "identity_id": "10355e7cddcf8fb57d6825bb1273bb0e54eb0876972242f7083fb73b78471908",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "110320000000",
+          "raw_value": "110320000000",
+          "display_value": "₹11,032 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 122,
+          "evidence_id": "99532ad1a1043e66",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PropertyPlantAndEquipment"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Capital work-in-progress",
+      "source_concept_qname": "CapitalWorkInProgress",
+      "identity_id": "fd586729a6705bf6deaed274654658870bebb9d3232663e416d56fd21005f8e6",
+      "observations": {
+        "2025": {
+          "identity_id": "fd586729a6705bf6deaed274654658870bebb9d3232663e416d56fd21005f8e6",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "15460000000",
+          "raw_value": "15460000000",
+          "display_value": "₹1,546 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 117,
+          "evidence_id": "5063455b6603addb",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CapitalWorkInProgress"
+        },
+        "2026": {
+          "identity_id": "fd586729a6705bf6deaed274654658870bebb9d3232663e416d56fd21005f8e6",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "26650000000",
+          "raw_value": "26650000000",
+          "display_value": "₹2,665 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 123,
+          "evidence_id": "839ecacb5dae59ba",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CapitalWorkInProgress"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Goodwill",
+      "source_concept_qname": "Goodwill",
+      "identity_id": "a7bba5ad16e4c491e3314d62f03ec2b934cc7d1708b68c63acfe94714beb67ee",
+      "observations": {
+        "2025": {
+          "identity_id": "a7bba5ad16e4c491e3314d62f03ec2b934cc7d1708b68c63acfe94714beb67ee",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "18600000000",
+          "raw_value": "18600000000",
+          "display_value": "₹1,860 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 118,
+          "evidence_id": "43ed2d290a1eb645",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Goodwill"
+        },
+        "2026": {
+          "identity_id": "a7bba5ad16e4c491e3314d62f03ec2b934cc7d1708b68c63acfe94714beb67ee",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "91080000000",
+          "raw_value": "91080000000",
+          "display_value": "₹9,108 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 125,
+          "evidence_id": "a44697369df74e29",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Goodwill"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other intangible assets",
+      "source_concept_qname": "OtherIntangibleAssets",
+      "identity_id": "4e8a410b043f03b3fbb64525ccdd1c6c188e04eae3f983cba1a3ae16e1036fb3",
+      "observations": {
+        "2025": {
+          "identity_id": "4e8a410b043f03b3fbb64525ccdd1c6c188e04eae3f983cba1a3ae16e1036fb3",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "102150000000",
+          "raw_value": "102150000000",
+          "display_value": "₹10,215 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 119,
+          "evidence_id": "1baf6d0ab6998a37",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherIntangibleAssets"
+        },
+        "2026": {
+          "identity_id": "4e8a410b043f03b3fbb64525ccdd1c6c188e04eae3f983cba1a3ae16e1036fb3",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "112030000000",
+          "raw_value": "112030000000",
+          "display_value": "₹11,203 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 126,
+          "evidence_id": "542bd6402b90dfd1",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherIntangibleAssets"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Intangible assets under development",
+      "source_concept_qname": "IntangibleAssetsUnderDevelopment",
+      "identity_id": "16408852583dd77e522f0ad76b1eb83133319428d8a942371004b263414db076",
+      "observations": {
+        "2025": {
+          "identity_id": "16408852583dd77e522f0ad76b1eb83133319428d8a942371004b263414db076",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": null,
+          "raw_value": null,
+          "display_value": null,
+          "status": "ABSENT",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": null,
+          "evidence_id": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": null,
+          "dimensions": null,
+          "source_concept_qname": null
+        },
+        "2026": {
+          "identity_id": "16408852583dd77e522f0ad76b1eb83133319428d8a942371004b263414db076",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 127,
+          "evidence_id": "a8dc4dfabe67b34c",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IntangibleAssetsUnderDevelopment"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Investments accounted for using equity method",
+      "source_concept_qname": "InvestmentsAccountedForUsingEquityMethod",
+      "identity_id": "a50593b9ffe0ddb6c95d79747dfc7ab6b9458418c48fc76615738ee6426e3e81",
+      "observations": {
+        "2025": {
+          "identity_id": "a50593b9ffe0ddb6c95d79747dfc7ab6b9458418c48fc76615738ee6426e3e81",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": null,
+          "raw_value": null,
+          "display_value": null,
+          "status": "ABSENT",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": null,
+          "evidence_id": null,
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": null,
+          "dimensions": null,
+          "source_concept_qname": null
+        },
+        "2026": {
+          "identity_id": "a50593b9ffe0ddb6c95d79747dfc7ab6b9458418c48fc76615738ee6426e3e81",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 129,
+          "evidence_id": "9980c126061158f8",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InvestmentsAccountedForUsingEquityMethod"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Non-current investments",
+      "source_concept_qname": "NoncurrentInvestments",
+      "identity_id": "024dc2042618519d95deff8fedd983cbdfc71823ce5d25ca5584ab237cd182ba",
+      "observations": {
+        "2025": {
+          "identity_id": "024dc2042618519d95deff8fedd983cbdfc71823ce5d25ca5584ab237cd182ba",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "2750000000",
+          "raw_value": "2750000000",
+          "display_value": "₹275 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 120,
+          "evidence_id": "97012c4a94c95b22",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NoncurrentInvestments"
+        },
+        "2026": {
+          "identity_id": "024dc2042618519d95deff8fedd983cbdfc71823ce5d25ca5584ab237cd182ba",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "2180000000",
+          "raw_value": "2180000000",
+          "display_value": "₹218 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 130,
+          "evidence_id": "d428e08b67dccd12",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NoncurrentInvestments"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Loans (non-current)",
+      "source_concept_qname": "LoansNoncurrent",
+      "identity_id": "57fb81d9268255831ecb334c8a4bf2680942ec294eeb3577589d69b0798e8aa7",
+      "observations": {
+        "2025": {
+          "identity_id": "57fb81d9268255831ecb334c8a4bf2680942ec294eeb3577589d69b0798e8aa7",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "250000000",
+          "raw_value": "250000000",
+          "display_value": "₹25 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 122,
+          "evidence_id": "5a826059ad42a17d",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}LoansNoncurrent"
+        },
+        "2026": {
+          "identity_id": "57fb81d9268255831ecb334c8a4bf2680942ec294eeb3577589d69b0798e8aa7",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "7750000000",
+          "raw_value": "7750000000",
+          "display_value": "₹775 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 132,
+          "evidence_id": "19b8eb9baeb4ed94",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}LoansNoncurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other non-current financial assets",
+      "source_concept_qname": "OtherNoncurrentFinancialAssets",
+      "identity_id": "c70921f171a95aca86f9745bab7b85b9044961d5d2dd12432518240186cd247c",
+      "observations": {
+        "2025": {
+          "identity_id": "c70921f171a95aca86f9745bab7b85b9044961d5d2dd12432518240186cd247c",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "27310000000",
+          "raw_value": "27310000000",
+          "display_value": "₹2,731 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 123,
+          "evidence_id": "5350d048458fb0ab",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentFinancialAssets"
+        },
+        "2026": {
+          "identity_id": "c70921f171a95aca86f9745bab7b85b9044961d5d2dd12432518240186cd247c",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "29440000000",
+          "raw_value": "29440000000",
+          "display_value": "₹2,944 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 133,
+          "evidence_id": "ae7716acff32e508",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentFinancialAssets"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Deferred tax assets (net)",
+      "source_concept_qname": "DeferredTaxAssetsNet",
+      "identity_id": "0e5ebe36f4f3ebce7d33f198468d44380c19d9b405e23197cb386475244b5a90",
+      "observations": {
+        "2025": {
+          "identity_id": "0e5ebe36f4f3ebce7d33f198468d44380c19d9b405e23197cb386475244b5a90",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "35780000000",
+          "raw_value": "35780000000",
+          "display_value": "₹3,578 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 125,
+          "evidence_id": "aa853b37cae17c42",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DeferredTaxAssetsNet"
+        },
+        "2026": {
+          "identity_id": "0e5ebe36f4f3ebce7d33f198468d44380c19d9b405e23197cb386475244b5a90",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "44650000000",
+          "raw_value": "44650000000",
+          "display_value": "₹4,465 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 135,
+          "evidence_id": "3bdf5e96c6a7d1c2",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTaxAssetsNet"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other non-current assets",
+      "source_concept_qname": "OtherNoncurrentAssets",
+      "identity_id": "565cc1808477b4332814cf258a9a261e5e3db84769fa24658a4a3e05e0b06aeb",
+      "observations": {
+        "2025": {
+          "identity_id": "565cc1808477b4332814cf258a9a261e5e3db84769fa24658a4a3e05e0b06aeb",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "52810000000",
+          "raw_value": "52810000000",
+          "display_value": "₹5,281 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 126,
+          "evidence_id": "eafa0c3ee49874a8",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentAssets"
+        },
+        "2026": {
+          "identity_id": "565cc1808477b4332814cf258a9a261e5e3db84769fa24658a4a3e05e0b06aeb",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "40440000000",
+          "raw_value": "40440000000",
+          "display_value": "₹4,044 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 136,
+          "evidence_id": "97c7d47d7a8bfbc3",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentAssets"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Total non-current assets",
+      "source_concept_qname": "NoncurrentAssets",
+      "identity_id": "0b331ec724960c0a9faf71eb42ff0d23b2de5f0ce22483379a533eed9573e717",
+      "observations": {
+        "2025": {
+          "identity_id": "0b331ec724960c0a9faf71eb42ff0d23b2de5f0ce22483379a533eed9573e717",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "366180000000",
+          "raw_value": "366180000000",
+          "display_value": "₹36,618 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 127,
+          "evidence_id": "66bb9b7ef25fdb5c",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NoncurrentAssets"
+        },
+        "2026": {
+          "identity_id": "0b331ec724960c0a9faf71eb42ff0d23b2de5f0ce22483379a533eed9573e717",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "466670000000",
+          "raw_value": "466670000000",
+          "display_value": "₹46,667 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 137,
+          "evidence_id": "f0207a6e3c980cee",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NoncurrentAssets"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Inventories",
+      "source_concept_qname": "Inventories",
+      "identity_id": "ba7d4fa606259f5aec6d98d8d6d43e0e3488bf18486757a41e215f6e59d2966a",
+      "observations": {
+        "2025": {
+          "identity_id": "ba7d4fa606259f5aec6d98d8d6d43e0e3488bf18486757a41e215f6e59d2966a",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "210000000",
+          "raw_value": "210000000",
+          "display_value": "₹21 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 128,
+          "evidence_id": "e65a0fc95e297957",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Inventories"
+        },
+        "2026": {
+          "identity_id": "ba7d4fa606259f5aec6d98d8d6d43e0e3488bf18486757a41e215f6e59d2966a",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "290000000",
+          "raw_value": "290000000",
+          "display_value": "₹29 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 138,
+          "evidence_id": "30fed55c020c8b7a",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Inventories"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Current investments",
+      "source_concept_qname": "CurrentInvestments",
+      "identity_id": "87c143c0c0af32fe8ad4c580fec9c5200b0cd2511115e51ff0a97c118c692f00",
+      "observations": {
+        "2025": {
+          "identity_id": "87c143c0c0af32fe8ad4c580fec9c5200b0cd2511115e51ff0a97c118c692f00",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "306890000000",
+          "raw_value": "306890000000",
+          "display_value": "₹30,689 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 129,
+          "evidence_id": "aafd610a0a99677f",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentInvestments"
+        },
+        "2026": {
+          "identity_id": "87c143c0c0af32fe8ad4c580fec9c5200b0cd2511115e51ff0a97c118c692f00",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "337700000000",
+          "raw_value": "337700000000",
+          "display_value": "₹33,770 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 139,
+          "evidence_id": "836785f38a7ac8f3",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentInvestments"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Trade receivables",
+      "source_concept_qname": "TradeReceivablesCurrent",
+      "identity_id": "d7cd0b56e1c530f5d9256ecac85cd6cec5e8e28a04260f23407e0c89f9b5ec0f",
+      "observations": {
+        "2025": {
+          "identity_id": "d7cd0b56e1c530f5d9256ecac85cd6cec5e8e28a04260f23407e0c89f9b5ec0f",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "590460000000",
+          "raw_value": "590460000000",
+          "display_value": "₹59,046 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 130,
+          "evidence_id": "82cb7adb23ba142e",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TradeReceivablesCurrent"
+        },
+        "2026": {
+          "identity_id": "d7cd0b56e1c530f5d9256ecac85cd6cec5e8e28a04260f23407e0c89f9b5ec0f",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "677140000000",
+          "raw_value": "677140000000",
+          "display_value": "₹67,714 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 140,
+          "evidence_id": "9cdffad61fd29493",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TradeReceivablesCurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Cash and cash equivalents",
+      "source_concept_qname": "CashAndCashEquivalents",
+      "identity_id": "1892712e1f095ab4ab71d53e1dda9e8cf7c2c82c38fa48671b523e247762bd53",
+      "observations": {
+        "2025": {
+          "identity_id": "1892712e1f095ab4ab71d53e1dda9e8cf7c2c82c38fa48671b523e247762bd53",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "83420000000",
+          "raw_value": "83420000000",
+          "display_value": "₹8,342 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 131,
+          "evidence_id": "fbec121e801be1ea",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashAndCashEquivalents"
+        },
+        "2026": {
+          "identity_id": "1892712e1f095ab4ab71d53e1dda9e8cf7c2c82c38fa48671b523e247762bd53",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "64170000000",
+          "raw_value": "64170000000",
+          "display_value": "₹6,417 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 141,
+          "evidence_id": "37fd0cc0ab4d7b10",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashAndCashEquivalents"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Bank balances other than cash and cash equivalents",
+      "source_concept_qname": "BankBalanceOtherThanCashAndCashEquivalents",
+      "identity_id": "9bf9f464cad5bde7c27935ddcfb04c2c3c1b73bc88b639c1c8d216ee89dc279d",
+      "observations": {
+        "2025": {
+          "identity_id": "9bf9f464cad5bde7c27935ddcfb04c2c3c1b73bc88b639c1c8d216ee89dc279d",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "71210000000",
+          "raw_value": "71210000000",
+          "display_value": "₹7,121 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 132,
+          "evidence_id": "d4a900f9f5817c4f",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BankBalanceOtherThanCashAndCashEquivalents"
+        },
+        "2026": {
+          "identity_id": "9bf9f464cad5bde7c27935ddcfb04c2c3c1b73bc88b639c1c8d216ee89dc279d",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "64910000000",
+          "raw_value": "64910000000",
+          "display_value": "₹6,491 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 142,
+          "evidence_id": "666dd7ebbce16da4",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BankBalanceOtherThanCashAndCashEquivalents"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Loans (current)",
+      "source_concept_qname": "LoansCurrent",
+      "identity_id": "0b458c8bf5d9628b8611d72d2f95bd19fbeb176ed69e015440e2f27f35cdf7df",
+      "observations": {
+        "2025": {
+          "identity_id": "0b458c8bf5d9628b8611d72d2f95bd19fbeb176ed69e015440e2f27f35cdf7df",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "90000000",
+          "raw_value": "90000000",
+          "display_value": "₹9 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 133,
+          "evidence_id": "0c6c29e9fb046c9f",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}LoansCurrent"
+        },
+        "2026": {
+          "identity_id": "0b458c8bf5d9628b8611d72d2f95bd19fbeb176ed69e015440e2f27f35cdf7df",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "16590000000",
+          "raw_value": "16590000000",
+          "display_value": "₹1,659 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 143,
+          "evidence_id": "2a202dda46bf99ba",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}LoansCurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other current financial assets",
+      "source_concept_qname": "OtherCurrentFinancialAssets",
+      "identity_id": "7454278920fd64b704c7571d6c1e5c53e11ce1bda94d1ffba19e8e6dfa81b6d4",
+      "observations": {
+        "2025": {
+          "identity_id": "7454278920fd64b704c7571d6c1e5c53e11ce1bda94d1ffba19e8e6dfa81b6d4",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "27420000000",
+          "raw_value": "27420000000",
+          "display_value": "₹2,742 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 134,
+          "evidence_id": "e8f121e8ec6a6e55",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentFinancialAssets"
+        },
+        "2026": {
+          "identity_id": "7454278920fd64b704c7571d6c1e5c53e11ce1bda94d1ffba19e8e6dfa81b6d4",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "18330000000",
+          "raw_value": "18330000000",
+          "display_value": "₹1,833 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 144,
+          "evidence_id": "ce2fa7eb17613391",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentFinancialAssets"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Current tax assets (net)",
+      "source_concept_qname": "CurrentTaxAssets",
+      "identity_id": "8a1f729df9353c749d96e3dfd9eae66c6b59295a79ec47a0efe7ecf021de3c2b",
+      "observations": {
+        "2025": {
+          "identity_id": "8a1f729df9353c749d96e3dfd9eae66c6b59295a79ec47a0efe7ecf021de3c2b",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "2570000000",
+          "raw_value": "2570000000",
+          "display_value": "₹257 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 136,
+          "evidence_id": "c97445fd7194c6eb",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentTaxAssets"
+        },
+        "2026": {
+          "identity_id": "8a1f729df9353c749d96e3dfd9eae66c6b59295a79ec47a0efe7ecf021de3c2b",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "12590000000",
+          "raw_value": "12590000000",
+          "display_value": "₹1,259 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 146,
+          "evidence_id": "13353d2403bc096d",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTaxAssets"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other current assets",
+      "source_concept_qname": "OtherCurrentAssets",
+      "identity_id": "57a14576071fe410db7c53b7da90217e2ae90c64f65a662109b26cccf8d33d4b",
+      "observations": {
+        "2025": {
+          "identity_id": "57a14576071fe410db7c53b7da90217e2ae90c64f65a662109b26cccf8d33d4b",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "147840000000",
+          "raw_value": "147840000000",
+          "display_value": "₹14,784 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 137,
+          "evidence_id": "a5414b3da8a1a879",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentAssets"
+        },
+        "2026": {
+          "identity_id": "57a14576071fe410db7c53b7da90217e2ae90c64f65a662109b26cccf8d33d4b",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "165330000000",
+          "raw_value": "165330000000",
+          "display_value": "₹16,533 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 147,
+          "evidence_id": "155ac148ca44e87f",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentAssets"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Total current assets",
+      "source_concept_qname": "CurrentAssets",
+      "identity_id": "03bb29c34f58caf988b9300cf6033c0669e685491983acfdac9192789cc06034",
+      "observations": {
+        "2025": {
+          "identity_id": "03bb29c34f58caf988b9300cf6033c0669e685491983acfdac9192789cc06034",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "1230110000000",
+          "raw_value": "1230110000000",
+          "display_value": "₹1,23,011 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 138,
+          "evidence_id": "48167a457e25d721",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentAssets"
+        },
+        "2026": {
+          "identity_id": "03bb29c34f58caf988b9300cf6033c0669e685491983acfdac9192789cc06034",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "1357050000000",
+          "raw_value": "1357050000000",
+          "display_value": "₹1,35,705 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 148,
+          "evidence_id": "243dd65215c94e6a",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentAssets"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "TOTAL ASSETS",
+      "source_concept_qname": "Assets",
+      "identity_id": "b1958ee7f8878a1870414433cf3ca0873089b609aefe56516b24131d5ec25b00",
+      "observations": {
+        "2025": {
+          "identity_id": "b1958ee7f8878a1870414433cf3ca0873089b609aefe56516b24131d5ec25b00",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "1596290000000",
+          "raw_value": "1596290000000",
+          "display_value": "₹1,59,629 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 141,
+          "evidence_id": "eccbd383d7ff76ab",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Assets"
+        },
+        "2026": {
+          "identity_id": "b1958ee7f8878a1870414433cf3ca0873089b609aefe56516b24131d5ec25b00",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "1823720000000",
+          "raw_value": "1823720000000",
+          "display_value": "₹1,82,372 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 151,
+          "evidence_id": "e29f494e1efe2e02",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Assets"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Equity share capital",
+      "source_concept_qname": "EquityShareCapital",
+      "identity_id": "3e0cdeaf2599702ab52a402bee26eaa13b3df1a8ea2e4b56db5a5ac577327c9a",
+      "observations": {
+        "2025": {
+          "identity_id": "3e0cdeaf2599702ab52a402bee26eaa13b3df1a8ea2e4b56db5a5ac577327c9a",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "3620000000",
+          "raw_value": "3620000000",
+          "display_value": "₹362 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 142,
+          "evidence_id": "4c7f1445ad5104ef",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EquityShareCapital"
+        },
+        "2026": {
+          "identity_id": "3e0cdeaf2599702ab52a402bee26eaa13b3df1a8ea2e4b56db5a5ac577327c9a",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "3620000000",
+          "raw_value": "3620000000",
+          "display_value": "₹362 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 152,
+          "evidence_id": "7b62d26585b66322",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EquityShareCapital"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other equity",
+      "source_concept_qname": "OtherEquity",
+      "identity_id": "a63a52e5b8cb257af9c513e26283666b74f22c82186f86e143dcf9755daefe37",
+      "observations": {
+        "2025": {
+          "identity_id": "a63a52e5b8cb257af9c513e26283666b74f22c82186f86e143dcf9755daefe37",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "943940000000",
+          "raw_value": "943940000000",
+          "display_value": "₹94,394 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 143,
+          "evidence_id": "78edc8ace82faf54",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherEquity"
+        },
+        "2026": {
+          "identity_id": "a63a52e5b8cb257af9c513e26283666b74f22c82186f86e143dcf9755daefe37",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "1068780000000",
+          "raw_value": "1068780000000",
+          "display_value": "₹1,06,878 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 153,
+          "evidence_id": "8b30ac835f04e6fe",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherEquity"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Equity attributable to owners of parent",
+      "source_concept_qname": "EquityAttributableToOwnersOfParent",
+      "identity_id": "ff84ee830ecc88aad0112df8ab5edf801050907068845f99b45a5c85a524d188",
+      "observations": {
+        "2025": {
+          "identity_id": "ff84ee830ecc88aad0112df8ab5edf801050907068845f99b45a5c85a524d188",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "947560000000",
+          "raw_value": "947560000000",
+          "display_value": "₹94,756 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 144,
+          "evidence_id": "47cbe1f7e373bc76",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EquityAttributableToOwnersOfParent"
+        },
+        "2026": {
+          "identity_id": "ff84ee830ecc88aad0112df8ab5edf801050907068845f99b45a5c85a524d188",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "1072400000000",
+          "raw_value": "1072400000000",
+          "display_value": "₹1,07,240 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 154,
+          "evidence_id": "3dae3e9def036697",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EquityAttributableToOwnersOfParent"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Non-controlling interests",
+      "source_concept_qname": "NonControllingInterest",
+      "identity_id": "01f37d8e9b791bc0b768e610a41e27930c0fff95ebe4aff2820c6e64d15eb511",
+      "observations": {
+        "2025": {
+          "identity_id": "01f37d8e9b791bc0b768e610a41e27930c0fff95ebe4aff2820c6e64d15eb511",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "10150000000",
+          "raw_value": "10150000000",
+          "display_value": "₹1,015 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 145,
+          "evidence_id": "9b445eaa7e752f8c",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NonControllingInterest"
+        },
+        "2026": {
+          "identity_id": "01f37d8e9b791bc0b768e610a41e27930c0fff95ebe4aff2820c6e64d15eb511",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "12380000000",
+          "raw_value": "12380000000",
+          "display_value": "₹1,238 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 155,
+          "evidence_id": "ff17bbb5e404b5a8",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NonControllingInterest"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Total equity",
+      "source_concept_qname": "Equity",
+      "identity_id": "8e38f71736e58bce549ec6f6996d1035308613e69fe1bee9041b989ffc9be049",
+      "observations": {
+        "2025": {
+          "identity_id": "8e38f71736e58bce549ec6f6996d1035308613e69fe1bee9041b989ffc9be049",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "957710000000",
+          "raw_value": "957710000000",
+          "display_value": "₹95,771 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 146,
+          "evidence_id": "faccd3e73c1dda08",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Equity"
+        },
+        "2026": {
+          "identity_id": "8e38f71736e58bce549ec6f6996d1035308613e69fe1bee9041b989ffc9be049",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "1084780000000",
+          "raw_value": "1084780000000",
+          "display_value": "₹1,08,478 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 156,
+          "evidence_id": "c14e49784c473ac1",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Equity"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Non-current borrowings",
+      "source_concept_qname": "BorrowingsNoncurrent",
+      "identity_id": "af046a8b1ca85b758a176f21b7ab7a5fb6687ff65a3afd36eb8b0b26ea2ce881",
+      "observations": {
+        "2025": {
+          "identity_id": "af046a8b1ca85b758a176f21b7ab7a5fb6687ff65a3afd36eb8b0b26ea2ce881",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 147,
+          "evidence_id": "aeed8cbede36dd99",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BorrowingsNoncurrent"
+        },
+        "2026": {
+          "identity_id": "af046a8b1ca85b758a176f21b7ab7a5fb6687ff65a3afd36eb8b0b26ea2ce881",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 157,
+          "evidence_id": "258631c9aad4ce60",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BorrowingsNoncurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other non-current financial liabilities",
+      "source_concept_qname": "OtherNoncurrentFinancialLiabilities",
+      "identity_id": "5113b69d14ce54cd74e8087e9bd9ab4208bb8a0e9ae3156c74774cac18415d9e",
+      "observations": {
+        "2025": {
+          "identity_id": "5113b69d14ce54cd74e8087e9bd9ab4208bb8a0e9ae3156c74774cac18415d9e",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "85180000000",
+          "raw_value": "85180000000",
+          "display_value": "₹8,518 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 151,
+          "evidence_id": "2d95968e1041d8af",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentFinancialLiabilities"
+        },
+        "2026": {
+          "identity_id": "5113b69d14ce54cd74e8087e9bd9ab4208bb8a0e9ae3156c74774cac18415d9e",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "101670000000",
+          "raw_value": "101670000000",
+          "display_value": "₹10,167 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 161,
+          "evidence_id": "fe02ca3ab06734d3",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentFinancialLiabilities"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Provisions (non-current)",
+      "source_concept_qname": "ProvisionsNoncurrent",
+      "identity_id": "62715ed874a3b3594a114a5ca03c29147eb2a95d032b34bea6fe6a93c5d96d79",
+      "observations": {
+        "2025": {
+          "identity_id": "62715ed874a3b3594a114a5ca03c29147eb2a95d032b34bea6fe6a93c5d96d79",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 153,
+          "evidence_id": "b9553a85a5be47b8",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProvisionsNoncurrent"
+        },
+        "2026": {
+          "identity_id": "62715ed874a3b3594a114a5ca03c29147eb2a95d032b34bea6fe6a93c5d96d79",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 163,
+          "evidence_id": "c8cfb735df7a08aa",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProvisionsNoncurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Deferred tax liabilities (net)",
+      "source_concept_qname": "DeferredTaxLiabilitiesNet",
+      "identity_id": "a7910bb5c33a605a02ebc40d1b616d15716186cf86dc01716e08ee68a446ddb4",
+      "observations": {
+        "2025": {
+          "identity_id": "a7910bb5c33a605a02ebc40d1b616d15716186cf86dc01716e08ee68a446ddb4",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "9800000000",
+          "raw_value": "9800000000",
+          "display_value": "₹980 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 154,
+          "evidence_id": "0a527c4edda35b6b",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DeferredTaxLiabilitiesNet"
+        },
+        "2026": {
+          "identity_id": "a7910bb5c33a605a02ebc40d1b616d15716186cf86dc01716e08ee68a446ddb4",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "12050000000",
+          "raw_value": "12050000000",
+          "display_value": "₹1,205 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 164,
+          "evidence_id": "a3276ab347a47b2b",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTaxLiabilitiesNet"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other non-current liabilities",
+      "source_concept_qname": "OtherNoncurrentLiabilities",
+      "identity_id": "69371ec68be2a7eb152c8167c60951d7a79da3826a43327b11d9490f0eb907c0",
+      "observations": {
+        "2025": {
+          "identity_id": "69371ec68be2a7eb152c8167c60951d7a79da3826a43327b11d9490f0eb907c0",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "13590000000",
+          "raw_value": "13590000000",
+          "display_value": "₹1,359 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 155,
+          "evidence_id": "d52fd56f50a7c203",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentLiabilities"
+        },
+        "2026": {
+          "identity_id": "69371ec68be2a7eb152c8167c60951d7a79da3826a43327b11d9490f0eb907c0",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "16080000000",
+          "raw_value": "16080000000",
+          "display_value": "₹1,608 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 166,
+          "evidence_id": "d791d4db70d5d65d",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentLiabilities"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Total non-current liabilities",
+      "source_concept_qname": "NoncurrentLiabilities",
+      "identity_id": "f7ca5c24f49a0c14ed2db11eee15effc06c8ffbdbccf3f8cd0bb28c310f5e25e",
+      "observations": {
+        "2025": {
+          "identity_id": "f7ca5c24f49a0c14ed2db11eee15effc06c8ffbdbccf3f8cd0bb28c310f5e25e",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "108570000000",
+          "raw_value": "108570000000",
+          "display_value": "₹10,857 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 156,
+          "evidence_id": "17f0176f36da2e4f",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NoncurrentLiabilities"
+        },
+        "2026": {
+          "identity_id": "f7ca5c24f49a0c14ed2db11eee15effc06c8ffbdbccf3f8cd0bb28c310f5e25e",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "129800000000",
+          "raw_value": "129800000000",
+          "display_value": "₹12,980 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 167,
+          "evidence_id": "b7bdf3e03d651a0b",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NoncurrentLiabilities"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Current borrowings",
+      "source_concept_qname": "BorrowingsCurrent",
+      "identity_id": "d8d90e5ba0a7b5df0be996f2acee0308a5ad125bb468986c57d44ebe5085ffd3",
+      "observations": {
+        "2025": {
+          "identity_id": "d8d90e5ba0a7b5df0be996f2acee0308a5ad125bb468986c57d44ebe5085ffd3",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 157,
+          "evidence_id": "4a2c8f825b3491dd",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BorrowingsCurrent"
+        },
+        "2026": {
+          "identity_id": "d8d90e5ba0a7b5df0be996f2acee0308a5ad125bb468986c57d44ebe5085ffd3",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 168,
+          "evidence_id": "5af4bde56e32cee3",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BorrowingsCurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Trade payables",
+      "source_concept_qname": "TradePayablesCurrent",
+      "identity_id": "f0fd52cde89dba208addf3cf3d07fc93481b04b652123ea77e659d9b84dd35a5",
+      "observations": {
+        "2025": {
+          "identity_id": "f0fd52cde89dba208addf3cf3d07fc93481b04b652123ea77e659d9b84dd35a5",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "139090000000",
+          "raw_value": "139090000000",
+          "display_value": "₹13,909 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 160,
+          "evidence_id": "fe3fb32dd54defa5",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TradePayablesCurrent"
+        },
+        "2026": {
+          "identity_id": "f0fd52cde89dba208addf3cf3d07fc93481b04b652123ea77e659d9b84dd35a5",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "148080000000",
+          "raw_value": "148080000000",
+          "display_value": "₹14,808 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 171,
+          "evidence_id": "678dbefd5f33ff15",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TradePayablesCurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other current financial liabilities",
+      "source_concept_qname": "OtherCurrentFinancialLiabilities",
+      "identity_id": "17d50a099bef4b3b2424f759e30e11b05c95b0d8cf32635d6999157e45ca9eb3",
+      "observations": {
+        "2025": {
+          "identity_id": "17d50a099bef4b3b2424f759e30e11b05c95b0d8cf32635d6999157e45ca9eb3",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "100960000000",
+          "raw_value": "100960000000",
+          "display_value": "₹10,096 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 161,
+          "evidence_id": "cdfdeaa0d533209a",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentFinancialLiabilities"
+        },
+        "2026": {
+          "identity_id": "17d50a099bef4b3b2424f759e30e11b05c95b0d8cf32635d6999157e45ca9eb3",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "130240000000",
+          "raw_value": "130240000000",
+          "display_value": "₹13,024 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 172,
+          "evidence_id": "4f1dec04b2004e21",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentFinancialLiabilities"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Provisions (current)",
+      "source_concept_qname": "ProvisionsCurrent",
+      "identity_id": "e780fae638e0bdc20eaa17f2c156b2a500ea2ae36e1809431fddc477d8635c40",
+      "observations": {
+        "2025": {
+          "identity_id": "e780fae638e0bdc20eaa17f2c156b2a500ea2ae36e1809431fddc477d8635c40",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "1800000000",
+          "raw_value": "1800000000",
+          "display_value": "₹180 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 164,
+          "evidence_id": "7d8e018ad4d0dc5f",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProvisionsCurrent"
+        },
+        "2026": {
+          "identity_id": "e780fae638e0bdc20eaa17f2c156b2a500ea2ae36e1809431fddc477d8635c40",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "13780000000",
+          "raw_value": "13780000000",
+          "display_value": "₹1,378 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 175,
+          "evidence_id": "2496c8f77fe1f31b",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProvisionsCurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Current tax liabilities (net)",
+      "source_concept_qname": "CurrentTaxLiabilities",
+      "identity_id": "89a4e06b8ac1797cd5339f12fdbe8d1556713e50a68714d0c77c60894ad22103",
+      "observations": {
+        "2025": {
+          "identity_id": "89a4e06b8ac1797cd5339f12fdbe8d1556713e50a68714d0c77c60894ad22103",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "127150000000",
+          "raw_value": "127150000000",
+          "display_value": "₹12,715 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 165,
+          "evidence_id": "cc0ab228406e42dc",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentTaxLiabilities"
+        },
+        "2026": {
+          "identity_id": "89a4e06b8ac1797cd5339f12fdbe8d1556713e50a68714d0c77c60894ad22103",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "147510000000",
+          "raw_value": "147510000000",
+          "display_value": "₹14,751 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 176,
+          "evidence_id": "f8cbcd69e65d2632",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTaxLiabilities"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Other current liabilities",
+      "source_concept_qname": "OtherCurrentLiabilities",
+      "identity_id": "f839216862a0e8b9de8ad0ea35f25780cf3522a918c24c347a7dfbb800a10db4",
+      "observations": {
+        "2025": {
+          "identity_id": "f839216862a0e8b9de8ad0ea35f25780cf3522a918c24c347a7dfbb800a10db4",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "161010000000",
+          "raw_value": "161010000000",
+          "display_value": "₹16,101 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 163,
+          "evidence_id": "68582c95e355918a",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentLiabilities"
+        },
+        "2026": {
+          "identity_id": "f839216862a0e8b9de8ad0ea35f25780cf3522a918c24c347a7dfbb800a10db4",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "169530000000",
+          "raw_value": "169530000000",
+          "display_value": "₹16,953 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 174,
+          "evidence_id": "2b728d09375f15e2",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentLiabilities"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "Total current liabilities",
+      "source_concept_qname": "CurrentLiabilities",
+      "identity_id": "47164bd3abfecbd0db1d5c74c34bfad2f7abb39d765b13751b837e1661d26fe5",
+      "observations": {
+        "2025": {
+          "identity_id": "47164bd3abfecbd0db1d5c74c34bfad2f7abb39d765b13751b837e1661d26fe5",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "530010000000",
+          "raw_value": "530010000000",
+          "display_value": "₹53,001 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 167,
+          "evidence_id": "dff70f51213bf455",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentLiabilities"
+        },
+        "2026": {
+          "identity_id": "47164bd3abfecbd0db1d5c74c34bfad2f7abb39d765b13751b837e1661d26fe5",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "609140000000",
+          "raw_value": "609140000000",
+          "display_value": "₹60,914 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 178,
+          "evidence_id": "c1121dda32baa2da",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentLiabilities"
+        }
+      }
+    },
+    {
+      "statement_section": "Balance Sheet",
+      "label": "TOTAL EQUITY AND LIABILITIES",
+      "source_concept_qname": "EquityAndLiabilities",
+      "identity_id": "3976b57f2af27c7c4ffe563f81ab929a163d1b870ee52c8a3982c44a32e66e04",
+      "observations": {
+        "2025": {
+          "identity_id": "3976b57f2af27c7c4ffe563f81ab929a163d1b870ee52c8a3982c44a32e66e04",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "1596290000000",
+          "raw_value": "1596290000000",
+          "display_value": "₹1,59,629 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 171,
+          "evidence_id": "b6886fada01ce165",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EquityAndLiabilities"
+        },
+        "2026": {
+          "identity_id": "3976b57f2af27c7c4ffe563f81ab929a163d1b870ee52c8a3982c44a32e66e04",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "1823720000000",
+          "raw_value": "1823720000000",
+          "display_value": "₹1,82,372 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 182,
+          "evidence_id": "0c3ea8586800f876",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "fy_end_instant",
+          "dimensions": null,
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EquityAndLiabilities"
+        }
+      }
+    }
+  ],
+  "snapshot_metadata": [
+    {
+      "financial_year": 2025,
+      "period_end": "2025-03-31",
+      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+      "symbol": "TCS",
+      "company_name": "Tata Consultancy Services Limited",
+      "basis": "consolidated",
+      "audit_status": "audited",
+      "submission_type": "Original",
+      "xbrl_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1412101_11042025074137_WEB.xml",
+      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+      "status": "OBSERVED",
+      "evidence_count": 391,
+      "presentation_item_count": 705,
+      "presentation_link_count": 0,
+      "warnings": []
+    },
+    {
+      "financial_year": 2026,
+      "period_end": "2026-03-31",
+      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+      "symbol": "TCS",
+      "company_name": "Tata Consultancy Services Limited",
+      "basis": "consolidated",
+      "audit_status": "audited",
+      "submission_type": "Original",
+      "xbrl_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1648408_09042026114218_WEB.xml",
+      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+      "status": "OBSERVED",
+      "evidence_count": 432,
+      "presentation_item_count": 742,
+      "presentation_link_count": 0,
+      "warnings": []
+    }
+  ]
+}

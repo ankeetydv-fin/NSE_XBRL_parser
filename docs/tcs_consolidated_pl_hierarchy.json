@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "name": "TCS Consolidated Profit and Loss Hierarchy",
+    "version": "1.0",
+    "statement_section": "Statement of Profit and Loss",
+    "company": "TCS",
+    "basis": "consolidated",
+    "description": "Hierarchy sidecar for TCS Consolidated P&L. Keys use line_item_key for data rows, and '{statement_section}::{order}::{label}' for keyless rows (headers, subtotals without keys)."
+  },
+  "entries": [
+    {
+      "key": "Statement of Profit and Loss::1::Income",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "header",
+      "label": "Income",
+      "order": 1
+    },
+    {
+      "key": "RevenueFromOperations",
+      "parent_key": "Statement of Profit and Loss::1::Income",
+      "depth": 2,
+      "section_type": "data",
+      "label": "Revenue from operations",
+      "order": 2
+    },
+    {
+      "key": "OtherIncome",
+      "parent_key": "Statement of Profit and Loss::1::Income",
+      "depth": 2,
+      "section_type": "data",
+      "label": "Other income",
+      "order": 3
+    },
+    {
+      "key": "Statement of Profit and Loss::4::Total income",
+      "parent_key": "Statement of Profit and Loss::1::Income",
+      "depth": 2,
+      "section_type": "subtotal",
+      "label": "Total income",
+      "order": 4
+    },
+    {
+      "key": "Statement of Profit and Loss::5::Expenses",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "header",
+      "label": "Expenses",
+      "order": 5
+    },
+    {
+      "key": "CostOfMaterialsConsumed",
+      "parent_key": "Statement of Profit and Loss::5::Expenses",
+      "depth": 2,
+      "section_type": "data",
+      "label": "Cost of materials consumed",
+      "order": 6
+    },
+    {
+      "key": "PurchasesOfStockInTrade",
+      "parent_key": "Statement of Profit and Loss::5::Expenses",
+      "depth": 2,
+      "section_type": "data",
+      "label": "Purchases of stock-in-trade",
+      "order": 7
+    },
+    {
+      "key": "ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade",
+      "parent_key": "Statement of Profit and Loss::5::Expenses",
+      "depth": 2,
+      "section_type": "data",
+      "label": "Changes in inventories of finished goods, work-in-progress and stock-in-trade",
+      "order": 8
+    },
+    {
+      "key": "EmployeeBenefitExpense",
+      "parent_key": "Statement of Profit and Loss::5::Expenses",
+      "depth": 2,
+      "section_type": "data",
+      "label": "Employee benefit expense",
+      "order": 9
+    },
+    {
+      "key": "FinanceCosts",
+      "parent_key": "Statement of Profit and Loss::5::Expenses",
+      "depth": 2,
+      "section_type": "data",
+      "label": "Finance costs",
+      "order": 10
+    },
+    {
+      "key": "DepreciationDepletionAndAmortisationExpense",
+      "parent_key": "Statement of Profit and Loss::5::Expenses",
+      "depth": 2,
+      "section_type": "data",
+      "label": "Depreciation, depletion and amortisation expense",
+      "order": 11
+    },
+    {
+      "key": "Statement of Profit and Loss::12::Other Expenses",
+      "parent_key": "Statement of Profit and Loss::5::Expenses",
+      "depth": 2,
+      "section_type": "header",
+      "label": "Other Expenses",
+      "order": 12
+    },
+    {
+      "key": "OtherExpenses",
+      "parent_key": "Statement of Profit and Loss::12::Other Expenses",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Other expenses",
+      "order": 13
+    },
+    {
+      "key": "Statement of Profit and Loss::14::Total other expenses",
+      "parent_key": "Statement of Profit and Loss::12::Other Expenses",
+      "depth": 3,
+      "section_type": "subtotal",
+      "label": "Total other expenses",
+      "order": 14
+    },
+    {
+      "key": "Expenses",
+      "parent_key": "Statement of Profit and Loss::5::Expenses",
+      "depth": 2,
+      "section_type": "subtotal",
+      "label": "Total expenses",
+      "order": 15
+    },
+    {
+      "key": "ProfitBeforeExceptionalItemsAndTax",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "subtotal",
+      "label": "Total profit before exceptional items and tax",
+      "order": 16
+    },
+    {
+      "key": "ExceptionalItemsBeforeTax",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Exceptional items",
+      "order": 17
+    },
+    {
+      "key": "ProfitBeforeTax",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "subtotal",
+      "label": "Total profit before tax",
+      "order": 18
+    },
+    {
+      "key": "CurrentTax",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Current tax",
+      "order": 19
+    },
+    {
+      "key": "DeferredTax",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Deferred tax",
+      "order": 20
+    },
+    {
+      "key": "TaxExpense",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "subtotal",
+      "label": "Total tax expenses",
+      "order": 21
+    },
+    {
+      "key": "NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Net movement in regulatory deferral account balances related to profit or loss and the related deferred tax movement",
+      "order": 22
+    },
+    {
+      "key": "ProfitLossForPeriodFromContinuingOperations",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "subtotal",
+      "label": "Net Profit Loss for the period from continuing operations",
+      "order": 23
+    },
+    {
+      "key": "ProfitLossFromDiscontinuedOperationsBeforeTax",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Profit (loss) from discontinued operations before tax",
+      "order": 24
+    },
+    {
+      "key": "TaxExpenseOfDiscontinuedOperations",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Tax expense of discontinued operations",
+      "order": 25
+    },
+    {
+      "key": "ProfitLossFromDiscontinuedOperationsAfterTax",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Net profit (loss) from discontinued operation after tax",
+      "order": 26
+    },
+    {
+      "key": "ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Share of profit (loss) of associates and joint ventures accounted for using equity method",
+      "order": 27
+    },
+    {
+      "key": "ProfitLossForPeriod",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "total",
+      "label": "Total profit (loss) for period",
+      "order": 28
+    },
+    {
+      "key": "OtherComprehensiveIncomeNetOfTaxes",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Other comprehensive income net of taxes",
+      "order": 29
+    },
+    {
+      "key": "ComprehensiveIncomeForThePeriod",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "total",
+      "label": "Total Comprehensive Income for the period",
+      "order": 30
+    },
+    {
+      "key": "ProfitOrLossAttributableToOwnersOfParent",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Profit or loss, attributable to owners of parent",
+      "order": 31
+    },
+    {
+      "key": "ProfitOrLossAttributableToNonControllingInterests",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Total profit or loss, attributable to non-controlling interests",
+      "order": 32
+    },
+    {
+      "key": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Comprehensive income for the period attributable to owners of parent",
+      "order": 33
+    },
+    {
+      "key": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Total comprehensive income for the period attributable to owners of parent non-controlling interests",
+      "order": 34
+    },
+    {
+      "key": "BasicEarningsLossPerShareFromContinuingOperations",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Basic earnings (loss) per share from continuing operations",
+      "order": 35
+    },
+    {
+      "key": "DilutedEarningsLossPerShareFromContinuingOperations",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "data",
+      "label": "Diluted earnings (loss) per share from continuing operations",
+      "order": 36
+    }
+  ]
+}

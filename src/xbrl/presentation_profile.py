@@ -364,3 +364,132 @@ def load_company_profile(
     base_path = Path(base_dir) / f"common_indas_{stmt_key}.json"
     override_path = Path(override_dir) / f"{company.upper()}.json"
     return load_merged_profile(base_path, override_path)
+
+
+_SECTION_TYPES = frozenset({"header", "data", "subtotal", "total"})
+
+
+@dataclass(frozen=True, slots=True)
+class HierarchyEntry:
+    """One node in the reported presentation hierarchy (Phase 5A)."""
+    key: str
+    """Stable key: line_item_key if present, else '{statement_section}::{order}::{label}'."""
+    parent_key: Optional[str]
+    """Parent's stable key; None for root nodes."""
+    depth: int
+    """Depth from root (root = 1)."""
+    section_type: str
+    """One of 'header', 'data', 'subtotal', 'total'."""
+    label: Optional[str] = None
+    """Display label from profile."""
+    order: Optional[int] = None
+    """Profile row order for deterministic sorting."""
+
+
+def profile_row_key(row: ProfileRow) -> str:
+    """Compute stable key for a profile row."""
+    if row.line_item_key:
+        return row.line_item_key
+    return f"{row.statement_section}::{row.order}::{row.label}"
+
+
+class StatementHierarchy:
+    """Parsed hierarchy sidecar: stable key -> parent/depth/section_type."""
+
+    def __init__(self, hierarchy_path: str | Path):
+        self.path = Path(hierarchy_path)
+        with open(self.path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        self._entries = self._build_entries(data)
+
+    @classmethod
+    def from_data(cls, data: dict, path: str = "<hierarchy>") -> "StatementHierarchy":
+        obj = cls.__new__(cls)
+        obj.path = Path(path)
+        obj._entries = obj._build_entries(data)
+        return obj
+
+    @staticmethod
+    def _build_entries(data: dict) -> tuple[HierarchyEntry, ...]:
+        entries = []
+        for item in data.get("entries", []):
+            sec = item.get("section_type", "data")
+            if sec not in _SECTION_TYPES:
+                raise ValueError(f"Invalid section_type: {sec!r}")
+            entries.append(HierarchyEntry(
+                key=item["key"],
+                parent_key=item.get("parent_key"),
+                depth=int(item["depth"]),
+                section_type=sec,
+                label=item.get("label"),
+                order=item.get("order"),
+            ))
+        keys = [e.key for e in entries]
+        if len(keys) != len(set(keys)):
+            raise ValueError("Duplicate keys in hierarchy")
+        return tuple(entries)
+
+    @property
+    def entries(self) -> tuple[HierarchyEntry, ...]:
+        return self._entries
+
+    @property
+    def by_key(self) -> dict[str, HierarchyEntry]:
+        return {e.key: e for e in self._entries}
+
+    def validate_integrity(self) -> None:
+        by_key = self.by_key
+        for e in self._entries:
+            if e.parent_key is not None and e.parent_key not in by_key:
+                raise ValueError(f"Hierarchy entry {e.key!r} has missing parent {e.parent_key!r}")
+        for e in self._entries:
+            seen = {e.key}
+            node = e
+            depth = 1
+            while node.parent_key is not None:
+                node = by_key[node.parent_key]
+                if node.key in seen:
+                    raise ValueError(f"Hierarchy cycle detected at {node.key!r}")
+                seen.add(node.key)
+                depth += 1
+            if depth != e.depth:
+                raise ValueError(f"Hierarchy entry {e.key!r} has depth {e.depth} but derived depth {depth}")
+        children: dict[str, list[str]] = {e.key: [] for e in self._entries}
+        for e in self._entries:
+            if e.parent_key is not None:
+                children[e.parent_key].append(e.key)
+        reachable: set[str] = set()
+        stack = [e.key for e in self._entries if e.parent_key is None]
+        while stack:
+            k = stack.pop()
+            if k in reachable:
+                continue
+            reachable.add(k)
+            stack.extend(children.get(k, []))
+        if reachable != set(by_key):
+            missing = sorted(set(by_key) - reachable)
+            raise ValueError(f"Hierarchy has orphan nodes not reachable from roots: {missing}")
+
+    def validate_against(self, profile: PresentationProfile) -> None:
+        self.validate_integrity()
+        profile_keys: dict[str, list[ProfileRow]] = {}
+        for r in profile.rows:
+            profile_keys.setdefault(profile_row_key(r), []).append(r)
+        hier_keys = set(self.by_key)
+        if set(profile_keys) != hier_keys:
+            missing = sorted(set(profile_keys) - hier_keys)
+            extra = sorted(hier_keys - set(profile_keys))
+            raise ValueError(f"Hierarchy keys do not match profile: missing={missing} extra={extra}")
+        for key, rows in profile_keys.items():
+            entry = self.by_key[key]
+            for r in rows:
+                expected = "header" if r.is_section_header else ("subtotal" if r.is_subtotal else ("total" if r.is_total else "data"))
+                if entry.section_type != expected:
+                    raise ValueError(f"Hierarchy entry {key!r} section_type {entry.section_type!r} does not match profile row order={r.order} ({expected})")
+                if entry.label is not None and all(r.label != entry.label for r in rows):
+                    raise ValueError(f"Hierarchy entry {key!r} label {entry.label!r} does not match any profile label for that key")
+
+
+def load_hierarchy(hierarchy_path: str | Path) -> StatementHierarchy:
+    """Load a hierarchy definition from a JSON sidecar file."""
+    return StatementHierarchy(hierarchy_path)

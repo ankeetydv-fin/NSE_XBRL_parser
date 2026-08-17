@@ -1,0 +1,428 @@
+{
+  "metadata": {
+    "name": "TCS Consolidated Balance Sheet Hierarchy",
+    "version": "1.0",
+    "statement_section": "Balance Sheet",
+    "company": "TCS",
+    "basis": "consolidated",
+    "description": "Hierarchy sidecar for TCS Consolidated Balance Sheet. Keys use line_item_key for data rows, and '{statement_section}::{order}::{label}' for keyless rows (headers, subtotals without keys)."
+  },
+  "entries": [
+    {
+      "key": "Balance Sheet::1::ASSETS",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "header",
+      "label": "ASSETS",
+      "order": 1
+    },
+    {
+      "key": "Balance Sheet::2::Non-current assets",
+      "parent_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "header",
+      "label": "Non-current assets",
+      "order": 2
+    },
+    {
+      "key": "PropertyPlantAndEquipment",
+      "parent_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Property, plant and equipment",
+      "order": 3
+    },
+    {
+      "key": "CapitalWorkInProgress",
+      "parent_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Capital work-in-progress",
+      "order": 4
+    },
+    {
+      "key": "Goodwill",
+      "parent_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Goodwill",
+      "order": 5
+    },
+    {
+      "key": "OtherIntangibleAssets",
+      "parent_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Other intangible assets",
+      "order": 6
+    },
+    {
+      "key": "IntangibleAssetsUnderDevelopment",
+      "parent_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Intangible assets under development",
+      "order": 7
+    },
+    {
+      "key": "InvestmentsAccountedForUsingEquityMethod",
+      "parent_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Investments accounted for using equity method",
+      "order": 8
+    },
+    {
+      "key": "Balance Sheet::9::Non-current financial assets",
+      "parent_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "header",
+      "label": "Non-current financial assets",
+      "order": 9
+    },
+    {
+      "key": "NoncurrentInvestments",
+      "parent_key": "Balance Sheet::9::Non-current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Non-current investments",
+      "order": 10
+    },
+    {
+      "key": "LoansNoncurrent",
+      "parent_key": "Balance Sheet::9::Non-current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Loans (non-current)",
+      "order": 11
+    },
+    {
+      "key": "OtherNoncurrentFinancialAssets",
+      "parent_key": "Balance Sheet::9::Non-current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other non-current financial assets",
+      "order": 12
+    },
+    {
+      "key": "DeferredTaxAssetsNet",
+      "parent_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Deferred tax assets (net)",
+      "order": 13
+    },
+    {
+      "key": "OtherNoncurrentAssets",
+      "parent_key": "Balance Sheet::2::Non-current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Other non-current assets",
+      "order": 14
+    },
+    {
+      "key": "NoncurrentAssets",
+      "parent_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "subtotal",
+      "label": "Total non-current assets",
+      "order": 15
+    },
+    {
+      "key": "Balance Sheet::16::Current assets",
+      "parent_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "header",
+      "label": "Current assets",
+      "order": 16
+    },
+    {
+      "key": "Inventories",
+      "parent_key": "Balance Sheet::16::Current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Inventories",
+      "order": 17
+    },
+    {
+      "key": "Balance Sheet::18::Current financial assets",
+      "parent_key": "Balance Sheet::16::Current assets",
+      "depth": 3,
+      "section_type": "header",
+      "label": "Current financial assets",
+      "order": 18
+    },
+    {
+      "key": "CurrentInvestments",
+      "parent_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Current investments",
+      "order": 19
+    },
+    {
+      "key": "TradeReceivablesCurrent",
+      "parent_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Trade receivables",
+      "order": 20
+    },
+    {
+      "key": "CashAndCashEquivalents",
+      "parent_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Cash and cash equivalents",
+      "order": 21
+    },
+    {
+      "key": "BankBalanceOtherThanCashAndCashEquivalents",
+      "parent_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Bank balances other than cash and cash equivalents",
+      "order": 22
+    },
+    {
+      "key": "LoansCurrent",
+      "parent_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Loans (current)",
+      "order": 23
+    },
+    {
+      "key": "OtherCurrentFinancialAssets",
+      "parent_key": "Balance Sheet::18::Current financial assets",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other current financial assets",
+      "order": 24
+    },
+    {
+      "key": "CurrentTaxAssets",
+      "parent_key": "Balance Sheet::16::Current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Current tax assets (net)",
+      "order": 25
+    },
+    {
+      "key": "OtherCurrentAssets",
+      "parent_key": "Balance Sheet::16::Current assets",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Other current assets",
+      "order": 26
+    },
+    {
+      "key": "CurrentAssets",
+      "parent_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "subtotal",
+      "label": "Total current assets",
+      "order": 27
+    },
+    {
+      "key": "Assets",
+      "parent_key": "Balance Sheet::1::ASSETS",
+      "depth": 2,
+      "section_type": "total",
+      "label": "TOTAL ASSETS",
+      "order": 28
+    },
+    {
+      "key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "parent_key": null,
+      "depth": 1,
+      "section_type": "header",
+      "label": "EQUITY AND LIABILITIES",
+      "order": 29
+    },
+    {
+      "key": "Balance Sheet::30::Equity",
+      "parent_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "depth": 2,
+      "section_type": "header",
+      "label": "Equity",
+      "order": 30
+    },
+    {
+      "key": "EquityShareCapital",
+      "parent_key": "Balance Sheet::30::Equity",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Equity share capital",
+      "order": 31
+    },
+    {
+      "key": "OtherEquity",
+      "parent_key": "Balance Sheet::30::Equity",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Other equity",
+      "order": 32
+    },
+    {
+      "key": "EquityAttributableToOwnersOfParent",
+      "parent_key": "Balance Sheet::30::Equity",
+      "depth": 3,
+      "section_type": "subtotal",
+      "label": "Equity attributable to owners of parent",
+      "order": 33
+    },
+    {
+      "key": "NonControllingInterest",
+      "parent_key": "Balance Sheet::30::Equity",
+      "depth": 3,
+      "section_type": "data",
+      "label": "Non-controlling interests",
+      "order": 34
+    },
+    {
+      "key": "Equity",
+      "parent_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "depth": 2,
+      "section_type": "subtotal",
+      "label": "Total equity",
+      "order": 35
+    },
+    {
+      "key": "Balance Sheet::36::Liabilities",
+      "parent_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "depth": 2,
+      "section_type": "header",
+      "label": "Liabilities",
+      "order": 36
+    },
+    {
+      "key": "Balance Sheet::37::Non-current liabilities",
+      "parent_key": "Balance Sheet::36::Liabilities",
+      "depth": 3,
+      "section_type": "header",
+      "label": "Non-current liabilities",
+      "order": 37
+    },
+    {
+      "key": "BorrowingsNoncurrent",
+      "parent_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Non-current borrowings",
+      "order": 38
+    },
+    {
+      "key": "OtherNoncurrentFinancialLiabilities",
+      "parent_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other non-current financial liabilities",
+      "order": 39
+    },
+    {
+      "key": "ProvisionsNoncurrent",
+      "parent_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Provisions (non-current)",
+      "order": 40
+    },
+    {
+      "key": "DeferredTaxLiabilitiesNet",
+      "parent_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Deferred tax liabilities (net)",
+      "order": 41
+    },
+    {
+      "key": "OtherNoncurrentLiabilities",
+      "parent_key": "Balance Sheet::37::Non-current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other non-current liabilities",
+      "order": 42
+    },
+    {
+      "key": "NoncurrentLiabilities",
+      "parent_key": "Balance Sheet::36::Liabilities",
+      "depth": 3,
+      "section_type": "subtotal",
+      "label": "Total non-current liabilities",
+      "order": 43
+    },
+    {
+      "key": "Balance Sheet::44::Current liabilities",
+      "parent_key": "Balance Sheet::36::Liabilities",
+      "depth": 3,
+      "section_type": "header",
+      "label": "Current liabilities",
+      "order": 44
+    },
+    {
+      "key": "BorrowingsCurrent",
+      "parent_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Current borrowings",
+      "order": 45
+    },
+    {
+      "key": "TradePayablesCurrent",
+      "parent_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Trade payables",
+      "order": 46
+    },
+    {
+      "key": "OtherCurrentFinancialLiabilities",
+      "parent_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other current financial liabilities",
+      "order": 47
+    },
+    {
+      "key": "ProvisionsCurrent",
+      "parent_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Provisions (current)",
+      "order": 48
+    },
+    {
+      "key": "CurrentTaxLiabilities",
+      "parent_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Current tax liabilities (net)",
+      "order": 49
+    },
+    {
+      "key": "OtherCurrentLiabilities",
+      "parent_key": "Balance Sheet::44::Current liabilities",
+      "depth": 4,
+      "section_type": "data",
+      "label": "Other current liabilities",
+      "order": 50
+    },
+    {
+      "key": "CurrentLiabilities",
+      "parent_key": "Balance Sheet::36::Liabilities",
+      "depth": 3,
+      "section_type": "subtotal",
+      "label": "Total current liabilities",
+      "order": 51
+    },
+    {
+      "key": "EquityAndLiabilities",
+      "parent_key": "Balance Sheet::29::EQUITY AND LIABILITIES",
+      "depth": 2,
+      "section_type": "total",
+      "label": "TOTAL EQUITY AND LIABILITIES",
+      "order": 52
+    }
+  ]
+}
