@@ -1,0 +1,563 @@
+{
+  "metadata": {
+    "name": "ITC Consolidated Cash Flow Profile",
+    "version": "1.0",
+    "statement_section": "Cash Flow Statement",
+    "company": "ITC",
+    "basis": "consolidated",
+    "taxonomy": "in-capmkt-ent-2026-01-31",
+    "namespace": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+    "description": "Manually curated presentation profile mapping ITC Consolidated Cash Flow HTML rows to XBRL concepts. Uses line_item_key for cross-year alignment and qname_map for namespace-specific QNames."
+  },
+  "rows": [
+    {
+      "order": 1,
+      "label": "CASH FLOWS FROM OPERATING ACTIVITIES",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 2,
+      "label": "Profit before tax",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProfitBeforeTax",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitBeforeTax"
+      }
+    },
+    {
+      "order": 3,
+      "label": "Adjustments for non-cash items",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 4,
+      "label": "Depreciation, depletion and amortisation expense",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DepreciationDepletionAndAmortisationExpense",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense"
+      }
+    },
+    {
+      "order": 5,
+      "label": "Finance costs",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "FinanceCosts",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}FinanceCosts",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}FinanceCosts"
+      }
+    },
+    {
+      "order": 6,
+      "label": "Interest income",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "InterestIncome",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InterestIncome",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}InterestIncome"
+      }
+    },
+    {
+      "order": 7,
+      "label": "Dividend income",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DividendIncome",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DividendIncome",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DividendIncome"
+      }
+    },
+    {
+      "order": 8,
+      "label": "Share-based payments",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "AdjustmentsForSharebasedPayments",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForSharebasedPayments",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForSharebasedPayments"
+      }
+    },
+    {
+      "order": 9,
+      "label": "Other non-cash adjustments",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherAdjustmentsForNoncashItems",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherAdjustmentsForNoncashItems",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherAdjustmentsForNoncashItems"
+      }
+    },
+    {
+      "order": 10,
+      "label": "Operating profit before working capital changes",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "CashFlowsFromUsedInOperations",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashFlowsFromUsedInOperations",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashFlowsFromUsedInOperations"
+      }
+    },
+    {
+      "order": 11,
+      "label": "Working capital adjustments",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 12,
+      "label": "Changes in inventories",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "AdjustmentsForDecreaseIncreaseInInventories",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInInventories",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInInventories"
+      }
+    },
+    {
+      "order": 13,
+      "label": "Changes in trade receivables",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "AdjustmentsForDecreaseIncreaseInTradeReceivablesCurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInTradeReceivablesCurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInTradeReceivablesCurrent"
+      }
+    },
+    {
+      "order": 14,
+      "label": "Changes in other current assets",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "AdjustmentsForDecreaseIncreaseInOtherCurrentAssets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInOtherCurrentAssets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInOtherCurrentAssets"
+      }
+    },
+    {
+      "order": 15,
+      "label": "Changes in trade payables",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "AdjustmentsForIncreaseDecreaseInTradePayablesCurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForIncreaseDecreaseInTradePayablesCurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForIncreaseDecreaseInTradePayablesCurrent"
+      }
+    },
+    {
+      "order": 16,
+      "label": "Changes in other current liabilities",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "AdjustmentsForIncreaseDecreaseInOtherCurrentLiabilities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForIncreaseDecreaseInOtherCurrentLiabilities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForIncreaseDecreaseInOtherCurrentLiabilities"
+      }
+    },
+    {
+      "order": 17,
+      "label": "Changes in provisions",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "AdjustmentsForProvisionsCurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForProvisionsCurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForProvisionsCurrent"
+      }
+    },
+    {
+      "order": 18,
+      "label": "Cash generated from operations",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "CashFlowsFromUsedInOperations",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashFlowsFromUsedInOperations",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashFlowsFromUsedInOperations"
+      }
+    },
+    {
+      "order": 19,
+      "label": "Income taxes paid (refund)",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncomeTaxesPaidRefundClassifiedAsOperatingActivities"
+      }
+    },
+    {
+      "order": 20,
+      "label": "Net cash generated from operating activities",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": true,
+      "line_item_key": "CashFlowsFromUsedInOperatingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashFlowsFromUsedInOperatingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashFlowsFromUsedInOperatingActivities"
+      }
+    },
+    {
+      "order": 21,
+      "label": "CASH FLOWS FROM INVESTING ACTIVITIES",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 22,
+      "label": "Purchase of property, plant and equipment",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"
+      }
+    },
+    {
+      "order": 23,
+      "label": "Purchase of intangible assets",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities"
+      }
+    },
+    {
+      "order": 24,
+      "label": "Purchase of investments",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities"
+      }
+    },
+    {
+      "order": 25,
+      "label": "Proceeds from sale of property, plant and equipment",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"
+      }
+    },
+    {
+      "order": 26,
+      "label": "Proceeds from sale of investments",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities"
+      }
+    },
+    {
+      "order": 27,
+      "label": "Interest received",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "InterestReceivedClassifiedAsInvestingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InterestReceivedClassifiedAsInvestingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}InterestReceivedClassifiedAsInvestingActivities"
+      }
+    },
+    {
+      "order": 28,
+      "label": "Dividends received",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DividendsReceivedClassifiedAsInvestingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DividendsReceivedClassifiedAsInvestingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DividendsReceivedClassifiedAsInvestingActivities"
+      }
+    },
+    {
+      "order": 29,
+      "label": "Net cash used in investing activities",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": true,
+      "line_item_key": "CashFlowsFromUsedInInvestingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashFlowsFromUsedInInvestingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashFlowsFromUsedInInvestingActivities"
+      }
+    },
+    {
+      "order": 30,
+      "label": "CASH FLOWS FROM FINANCING ACTIVITIES",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 31,
+      "label": "Proceeds from borrowings",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProceedsFromBorrowingsClassifiedAsFinancingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProceedsFromBorrowingsClassifiedAsFinancingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProceedsFromBorrowingsClassifiedAsFinancingActivities"
+      }
+    },
+    {
+      "order": 32,
+      "label": "Repayment of borrowings",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "RepaymentOfBorrowings",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}RepaymentsOfBorrowingsClassifiedAsFinancingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}RepaymentsOfBorrowingsClassifiedAsFinancingActivities"
+      }
+    },
+    {
+      "order": 33,
+      "label": "Payment of lease liabilities",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities"
+      }
+    },
+    {
+      "order": 34,
+      "label": "Interest paid",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "InterestPaidClassifiedAsFinancingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InterestPaidClassifiedAsFinancingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}InterestPaidClassifiedAsFinancingActivities"
+      }
+    },
+    {
+      "order": 35,
+      "label": "Dividends paid",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DividendsPaidClassifiedAsFinancingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DividendsPaidClassifiedAsFinancingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DividendsPaidClassifiedAsFinancingActivities"
+      }
+    },
+    {
+      "order": 36,
+      "label": "Proceeds from issuing shares/other equity",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProceedsFromIssuingOtherEquityInstruments",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProceedsFromIssuingOtherEquityInstruments",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProceedsFromIssuingOtherEquityInstruments"
+      }
+    },
+    {
+      "order": 37,
+      "label": "Net cash used in financing activities",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": true,
+      "line_item_key": "CashFlowsFromUsedInFinancingActivities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashFlowsFromUsedInFinancingActivities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashFlowsFromUsedInFinancingActivities"
+      }
+    },
+    {
+      "order": 38,
+      "label": "Net increase/decrease in cash and cash equivalents",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "IncreaseDecreaseInCashAndCashEquivalents",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents"
+      }
+    },
+    {
+      "order": 39,
+      "label": "Effect of exchange rate changes on cash and cash equivalents",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EffectOfExchangeRateChangesOnCashAndCashEquivalents"
+      }
+    },
+    {
+      "order": 40,
+      "label": "Cash and cash equivalents at beginning of period",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "previous_fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "CashAndCashEquivalentsBeginningOfPeriod",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashAndCashEquivalentsCashFlowStatement",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashAndCashEquivalentsCashFlowStatement"
+      }
+    },
+    {
+      "order": 41,
+      "label": "Cash and cash equivalents at end of period",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "CashAndCashEquivalentsEndOfPeriod",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashAndCashEquivalentsCashFlowStatement",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashAndCashEquivalentsCashFlowStatement"
+      }
+    }
+  ]
+}

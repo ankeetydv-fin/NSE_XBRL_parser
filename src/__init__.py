@@ -1,0 +1,1 @@
+"""XBRL Parser source package."""

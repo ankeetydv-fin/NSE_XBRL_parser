@@ -1,0 +1,1290 @@
+{
+  "symbol": "TCS",
+  "basis": "consolidated",
+  "audit_status": "audited",
+  "years": [
+    2025,
+    2026
+  ],
+  "sections": [
+    "Statement of Profit and Loss"
+  ],
+  "line_items": [
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Revenue from operations",
+      "source_concept_qname": "RevenueFromOperations",
+      "identity_id": "cf20ea26ec7db06edfe63470cb2c73ae0e4ace4b110c9b3f5a2672f2cf8cc0d6",
+      "observations": {
+        "2025": {
+          "identity_id": "cf20ea26ec7db06edfe63470cb2c73ae0e4ace4b110c9b3f5a2672f2cf8cc0d6",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "2553240000000",
+          "raw_value": "2553240000000",
+          "display_value": "₹2,55,324 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 69,
+          "evidence_id": "f73e99add3c7b10b",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}RevenueFromOperations"
+        },
+        "2026": {
+          "identity_id": "cf20ea26ec7db06edfe63470cb2c73ae0e4ace4b110c9b3f5a2672f2cf8cc0d6",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "2670210000000",
+          "raw_value": "2670210000000",
+          "display_value": "₹2,67,021 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 72,
+          "evidence_id": "1ca922c6444a74aa",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}RevenueFromOperations"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Other income",
+      "source_concept_qname": "OtherIncome",
+      "identity_id": "dbe64819f35c6820744e2ab3a80cfd3bd9de8533f25c0a85e7152faaf6edbb4d",
+      "observations": {
+        "2025": {
+          "identity_id": "dbe64819f35c6820744e2ab3a80cfd3bd9de8533f25c0a85e7152faaf6edbb4d",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "39620000000",
+          "raw_value": "39620000000",
+          "display_value": "₹3,962 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 70,
+          "evidence_id": "1d0b134c93d61ac0",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherIncome"
+        },
+        "2026": {
+          "identity_id": "dbe64819f35c6820744e2ab3a80cfd3bd9de8533f25c0a85e7152faaf6edbb4d",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "44020000000",
+          "raw_value": "44020000000",
+          "display_value": "₹4,402 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 73,
+          "evidence_id": "4d9f96f752988460",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherIncome"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Cost of materials consumed",
+      "source_concept_qname": "CostOfMaterialsConsumed",
+      "identity_id": "47045683ef08e4a6af13be7da9578f20a399e2e46169fc0bc187ed4c628fea81",
+      "observations": {
+        "2025": {
+          "identity_id": "47045683ef08e4a6af13be7da9578f20a399e2e46169fc0bc187ed4c628fea81",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 72,
+          "evidence_id": "bc0315ef1832a086",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CostOfMaterialsConsumed"
+        },
+        "2026": {
+          "identity_id": "47045683ef08e4a6af13be7da9578f20a399e2e46169fc0bc187ed4c628fea81",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 75,
+          "evidence_id": "5cea6e389f46208f",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CostOfMaterialsConsumed"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Purchases of stock-in-trade",
+      "source_concept_qname": "PurchasesOfStockInTrade",
+      "identity_id": "caa7e8b46107a4e8c9fb3cb2486febca490250a670fa2d35cb09b50cbec947cc",
+      "observations": {
+        "2025": {
+          "identity_id": "caa7e8b46107a4e8c9fb3cb2486febca490250a670fa2d35cb09b50cbec947cc",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 73,
+          "evidence_id": "473b941e391a6182",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PurchasesOfStockInTrade"
+        },
+        "2026": {
+          "identity_id": "caa7e8b46107a4e8c9fb3cb2486febca490250a670fa2d35cb09b50cbec947cc",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 76,
+          "evidence_id": "c21966bedd98b513",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchasesOfStockInTrade"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Changes in inventories of finished goods, work-in-progress and stock-in-trade",
+      "source_concept_qname": "ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade",
+      "identity_id": "9bd510ecb670eb069a4e250c49f5cfab10e10b2aa02ce536ba0d464d5dea0bc9",
+      "observations": {
+        "2025": {
+          "identity_id": "9bd510ecb670eb069a4e250c49f5cfab10e10b2aa02ce536ba0d464d5dea0bc9",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 74,
+          "evidence_id": "addfdff0cd53d438",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade"
+        },
+        "2026": {
+          "identity_id": "9bd510ecb670eb069a4e250c49f5cfab10e10b2aa02ce536ba0d464d5dea0bc9",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 77,
+          "evidence_id": "ea84e3bd360de42e",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Employee benefit expense",
+      "source_concept_qname": "EmployeeBenefitExpense",
+      "identity_id": "9a341ecd1e5b406ff3f126c635a069c326f7944046f7b2052de16c621c4d6c12",
+      "observations": {
+        "2025": {
+          "identity_id": "9a341ecd1e5b406ff3f126c635a069c326f7944046f7b2052de16c621c4d6c12",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "1457880000000",
+          "raw_value": "1457880000000",
+          "display_value": "₹1,45,788 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 75,
+          "evidence_id": "79d7994f1c155d42",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EmployeeBenefitExpense"
+        },
+        "2026": {
+          "identity_id": "9a341ecd1e5b406ff3f126c635a069c326f7944046f7b2052de16c621c4d6c12",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "1549940000000",
+          "raw_value": "1549940000000",
+          "display_value": "₹1,54,994 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 78,
+          "evidence_id": "6c9e99bf5932b006",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EmployeeBenefitExpense"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Finance costs",
+      "source_concept_qname": "FinanceCosts",
+      "identity_id": "4b3ccb599677d5429012de89ab0884ea08128854f366467f9e763e1cd30e0351",
+      "observations": {
+        "2025": {
+          "identity_id": "4b3ccb599677d5429012de89ab0884ea08128854f366467f9e763e1cd30e0351",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "7960000000",
+          "raw_value": "7960000000",
+          "display_value": "₹796 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 76,
+          "evidence_id": "c48195a3f190544e",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}FinanceCosts"
+        },
+        "2026": {
+          "identity_id": "4b3ccb599677d5429012de89ab0884ea08128854f366467f9e763e1cd30e0351",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "12270000000",
+          "raw_value": "12270000000",
+          "display_value": "₹1,227 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 79,
+          "evidence_id": "10bd0377e905154f",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}FinanceCosts"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Depreciation, depletion and amortisation expense",
+      "source_concept_qname": "DepreciationDepletionAndAmortisationExpense",
+      "identity_id": "d32b0291ca77d40b6938bb21a535eb5c4fd9ec1f02e49282ee131e13cc9a9796",
+      "observations": {
+        "2025": {
+          "identity_id": "d32b0291ca77d40b6938bb21a535eb5c4fd9ec1f02e49282ee131e13cc9a9796",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "52420000000",
+          "raw_value": "52420000000",
+          "display_value": "₹5,242 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 77,
+          "evidence_id": "0d62782d45d824dd",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense"
+        },
+        "2026": {
+          "identity_id": "d32b0291ca77d40b6938bb21a535eb5c4fd9ec1f02e49282ee131e13cc9a9796",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "55600000000",
+          "raw_value": "55600000000",
+          "display_value": "₹5,560 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 80,
+          "evidence_id": "81ad4a4e72331964",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Other expenses",
+      "source_concept_qname": "OtherExpenses",
+      "identity_id": "c0003f16c7ed18d30a8eeacaa0ce428fddfa956d684a6bba7c9246104a538f5c",
+      "observations": {
+        "2025": {
+          "identity_id": "c0003f16c7ed18d30a8eeacaa0ce428fddfa956d684a6bba7c9246104a538f5c",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "421290000000",
+          "raw_value": "421290000000",
+          "display_value": "₹42,129 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 78,
+          "evidence_id": "be2326dbd8d77797",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherExpenses"
+        },
+        "2026": {
+          "identity_id": "c0003f16c7ed18d30a8eeacaa0ce428fddfa956d684a6bba7c9246104a538f5c",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "396290000000",
+          "raw_value": "396290000000",
+          "display_value": "₹39,629 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 81,
+          "evidence_id": "3bdd076f14a87a21",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Total expenses",
+      "source_concept_qname": "Expenses",
+      "identity_id": "20dac2929d2b9b30ed566540d751355d0eed3539c1ef85fae8bea660f6b7da93",
+      "observations": {
+        "2025": {
+          "identity_id": "20dac2929d2b9b30ed566540d751355d0eed3539c1ef85fae8bea660f6b7da93",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "1939550000000",
+          "raw_value": "1939550000000",
+          "display_value": "₹1,93,955 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 79,
+          "evidence_id": "077798a285dc6dd6",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Expenses"
+        },
+        "2026": {
+          "identity_id": "20dac2929d2b9b30ed566540d751355d0eed3539c1ef85fae8bea660f6b7da93",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "2014100000000",
+          "raw_value": "2014100000000",
+          "display_value": "₹2,01,410 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 82,
+          "evidence_id": "7798e721e1af4861",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Expenses"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Total profit before exceptional items and tax",
+      "source_concept_qname": "ProfitBeforeExceptionalItemsAndTax",
+      "identity_id": "751733bbe458a84be378379ab2f24150a3fd5166270e7a2e91686ae757869cba",
+      "observations": {
+        "2025": {
+          "identity_id": "751733bbe458a84be378379ab2f24150a3fd5166270e7a2e91686ae757869cba",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "653310000000",
+          "raw_value": "653310000000",
+          "display_value": "₹65,331 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 80,
+          "evidence_id": "aee21532ea2c03b6",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitBeforeExceptionalItemsAndTax"
+        },
+        "2026": {
+          "identity_id": "751733bbe458a84be378379ab2f24150a3fd5166270e7a2e91686ae757869cba",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "700130000000",
+          "raw_value": "700130000000",
+          "display_value": "₹70,013 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 83,
+          "evidence_id": "2e6ee17bce903565",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeExceptionalItemsAndTax"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Exceptional items",
+      "source_concept_qname": "ExceptionalItemsBeforeTax",
+      "identity_id": "64497e4cf8b354cfd21c009d2cd18b6715aeca4d0150c8e3cc21fb294ba5b762",
+      "observations": {
+        "2025": {
+          "identity_id": "64497e4cf8b354cfd21c009d2cd18b6715aeca4d0150c8e3cc21fb294ba5b762",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 81,
+          "evidence_id": "8dad3b9734d935da",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ExceptionalItemsBeforeTax"
+        },
+        "2026": {
+          "identity_id": "64497e4cf8b354cfd21c009d2cd18b6715aeca4d0150c8e3cc21fb294ba5b762",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "-45260000000",
+          "raw_value": "-45260000000",
+          "display_value": "-₹4,526 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 84,
+          "evidence_id": "b503f601bb25ed08",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ExceptionalItemsBeforeTax"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Total profit before tax",
+      "source_concept_qname": "ProfitBeforeTax",
+      "identity_id": "9e9a919205374073169d9c643a2c9986c963b5d2442b53576c2720306f072e4f",
+      "observations": {
+        "2025": {
+          "identity_id": "9e9a919205374073169d9c643a2c9986c963b5d2442b53576c2720306f072e4f",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "653310000000",
+          "raw_value": "653310000000",
+          "display_value": "₹65,331 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 82,
+          "evidence_id": "08bbcf60e1ad6ee3",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitBeforeTax"
+        },
+        "2026": {
+          "identity_id": "9e9a919205374073169d9c643a2c9986c963b5d2442b53576c2720306f072e4f",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "654870000000",
+          "raw_value": "654870000000",
+          "display_value": "₹65,487 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 85,
+          "evidence_id": "d4f2cc26a49bda1f",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Current tax",
+      "source_concept_qname": "CurrentTax",
+      "identity_id": "85e082aadd589be2ca6d261dc0ad2c05ebc85048b9cbaadf11d9888282758b44",
+      "observations": {
+        "2025": {
+          "identity_id": "85e082aadd589be2ca6d261dc0ad2c05ebc85048b9cbaadf11d9888282758b44",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "169100000000",
+          "raw_value": "169100000000",
+          "display_value": "₹16,910 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 83,
+          "evidence_id": "be0f575091e2035d",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentTax"
+        },
+        "2026": {
+          "identity_id": "85e082aadd589be2ca6d261dc0ad2c05ebc85048b9cbaadf11d9888282758b44",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "163880000000",
+          "raw_value": "163880000000",
+          "display_value": "₹16,388 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 86,
+          "evidence_id": "3ad267484f60b318",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTax"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Deferred tax",
+      "source_concept_qname": "DeferredTax",
+      "identity_id": "b5d9c0b8475ac7d68fc7374b05f764543d5effcba25fa84e8f2c6c011d65661b",
+      "observations": {
+        "2025": {
+          "identity_id": "b5d9c0b8475ac7d68fc7374b05f764543d5effcba25fa84e8f2c6c011d65661b",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "-3760000000",
+          "raw_value": "-3760000000",
+          "display_value": "-₹376 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 84,
+          "evidence_id": "247724a96ddec5d2",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DeferredTax"
+        },
+        "2026": {
+          "identity_id": "b5d9c0b8475ac7d68fc7374b05f764543d5effcba25fa84e8f2c6c011d65661b",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "-3550000000",
+          "raw_value": "-3550000000",
+          "display_value": "-₹355 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 87,
+          "evidence_id": "64656df6c0e0aa62",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTax"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Total tax expenses",
+      "source_concept_qname": "TaxExpense",
+      "identity_id": "65fa95a127a5e4a42a64e3d9031fa7914270de23c8d7606b734e5531e613edfe",
+      "observations": {
+        "2025": {
+          "identity_id": "65fa95a127a5e4a42a64e3d9031fa7914270de23c8d7606b734e5531e613edfe",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "165340000000",
+          "raw_value": "165340000000",
+          "display_value": "₹16,534 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 85,
+          "evidence_id": "ff60edfbc6495854",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TaxExpense"
+        },
+        "2026": {
+          "identity_id": "65fa95a127a5e4a42a64e3d9031fa7914270de23c8d7606b734e5531e613edfe",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "160330000000",
+          "raw_value": "160330000000",
+          "display_value": "₹16,033 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 88,
+          "evidence_id": "d86aff80af2922f3",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpense"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Net movement in regulatory deferral account balances related to profit or loss and the related deferred tax movement",
+      "source_concept_qname": "NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement",
+      "identity_id": "2044df56cd56f6f81f972f7544fe99414deeefe343bf418f2b5259076fc13413",
+      "observations": {
+        "2025": {
+          "identity_id": "2044df56cd56f6f81f972f7544fe99414deeefe343bf418f2b5259076fc13413",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 86,
+          "evidence_id": "69454f681fab8c3f",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement"
+        },
+        "2026": {
+          "identity_id": "2044df56cd56f6f81f972f7544fe99414deeefe343bf418f2b5259076fc13413",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 89,
+          "evidence_id": "006e900eaa314ee1",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Net Profit Loss for the period from continuing operations",
+      "source_concept_qname": "ProfitLossForPeriodFromContinuingOperations",
+      "identity_id": "69dcf6fafb0d66e5b68c8e36e2263db49e41a2757512bbdb6c22ed101ff57ff2",
+      "observations": {
+        "2025": {
+          "identity_id": "69dcf6fafb0d66e5b68c8e36e2263db49e41a2757512bbdb6c22ed101ff57ff2",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "487970000000",
+          "raw_value": "487970000000",
+          "display_value": "₹48,797 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 87,
+          "evidence_id": "de90e3bf67bb1cce",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossForPeriodFromContinuingOperations"
+        },
+        "2026": {
+          "identity_id": "69dcf6fafb0d66e5b68c8e36e2263db49e41a2757512bbdb6c22ed101ff57ff2",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "494540000000",
+          "raw_value": "494540000000",
+          "display_value": "₹49,454 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 90,
+          "evidence_id": "908b686f707427aa",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriodFromContinuingOperations"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Profit (loss) from discontinued operations before tax",
+      "source_concept_qname": "ProfitLossFromDiscontinuedOperationsBeforeTax",
+      "identity_id": "2686248d28e77b5b6fb0cc97bdd234ec8797709d299094e768bde87011066002",
+      "observations": {
+        "2025": {
+          "identity_id": "2686248d28e77b5b6fb0cc97bdd234ec8797709d299094e768bde87011066002",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 88,
+          "evidence_id": "d49ecfd405b66aa3",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsBeforeTax"
+        },
+        "2026": {
+          "identity_id": "2686248d28e77b5b6fb0cc97bdd234ec8797709d299094e768bde87011066002",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 91,
+          "evidence_id": "60a663cb67fdfdcf",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsBeforeTax"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Tax expense of discontinued operations",
+      "source_concept_qname": "TaxExpenseOfDiscontinuedOperations",
+      "identity_id": "b0524074e8f5acb0beb2fc33a06694caa8e42c090f3139510993557171459a03",
+      "observations": {
+        "2025": {
+          "identity_id": "b0524074e8f5acb0beb2fc33a06694caa8e42c090f3139510993557171459a03",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 89,
+          "evidence_id": "4ca2f754f0bf6e21",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TaxExpenseOfDiscontinuedOperations"
+        },
+        "2026": {
+          "identity_id": "b0524074e8f5acb0beb2fc33a06694caa8e42c090f3139510993557171459a03",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 92,
+          "evidence_id": "b7b694682ec0d366",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpenseOfDiscontinuedOperations"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Net profit (loss) from discontinued operation after tax",
+      "source_concept_qname": "ProfitLossFromDiscontinuedOperationsAfterTax",
+      "identity_id": "e04f4108f4e78db782a1a2b75d531796b020afb25c679a93269ed4863e94dac6",
+      "observations": {
+        "2025": {
+          "identity_id": "e04f4108f4e78db782a1a2b75d531796b020afb25c679a93269ed4863e94dac6",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 90,
+          "evidence_id": "379ec2a840a67e03",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsAfterTax"
+        },
+        "2026": {
+          "identity_id": "e04f4108f4e78db782a1a2b75d531796b020afb25c679a93269ed4863e94dac6",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 93,
+          "evidence_id": "6ebd22b76e282c37",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsAfterTax"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Share of profit (loss) of associates and joint ventures accounted for using equity method",
+      "source_concept_qname": "ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
+      "identity_id": "667cba276f94da0f80ca7166c4bf1647a4d973e0cbd423f1b1e3769edf97caaa",
+      "observations": {
+        "2025": {
+          "identity_id": "667cba276f94da0f80ca7166c4bf1647a4d973e0cbd423f1b1e3769edf97caaa",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 91,
+          "evidence_id": "9bb0183714e1f2d1",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod"
+        },
+        "2026": {
+          "identity_id": "667cba276f94da0f80ca7166c4bf1647a4d973e0cbd423f1b1e3769edf97caaa",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 94,
+          "evidence_id": "a03836ea34814740",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Total profit (loss) for period",
+      "source_concept_qname": "ProfitLossForPeriod",
+      "identity_id": "5196d207b6ea7a3d8079d1b471070ff4be50a280c10428db11dae6770b080da9",
+      "observations": {
+        "2025": {
+          "identity_id": "5196d207b6ea7a3d8079d1b471070ff4be50a280c10428db11dae6770b080da9",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "487970000000",
+          "raw_value": "487970000000",
+          "display_value": "₹48,797 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 92,
+          "evidence_id": "5f8bf9046de388f7",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossForPeriod"
+        },
+        "2026": {
+          "identity_id": "5196d207b6ea7a3d8079d1b471070ff4be50a280c10428db11dae6770b080da9",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "494540000000",
+          "raw_value": "494540000000",
+          "display_value": "₹49,454 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 95,
+          "evidence_id": "899ed187bb7a706b",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Other comprehensive income net of taxes",
+      "source_concept_qname": "OtherComprehensiveIncomeNetOfTaxes",
+      "identity_id": "2811bd3f7ce7962c5c5dc59af382b31104cab4ea3b74a98e43842d4a356f2036",
+      "observations": {
+        "2025": {
+          "identity_id": "2811bd3f7ce7962c5c5dc59af382b31104cab4ea3b74a98e43842d4a356f2036",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "5890000000",
+          "raw_value": "5890000000",
+          "display_value": "₹589 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 93,
+          "evidence_id": "796d74331ed26c07",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherComprehensiveIncomeNetOfTaxes"
+        },
+        "2026": {
+          "identity_id": "2811bd3f7ce7962c5c5dc59af382b31104cab4ea3b74a98e43842d4a356f2036",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "27500000000",
+          "raw_value": "27500000000",
+          "display_value": "₹2,750 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 96,
+          "evidence_id": "f9b6541997391a6c",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherComprehensiveIncomeNetOfTaxes"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Total Comprehensive Income for the period",
+      "source_concept_qname": "ComprehensiveIncomeForThePeriod",
+      "identity_id": "8554087f95986ce4e7db41830b2be74b8c86ac1c3991e0691a8999f5132d36f6",
+      "observations": {
+        "2025": {
+          "identity_id": "8554087f95986ce4e7db41830b2be74b8c86ac1c3991e0691a8999f5132d36f6",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "493860000000",
+          "raw_value": "493860000000",
+          "display_value": "₹49,386 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 94,
+          "evidence_id": "1cc866dbfc5c9cf3",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ComprehensiveIncomeForThePeriod"
+        },
+        "2026": {
+          "identity_id": "8554087f95986ce4e7db41830b2be74b8c86ac1c3991e0691a8999f5132d36f6",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "522040000000",
+          "raw_value": "522040000000",
+          "display_value": "₹52,204 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 97,
+          "evidence_id": "4c971d9f713ae0f5",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriod"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Profit or loss, attributable to owners of parent",
+      "source_concept_qname": "ProfitOrLossAttributableToOwnersOfParent",
+      "identity_id": "134d48a5a1a47abf4a4a59894d3b60e2390035cd11866e98a4a6bec68465159d",
+      "observations": {
+        "2025": {
+          "identity_id": "134d48a5a1a47abf4a4a59894d3b60e2390035cd11866e98a4a6bec68465159d",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "485530000000",
+          "raw_value": "485530000000",
+          "display_value": "₹48,553 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 95,
+          "evidence_id": "657128d7572af75f",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitOrLossAttributableToOwnersOfParent"
+        },
+        "2026": {
+          "identity_id": "134d48a5a1a47abf4a4a59894d3b60e2390035cd11866e98a4a6bec68465159d",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "492100000000",
+          "raw_value": "492100000000",
+          "display_value": "₹49,210 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 98,
+          "evidence_id": "520ce96d8c9ef32d",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToOwnersOfParent"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Total profit or loss, attributable to non-controlling interests",
+      "source_concept_qname": "ProfitOrLossAttributableToNonControllingInterests",
+      "identity_id": "879f1a319eb97fa1759be1819092450c58b6c7c4b5f2b6abd925f8afe43928b0",
+      "observations": {
+        "2025": {
+          "identity_id": "879f1a319eb97fa1759be1819092450c58b6c7c4b5f2b6abd925f8afe43928b0",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "2440000000",
+          "raw_value": "2440000000",
+          "display_value": "₹244 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 96,
+          "evidence_id": "91109f205b5763ed",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitOrLossAttributableToNonControllingInterests"
+        },
+        "2026": {
+          "identity_id": "879f1a319eb97fa1759be1819092450c58b6c7c4b5f2b6abd925f8afe43928b0",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "2440000000",
+          "raw_value": "2440000000",
+          "display_value": "₹244 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 99,
+          "evidence_id": "37b0d3c62da28914",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToNonControllingInterests"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Comprehensive income for the period attributable to owners of parent",
+      "source_concept_qname": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent",
+      "identity_id": "5ea1f38c758c84bc35a9708f7bc725b56c675a4cf5702cfb127e59bc7de23919",
+      "observations": {
+        "2025": {
+          "identity_id": "5ea1f38c758c84bc35a9708f7bc725b56c675a4cf5702cfb127e59bc7de23919",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "491240000000",
+          "raw_value": "491240000000",
+          "display_value": "₹49,124 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 97,
+          "evidence_id": "14adf573c7981871",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent"
+        },
+        "2026": {
+          "identity_id": "5ea1f38c758c84bc35a9708f7bc725b56c675a4cf5702cfb127e59bc7de23919",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "519210000000",
+          "raw_value": "519210000000",
+          "display_value": "₹51,921 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 100,
+          "evidence_id": "d5c30073d6c56d6a",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Total comprehensive income for the period attributable to owners of parent non-controlling interests",
+      "source_concept_qname": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests",
+      "identity_id": "fe8977f8e4c36aa7a2f513e60aed441dacc664893ded328f1eee27e47226be75",
+      "observations": {
+        "2025": {
+          "identity_id": "fe8977f8e4c36aa7a2f513e60aed441dacc664893ded328f1eee27e47226be75",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "2620000000",
+          "raw_value": "2620000000",
+          "display_value": "₹262 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 98,
+          "evidence_id": "5b107f140b680312",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests"
+        },
+        "2026": {
+          "identity_id": "fe8977f8e4c36aa7a2f513e60aed441dacc664893ded328f1eee27e47226be75",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "2830000000",
+          "raw_value": "2830000000",
+          "display_value": "₹283 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 101,
+          "evidence_id": "26dc98810027e1f2",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Basic earnings (loss) per share from continuing operations",
+      "source_concept_qname": "BasicEarningsLossPerShareFromContinuingOperations",
+      "identity_id": "5d7f2fb448581bed465a25d3a3dfab3acb76fb9249ab88564d60db2c8f1006eb",
+      "observations": {
+        "2025": {
+          "identity_id": "5d7f2fb448581bed465a25d3a3dfab3acb76fb9249ab88564d60db2c8f1006eb",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "134.19",
+          "raw_value": "134.19",
+          "display_value": "₹134.19",
+          "status": "OBSERVED",
+          "unit": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares",
+          "source_ordinal": 102,
+          "evidence_id": "ef79570f35583707",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BasicEarningsLossPerShareFromContinuingOperations"
+        },
+        "2026": {
+          "identity_id": "5d7f2fb448581bed465a25d3a3dfab3acb76fb9249ab88564d60db2c8f1006eb",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "136.01",
+          "raw_value": "136.01",
+          "display_value": "₹136.01",
+          "status": "OBSERVED",
+          "unit": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares",
+          "source_ordinal": 105,
+          "evidence_id": "9f7b91d17d1b4ef5",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BasicEarningsLossPerShareFromContinuingOperations"
+        }
+      }
+    },
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "label": "Diluted earnings (loss) per share from continuing operations",
+      "source_concept_qname": "DilutedEarningsLossPerShareFromContinuingOperations",
+      "identity_id": "56a187704fd47c26ffaad68cfa203e0675e3ddf7271d1c3854be931dde5fe0d6",
+      "observations": {
+        "2025": {
+          "identity_id": "56a187704fd47c26ffaad68cfa203e0675e3ddf7271d1c3854be931dde5fe0d6",
+          "financial_year": 2025,
+          "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+          "value": "134.19",
+          "raw_value": "134.19",
+          "display_value": "₹134.19",
+          "status": "OBSERVED",
+          "unit": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares",
+          "source_ordinal": 103,
+          "evidence_id": "a5e977d8804a61cc",
+          "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DilutedEarningsLossPerShareFromContinuingOperations"
+        },
+        "2026": {
+          "identity_id": "56a187704fd47c26ffaad68cfa203e0675e3ddf7271d1c3854be931dde5fe0d6",
+          "financial_year": 2026,
+          "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+          "value": "136.01",
+          "raw_value": "136.01",
+          "display_value": "₹136.01",
+          "status": "OBSERVED",
+          "unit": "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares",
+          "source_ordinal": 106,
+          "evidence_id": "9e78d9bd11c5bd6e",
+          "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DilutedEarningsLossPerShareFromContinuingOperations"
+        }
+      }
+    }
+  ],
+  "snapshot_metadata": [
+    {
+      "financial_year": 2025,
+      "period_end": "2025-03-31",
+      "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
+      "symbol": "TCS",
+      "company_name": "Tata Consultancy Services Limited",
+      "basis": "consolidated",
+      "audit_status": "audited",
+      "submission_type": "Original",
+      "xbrl_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1412101_11042025074137_WEB.xml",
+      "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
+      "status": "OBSERVED",
+      "evidence_count": 391,
+      "presentation_item_count": 705,
+      "presentation_link_count": 0,
+      "warnings": []
+    },
+    {
+      "financial_year": 2026,
+      "period_end": "2026-03-31",
+      "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
+      "symbol": "TCS",
+      "company_name": "Tata Consultancy Services Limited",
+      "basis": "consolidated",
+      "audit_status": "audited",
+      "submission_type": "Original",
+      "xbrl_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1648408_09042026114218_WEB.xml",
+      "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+      "status": "OBSERVED",
+      "evidence_count": 432,
+      "presentation_item_count": 742,
+      "presentation_link_count": 0,
+      "warnings": []
+    }
+  ]
+}

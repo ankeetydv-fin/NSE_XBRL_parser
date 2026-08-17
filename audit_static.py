@@ -94,3 +94,32 @@ for issue in phase3a_issues:
     print(f'  FAIL: {issue}')
 if not phase3a_issues:
     print('  CLEAR: no aggregation, LLM, taxonomy, float, or canonical-label logic in evidence layer')
+
+print()
+print('=== Validation layer checks (src/xbrl/validation.py) ===')
+validation_file = src_dir / 'validation.py'
+validation_issues = []
+
+if validation_file.exists():
+    validation_src = validation_file.read_text()
+    validation_tree = ast.parse(validation_src)
+
+    for node in ast.walk(validation_tree):
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
+            if node.func.id == 'float':
+                validation_issues.append(f'{validation_file}:{node.lineno}: float() call')
+            if node.func.id in ('sum', 'reduce'):
+                validation_issues.append(f'{validation_file}:{node.lineno}: {node.func.id}() call')
+        if isinstance(node, ast.Constant) and isinstance(node.value, float):
+            validation_issues.append(f'{validation_file}:{node.lineno}: float literal {node.value}')
+
+    for forbidden in ('infer', 'llm', 'LLM', 'openai', 'anthropic'):
+        if forbidden in validation_src:
+            validation_issues.append(f'{validation_file}: forbidden token "{forbidden}"')
+else:
+    validation_issues.append(f'{validation_file}: file missing')
+
+for issue in validation_issues:
+    print(f'  FAIL: {issue}')
+if not validation_issues:
+    print('  CLEAR: validation layer has no float, no sum/aggregation, no inference, no label matching')

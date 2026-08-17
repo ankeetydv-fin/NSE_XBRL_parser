@@ -1,6 +1,8 @@
 # NSE XBRL Parser
 
-Deterministic, standards-aware XBRL 2.1 fact extractor for NSE Reg 33 Ind AS financial results. Pure Python 3.10+ stdlib + `requests` — **no external XBRL library**.
+[![tests](https://github.com/ankeetydv-fin/NSE_XBRL_parser/actions/workflows/tests.yml/badge.svg)](https://github.com/ankeetydv-fin/NSE_XBRL_parser/actions/workflows/tests.yml)
+
+Deterministic, standards-aware XBRL 2.1 fact extractor for NSE Reg 33 Ind AS financial results. Pure Python 3.12+ stdlib + `requests` — **no external XBRL library**. Licensed under the [MIT License](LICENSE).
 
 ## Status
 
@@ -20,7 +22,17 @@ Deterministic, standards-aware XBRL 2.1 fact extractor for NSE Reg 33 Ind AS fin
 ## Installation
 
 ```bash
-# Requires Python 3.10+
+# Requires Python 3.12+
+python -m venv .venv && .venv/Scripts/activate   # Windows; on POSIX: source .venv/bin/activate
+pip install -e ".[dev]"
+```
+
+This installs the package `nse-xbrl-parser` (src layout) in editable mode
+with the `nse-xbrl` console script (see [CLI](#cli)). Runtime dependencies:
+`requests`, `python-dateutil`. Dev dependencies: `pytest`.
+
+```bash
+# Alternatively, plain requirements (no console script)
 pip install -r requirements.txt
 # requests>=2.31.0, pytest>=7.4.0
 ```
@@ -233,7 +245,37 @@ python -m src.nse.discovery \
 # No CLI entry point — use download_xbrl() function from src.nse.downloader
 ```
 
-> **Note**: `discovery.py` has a CLI (`python -m src.nse.discovery`). `downloader.py` exposes only the `download_xbrl()` function — no `__main__` entry point. No `pyproject.toml`/`setup.py` exists; no installed console scripts.
+> **Note**: `discovery.py` has a CLI (`python -m src.nse.discovery`). `downloader.py` exposes only the `download_xbrl()` function — no `__main__` entry point. The unified `nse-xbrl` console script is installed via `pip install -e .` (see [CLI](#cli)).
+
+## CLI (`nse-xbrl`)
+
+Installed console script with four commands. All output is deterministic JSON
+(sorted keys); errors print to stderr with a non-zero exit code.
+
+```bash
+# Discover NSE filing metadata
+nse-xbrl discover --symbol TCS --period-end 2026-03-31 --basis consolidated --audit audited
+
+# Discover + download the XBRL instance with SHA-256 provenance
+nse-xbrl download --symbol TCS --period-end 2026-03-31 --basis consolidated --audit audited
+
+# Assemble P&L / Balance Sheet / Cash Flow panels (multi-year)
+nse-xbrl assemble --symbol TCS --period-end 2026-03-31 --basis consolidated --audit audited --years 2025,2026
+
+# Assemble panels and run financial statement validation
+nse-xbrl validate --symbol TCS --period-end 2026-03-31 --basis consolidated --audit audited --years 2025,2026
+```
+
+`validate` runs three checks (see `src/xbrl/validation.py`):
+
+| Check | Rule |
+|-------|------|
+| `balance_sheet` | Total Assets == Total Equity + Liabilities (exact Decimal comparison) |
+| `cash_flow` | CashBegin + Operating + Investing + Financing + FX == CashEnd |
+| `pbt_consistency` | P&L ProfitBeforeTax == Cash Flow ProfitBeforeTax |
+
+Missing facts never fail silently with zero: `passed=false`, `message="FACT_MISSING"`.
+No float, no aggregation, no sign inference, no label matching.
 
 ## Core API Reference
 
@@ -347,16 +389,16 @@ registry = build_registry_from_evidence(evidence_rows)
 
 | Area | Status | Details |
 |------|--------|---------|
-| **License** | Not specified | No LICENSE file |
-| **Packaging** | Not published | No `pyproject.toml`/`setup.py`; no PyPI release |
-| **Console scripts** | Partial | `discovery` has CLI; `downloader` function-only; no installed scripts |
+| **License** | MIT | `LICENSE` file; see license notice below |
+| **Packaging** | src layout | `pyproject.toml` (setuptools), `pip install -e .` |
+| **Console scripts** | `nse-xbrl` | discover / download / assemble / validate (see [CLI](#cli)) |
+| **CI/CD** | GitHub Actions | `.github/workflows/tests.yml` (unit tests offline; integration suite best-effort) |
 | **Arelle validation** | Blocked | PyPI `arelle==2.2` fails on Python ≥3.10 (`collections.MutableSet`) |
 | **Taxonomy resolution** | Not supported | NSE does not ship taxonomy; schemaRef is relative |
 | **iXBRL parsing** | Not implemented | Fetched but not parsed (no iXBRL processor) |
 | **Phase 3B (Semantic mapping)** | Planned | Blocked on 2026 taxonomy publication |
 | **Phase 3C/3D (Statements)** | Planned | Requires Phase 3B |
-| **CI/CD** | None | No CI configuration in repository |
-| **Python version** | 3.10+ | Uses `zoneinfo` (3.9+), `dataclasses.slots` (3.10+) — tested on 3.11 |
+| **Python version** | 3.12+ | Uses `zoneinfo` (3.9+), `dataclasses.slots` (3.10+) — tested on 3.12/3.13 |
 
 ## Testing
 
@@ -376,8 +418,10 @@ python -m pytest tests/test_nse_adapter.py -v         # 12 tests
 python -m pytest tests/test_phase2d.py -v             # 39 tests
 python -m pytest tests/test_evidence.py -v            # 37 tests (T01–T35 + 2 report tests)
 python -m pytest tests/test_semantic_registry.py -v   # 22 tests
+python -m pytest tests/test_validation.py -v           # V01–V07 (statement validation layer)
+python -m pytest tests/test_cli.py -v                  # nse-xbrl CLI (offline, mocked)
 
-# Static audit (zero float, no canonical mapping, etc.)
+# Static audit (zero float, no canonical mapping, validation-layer checks, etc.)
 python audit_static.py
 ```
 
@@ -400,6 +444,10 @@ python audit_static.py
 - `.gitignore`: excludes `data/scratch/`, `__pycache__/`, `.pytest_cache/`, `*.part`
 - `.gitattributes`: `* -text` (byte-exact SHA-256 preservation for XML fixtures)
 - No secrets committed; API tokens only in runtime environments
+
+## License
+
+MIT License. See [LICENSE](LICENSE) for the full text.
 
 ---
 

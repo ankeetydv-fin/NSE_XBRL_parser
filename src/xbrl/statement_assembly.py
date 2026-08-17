@@ -13,6 +13,9 @@ from .historical import (
     ObservationStatus,
     derive_identity_from_evidence,
     _ev_base_key,
+    _derive_context_signature,
+    _first_unit_measure,
+    _dim_key,
 )
 from .presentation_profile import load_profile, PresentationProfile, ProfileRow
 
@@ -40,6 +43,114 @@ class StatementPanel:
     snapshot_metadata: tuple[dict, ...]
 
 
+def _derive_context_signature_from_profile(
+    profile_row: ProfileRow,
+) -> str:
+    """Derive a stable context signature from the profile's expected context class.
+    
+    For cross-year alignment, we use the profile's context_class (e.g., "full_financial_year")
+    instead of the actual dates from evidence, which differ by year.
+    """
+    return f"duration|{profile_row.context_class}||||"
+
+
+def _derive_identity_from_line_item_key(
+    line_item_key: str,
+    statement_section: Optional[str],
+    dimensions: tuple[tuple[str, str, str, str, str], ...],
+    unit_measure: Optional[str],
+    profile_context_class: str,  # Changed from context_signature
+) -> str:
+    """Derive a stable identity_id from line_item_key instead of namespace-specific QName.
+    
+    This ensures the same identity across different taxonomy versions/years.
+    """
+    import hashlib
+    
+    # Use profile context class instead of actual context dates for cross-year alignment
+    context_signature = f"duration|{profile_context_class}||||"
+    
+    # Canonical tuple using line_item_key instead of QName
+    canonical: tuple = (
+        statement_section or "",
+        line_item_key,  # Use line_item_key instead of concept_qname
+        "",  # namespace_uri - not used for cross-year identity
+        line_item_key,  # local_name - use line_item_key
+        dimensions,
+        unit_measure or "",
+        context_signature,
+    )
+    
+    identity_id = hashlib.sha256(
+        json.dumps(canonical, ensure_ascii=False).encode("utf-8")
+    ).hexdigest()
+    
+    return identity_id
+
+
+def _create_identity_object(
+    line_item_key: str,
+    statement_section: Optional[str],
+    dimensions: tuple[tuple[str, str, str, str, str], ...],
+    unit_measure: Optional[str],
+    profile_context_class: str,  # Changed from context_signature
+) -> Any:
+    """Create an identity object with line_item_key as the concept_qname.
+    
+    This is a simple object that mimics HistoricalLineItemIdentity but uses
+    line_item_key for the concept fields.
+    """
+    from types import SimpleNamespace
+    
+    identity_id = _derive_identity_from_line_item_key(
+        line_item_key, statement_section, dimensions, unit_measure, profile_context_class
+    )
+    context_signature = f"duration|{profile_context_class}||||"
+    
+    return SimpleNamespace(
+        identity_id=identity_id,
+        statement_section=statement_section,
+        concept_qname=line_item_key,  # Use line_item_key as canonical concept
+        namespace_uri="",
+        local_name=line_item_key,
+        dimensions=dimensions,
+        unit_measure=unit_measure,
+        context_signature=context_signature,
+    )
+
+
+def _passes_dimension_filter(ev: FinancialFactEvidence, profile_row: ProfileRow) -> bool:
+    """Check if an evidence fact passes the profile row's dimension filter.
+    
+    Default filter (require_no_dimensions=True) excludes facts with any dimensions.
+    """
+    if not profile_row.dimension_filter:
+        return True
+    
+    filter_dict = profile_row.dimension_filter
+    
+    # require_no_dimensions: if true, only facts with empty dimensions pass
+    if filter_dict.get("require_no_dimensions", True):
+        if ev.dimensions:
+            return False
+    
+    # allowed_dimension_axes: only facts with these dimension axes pass
+    allowed_axes = filter_dict.get("allowed_dimension_axes", [])
+    if allowed_axes:
+        ev_axes = {d.dimension_qname for d in ev.dimensions}
+        if not ev_axes.issubset(set(allowed_axes)):
+            return False
+    
+    # excluded_dimension_axes: facts with these axes are excluded
+    excluded_axes = filter_dict.get("excluded_dimension_axes", [])
+    if excluded_axes:
+        ev_axes = {d.dimension_qname for d in ev.dimensions}
+        if ev_axes.intersection(set(excluded_axes)):
+            return False
+    
+    return True
+
+
 def assemble_statement_panel(
     snapshots: list[HistoricalFilingSnapshot],
     period_class_filter: str | None = "full_financial_year",
@@ -51,6 +162,9 @@ def assemble_statement_panel(
     defines the statement structure. This works without requiring iXBRL
     presentation links, making it suitable for NSE filings which lack
     inline XBRL tags.
+    
+    Key feature: Uses line_item_key for cross-year identity alignment,
+    so the same concept in different taxonomy versions gets the same identity.
     """
     if not snapshots:
         return StatementPanel(
@@ -67,28 +181,27 @@ def assemble_statement_panel(
     if profile is None:
         profile = load_profile("docs/tcs_consolidated_pl_profile.json")
 
-    financial_years = tuple(sorted({s.financial_year for s in snapshots}))
-    symbol = snapshots[0].symbol
-    basis = snapshots[0].basis
-    audit_status = snapshots[0].audit_status
-
-    # Build concept_qname -> profile row mapping for fast lookup
-    profile_by_qname: dict[str, ProfileRow] = {}
+    # Build mappings from profile
+    # profile_by_line_item_key: line_item_key -> ProfileRow (for data rows only)
+    profile_by_line_item_key: dict[str, ProfileRow] = {}
+    # qname_to_profile_rows: evidence QName -> list of ProfileRow (for finding profile row from evidence)
+    qname_to_profile_rows: dict[str, list[ProfileRow]] = {}
+    
     for row in profile.rows:
-        for qname in row.concept_qnames:
-            if qname not in profile_by_qname:
-                profile_by_qname[qname] = row
+        if row.line_item_key:
+            profile_by_line_item_key[row.line_item_key] = row
+            if row.qname_map:
+                for version, qname in row.qname_map.items():
+                    qname_to_profile_rows.setdefault(qname, []).append(row)
+            # Also support old concept_qnames for backward support
+            for qname in row.concept_qnames:
+                qname_to_profile_rows.setdefault(qname, []).append(row)
 
     # Collect unique identities from evidence, filtered by period_class_filter
-    identity_map = {}
-    label_map = {}
-    order_map = {}
+    identity_map: dict[str, Any] = {}  # identity_id -> identity object
+    label_map: dict[str, str] = {}  # identity_id -> label
+    order_map: dict[str, tuple[str, int, str]] = {}  # identity_id -> (section, order, identity_id)
     sections_list = []
-
-    # Collect all identities from evidence across all snapshots
-    identity_map = {}
-    label_map = {}
-    order_map = {}
 
     for s in snapshots:
         if s.status != "OBSERVED":
@@ -98,25 +211,48 @@ def assemble_statement_panel(
             if period_class_filter is not None and ev.period_class != period_class_filter:
                 continue
 
-            # Check if this concept is in our profile
-            if ev.qname not in profile_by_qname:
+            # Check if this concept is in our profile (by QName)
+            if ev.qname not in qname_to_profile_rows:
                 continue
 
-            profile_row = profile_by_qname[ev.qname]
+            # Find the profile row whose context_class matches the evidence's period_class
+            # (or the first one if no match)
+            candidate_rows = qname_to_profile_rows[ev.qname]
+            profile_row = None
+            for r in candidate_rows:
+                if r.context_class == ev.period_class:
+                    profile_row = r
+                    break
+            if profile_row is None:
+                # Fallback: use the first candidate
+                profile_row = candidate_rows[0]
+            assert profile_row is not None
+            line_item_key = profile_row.line_item_key
+            assert line_item_key is not None
+            
+            # Apply dimension_filter after period_class_filter
+            if not _passes_dimension_filter(ev, profile_row):
+                continue
+
             section = profile_row.statement_section or "Statement of Profit and Loss"
 
-            # No presentation links, so no duplicates from that source
-            is_dup = False
+            # Derive identity using line_item_key (not ev.qname)
+            # Use profile's context_class for cross-year alignment, not actual evidence dates
+            profile_context_class = profile_row.context_class
+            unit_measure = _first_unit_measure(ev)
+            dims = _dim_key(ev.dimensions)
+            
+            identity_id = _derive_identity_from_line_item_key(
+                line_item_key, section, dims, unit_measure, profile_context_class
+            )
 
-            identity = derive_identity_from_evidence(ev, statement_section=section, include_ordinal=False)
-            iid = identity.identity_id
-
-            if iid not in identity_map:
-                identity_map[iid] = identity
-                label_map[iid] = profile_by_qname[ev.qname].label
+            if identity_id not in identity_map:
+                identity_map[identity_id] = _create_identity_object(
+                    line_item_key, section, dims, unit_measure, profile_context_class
+                )
+                label_map[identity_id] = profile_row.label
                 # Use profile order for sorting
-                profile_order = next((r.order for r in profile.rows if ev.qname in r.concept_qnames), 999999)
-                order_map[iid] = (identity.statement_section or "", profile_row.order, iid)
+                order_map[identity_id] = (section, profile_row.order, identity_id)
 
     # Sort deterministically by profile order
     sorted_iids = sorted(
@@ -129,7 +265,7 @@ def assemble_statement_panel(
     )
 
     # Build index: (snapshot.financial_year, identity_id) -> evidence
-    year_ev_index: dict[int, dict[str, Any]] = {}
+    year_ev_index: dict[int, dict[str, FinancialFactEvidence]] = {}
     for s in snapshots:
         if s.status != "OBSERVED":
             year_ev_index[s.financial_year] = {}
@@ -142,28 +278,40 @@ def assemble_statement_panel(
                 continue
 
             # Check if this concept is in our profile
-            if ev.qname not in profile_by_qname:
+            if ev.qname not in qname_to_profile_rows:
                 continue
 
-            profile_row = profile_by_qname[ev.qname]
-            section = profile_row.statement_section or "Statement of Profit and Loss"
-            is_dup = False
+# Find the profile row whose context_class matches the evidence's period_class
+            candidate_rows = qname_to_profile_rows[ev.qname]
+            profile_row = None
+            for r in candidate_rows:
+                if r.context_class == ev.period_class:
+                    profile_row = r
+                    break
+            if profile_row is None:
+                profile_row = candidate_rows[0]
+            assert profile_row is not None
+            line_item_key = profile_row.line_item_key
+            assert line_item_key is not None
             
-            identity = derive_identity_from_evidence(ev, statement_section=section, include_ordinal=False)
-            iid = identity.identity_id
-            ev_by_iid[iid] = ev
+            # Apply dimension_filter after period_class_filter
+            if not _passes_dimension_filter(ev, profile_row):
+                continue
+
+            section = profile_row.statement_section or "Statement of Profit and Loss"
+            
+            # Derive identity using line_item_key
+            # Use profile's context_class for cross-year alignment
+            profile_context_class = profile_row.context_class
+            unit_measure = _first_unit_measure(ev)
+            dims = _dim_key(ev.dimensions)
+            
+            identity_id = _derive_identity_from_line_item_key(
+                line_item_key, section, dims, unit_measure, profile_context_class
+            )
+            ev_by_iid[identity_id] = ev
         
         year_ev_index[s.financial_year] = ev_by_iid
-
-    # Sort deterministically by profile order
-    sorted_iids = sorted(
-        identity_map.keys(),
-        key=lambda iid: (
-            order_map[iid][0] or "",
-            order_map[iid][1],
-            iid,
-        )
-    )
 
     line_items = []
     sections_list = []
@@ -173,6 +321,9 @@ def assemble_statement_panel(
         section = identity.statement_section
         if section and section not in sections_list:
             sections_list.append(section)
+
+        # Find the line_item_key for this identity
+        line_item_key = identity.concept_qname  # We stored line_item_key here
 
         obs_dict = {}
         for s in snapshots:
@@ -191,6 +342,7 @@ def assemble_statement_panel(
                     xbrl_sha256=s.xbrl_sha256,
                     period_class=None,
                     dimensions=None,
+                    source_concept_qname=None,
                 )
                 continue
 
@@ -213,6 +365,7 @@ def assemble_statement_panel(
                     xbrl_sha256=s.xbrl_sha256,
                     period_class=ev.period_class,
                     dimensions=identity.dimensions,
+                    source_concept_qname=ev.qname,  # Store actual QName for provenance
                 )
             else:
                 obs_dict[fy] = Observation(
@@ -228,18 +381,19 @@ def assemble_statement_panel(
                     xbrl_sha256=s.xbrl_sha256,
                     period_class=None,
                     dimensions=identity.dimensions,
+                    source_concept_qname=None,
                 )
 
-            line_items.append(
-                StatementLineItem(
-                    statement_section=section,
-                    label=label_map[iid],
-                    source_concept_qname=identity.concept_qname,
-                    identity_id=iid,
-                    identity=identity,
-                    observations=obs_dict,
-                )
+        line_items.append(
+            StatementLineItem(
+                statement_section=section,
+                label=label_map[iid],
+                source_concept_qname=line_item_key,  # Use line_item_key as canonical source
+                identity_id=iid,
+                identity=identity,
+                observations=obs_dict,
             )
+        )
 
     return StatementPanel(
         symbol=symbol,
@@ -271,6 +425,12 @@ def assemble_statement_panel(
     )
 
 
+def _with_display_columns(panel: StatementPanel) -> StatementPanel:
+    """Decorate the panel with display_value strings (deferred import to avoid cycles)."""
+    from .display_format import add_display_columns
+    return add_display_columns(panel)
+
+
 class _DecimalEncoder(json.JSONEncoder):
     def default(self, o: Any) -> Any:
         if isinstance(o, Decimal):
@@ -286,6 +446,7 @@ def panel_to_json(panel: StatementPanel) -> str:
             "filing_id": o.filing_id,
             "value": str(o.value) if o.value is not None else None,
             "raw_value": o.raw_value,
+            "display_value": o.display_value,
             "status": o.status,
             "unit": o.unit,
             "source_ordinal": o.source_ordinal,
@@ -293,8 +454,10 @@ def panel_to_json(panel: StatementPanel) -> str:
             "xbrl_sha256": o.xbrl_sha256,
             "period_class": o.period_class,
             "dimensions": o.dimensions,
+            "source_concept_qname": o.source_concept_qname,
         }
 
+    panel = _with_display_columns(panel)
     out = {
         "symbol": panel.symbol,
         "basis": panel.basis,
@@ -330,12 +493,14 @@ _CSV_COLUMNS: list[str] = [
     "status",
     "value",
     "raw_value",
+    "display_value",
     "unit",
     "period_class",
     "source_ordinal",
     "evidence_id",
     "xbrl_sha256",
     "filing_id",
+    "source_concept_qname",
 ]
 
 
@@ -349,6 +514,7 @@ def panel_to_csv(panel: StatementPanel) -> str:
     buf = io.StringIO()
     writer = csv.writer(buf, lineterminator="\n")
     writer.writerow(_CSV_COLUMNS)
+    panel = _with_display_columns(panel)
     for item in panel.line_items:
         identity = item.identity
         obs = item.observations
@@ -370,12 +536,14 @@ def panel_to_csv(panel: StatementPanel) -> str:
                 obs.status,
                 str(obs.value) if obs.value is not None else "",
                 obs.raw_value or "",
+                obs.display_value or "",
                 obs.unit or "",
                 obs.period_class or "",
                 str(obs.source_ordinal) if obs.source_ordinal is not None else "",
                 obs.evidence_id or "",
                 obs.xbrl_sha256 or "",
                 obs.filing_id or "",
+                obs.source_concept_qname or "",
             ]
             writer.writerow(row)
     return buf.getvalue()
@@ -383,21 +551,45 @@ def panel_to_csv(panel: StatementPanel) -> str:
 
 def panel_to_report(panel: StatementPanel) -> str:
     """Human-readable markdown report of the panel."""
+    panel = _with_display_columns(panel)
+
     lines = []
     lines.append(f"# Financial Statement Panel: {panel.symbol}")
     lines.append(f"**Basis:** {panel.basis} | **Audit Status:** {panel.audit_status}")
+    lines.append("")
+
+    # Declare units and scale from observed facts (deterministic: profile order, then year order)
+    has_inr = False
+    has_inr_per_share = False
+    for li in panel.line_items:
+        for y in panel.years:
+            obs = li.observations.get(y)
+            if obs is not None and obs.status == "OBSERVED" and obs.unit:
+                unit_lower = obs.unit.lower()
+                if "inr" in unit_lower:
+                    if "share" in unit_lower:
+                        has_inr_per_share = True
+                    else:
+                        has_inr = True
+    unit_parts = []
+    if has_inr:
+        unit_parts.append("INR")
+    if has_inr_per_share:
+        unit_parts.append("INR per share")
+    unit_display = "; ".join(unit_parts) if unit_parts else "unknown"
+    lines.append(f"**Unit:** {unit_display} — raw XBRL value, not lakhs/crores")
+    lines.append("**Scale:** 1 (no scaling applied)")
     lines.append("")
     lines.append("DISCLAIMER: Values are raw XBRL facts. No canonical financial mapping has been applied.")
     lines.append("Concept names are observed local names, not financial labels.")
     lines.append("")
     
-    years_header = " | ".join(f"FY{y}" for y in panel.years)
-    sep_header = "|".join("---" for _ in panel.years)
+    years_header = " | ".join(f"FY{y} | FY{y} Display" for y in panel.years)
 
     for section in panel.sections:
         lines.append(f"## {section}")
         lines.append(f"| Label | Concept | {years_header} |")
-        lines.append(f"|---|---|{'|'.join(['---'] * len(panel.years))}|")
+        lines.append(f"|---|---|{'|'.join(['---'] * (len(panel.years) * 2))}|")
 
         section_items = [li for li in panel.line_items if li.statement_section == section]
         for li in section_items:
@@ -406,14 +598,19 @@ def panel_to_report(panel: StatementPanel) -> str:
                 obs = li.observations[y]
                 if obs.status == "OBSERVED":
                     row_vals.append(str(obs.value))
+                    row_vals.append(obs.display_value or "")
                 elif obs.status == "ABSENT":
                     row_vals.append("-")
+                    row_vals.append("-")
                 else:
+                    row_vals.append("N/A")
                     row_vals.append("N/A")
             
             label_clean = (li.label or "").replace("\n", " ").replace("|", " ")
             row_str = " | ".join(row_vals)
-            lines.append(f"| {label_clean} | `{li.source_concept_qname}` | {row_str} |")
+            # Show the line_item_key as concept, and actual QName in parentheses if different
+            concept_display = li.source_concept_qname
+            lines.append(f"| {label_clean} | `{concept_display}` | {row_str} |")
         lines.append("")
 
     return "\n".join(lines)

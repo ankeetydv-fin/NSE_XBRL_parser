@@ -1,0 +1,14 @@
+{
+  "audit_status": "audited",
+  "basis": "consolidated",
+  "content_length": 109844,
+  "content_type": "application/xml",
+  "http_status": 200,
+  "period_end": "2026-03-31",
+  "retrieved_at": "2026-08-17T11:46:03.966016",
+  "seq_id": "150312",
+  "sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
+  "source_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1648408_09042026114218_WEB.xml",
+  "submission_type": "Original",
+  "symbol": "TCS"
+}

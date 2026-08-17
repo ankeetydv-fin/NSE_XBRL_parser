@@ -46,7 +46,8 @@ class ProfileRow:
 
     concept_qnames: tuple[str, ...]
     """Exact XBRL concept QNames (Clark notation) from in-capmkt taxonomy.
-    Empty tuple for section headers/subtotals with no direct XBRL fact."""
+    Empty tuple for section headers/subtotals with no direct XBRL fact.
+    DEPRECATED: Use line_item_key and qname_map instead."""
 
     context_class: str
     """Expected period class: 'full_financial_year' or 'quarter'."""
@@ -59,6 +60,41 @@ class ProfileRow:
 
     is_total: bool = False
     """True for grand total rows like 'Total profit (loss) for period'."""
+
+    line_item_key: str | None = None
+    """Stable key for cross-year alignment (e.g., 'RevenueFromOperations').
+    None for section headers/subtotals without direct XBRL facts."""
+
+    qname_map: dict[str, str] | None = None
+    """Mapping from taxonomy version (e.g., '2026-01-31') to namespace-specific QName.
+    Used to select the correct QName for a given filing year.
+    None for section headers/subtotals without direct XBRL facts."""
+
+    dimension_filter: dict | None = None
+    """Filter to select the correct fact among multiple with the same QName.
+    Default: {"require_no_dimensions": true} for data rows.
+    If None and row has line_item_key, default filter applies.
+    Supported keys:
+    - "require_no_dimensions": bool (default true) — if true, only facts with empty dimensions pass.
+    - "allowed_dimension_axes": list[str] — only facts with these dimension axes pass.
+    - "excluded_dimension_axes": list[str] — facts with these axes are excluded."""
+
+    def get_qname_for_version(self, version: str) -> str | None:
+        """Get the QName for a specific taxonomy version.
+        
+        Args:
+            version: Taxonomy version string (e.g., '2026-01-31')
+            
+        Returns:
+            The QName for that version, or None if not available.
+        """
+        if self.qname_map:
+            return self.qname_map.get(version)
+        # Fallback to old concept_qnames (deprecated)
+        for qname in self.concept_qnames:
+            if version in qname:
+                return qname
+        return None
 
 
 class PresentationProfile:
@@ -78,15 +114,36 @@ class PresentationProfile:
 
         rows = []
         for item in data.get("rows", []):
+            # Handle both old format (concept_qnames) and new format (line_item_key + qname_map)
+            concept_qnames = tuple(item.get("concept_qnames", []))
+            line_item_key = item.get("line_item_key")
+            qname_map = item.get("qname_map")
+            dimension_filter = item.get("dimension_filter")
+            
+            # If new format not present but concept_qnames exists, derive line_item_key from first QName
+            if line_item_key is None and concept_qnames:
+                first_qname = concept_qnames[0]
+                if "}" in first_qname:
+                    line_item_key = first_qname.split("}")[1]
+                else:
+                    line_item_key = first_qname
+            
+            # Apply default dimension_filter for data rows
+            if dimension_filter is None and line_item_key:
+                dimension_filter = {"require_no_dimensions": True}
+            
             rows.append(ProfileRow(
                 order=item["order"],
                 label=item["label"],
                 statement_section=item["statement_section"],
-                concept_qnames=tuple(item.get("concept_qnames", [])),
+                concept_qnames=concept_qnames,
                 context_class=item["context_class"],
                 is_section_header=item.get("is_section_header", False),
                 is_subtotal=item.get("is_subtotal", False),
                 is_total=item.get("is_total", False),
+                line_item_key=line_item_key,
+                qname_map=qname_map,
+                dimension_filter=dimension_filter,
             ))
         self._rows = rows
 
@@ -95,8 +152,8 @@ class PresentationProfile:
         return tuple(self._rows)
 
     def get_data_rows(self) -> tuple[ProfileRow, ...]:
-        """Return only rows with concept_qnames (data rows, not headers)."""
-        return tuple(r for r in self._rows if r.concept_qnames)
+        """Return only rows with line_item_key (data rows, not headers)."""
+        return tuple(r for r in self._rows if r.line_item_key)
 
     def get_section_headers(self) -> tuple[ProfileRow, ...]:
         """Return section header rows."""

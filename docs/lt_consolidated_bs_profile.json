@@ -1,0 +1,706 @@
+{
+  "metadata": {
+    "name": "LT Consolidated Balance Sheet Profile",
+    "version": "1.0",
+    "statement_section": "Balance Sheet",
+    "company": "LT",
+    "basis": "consolidated",
+    "taxonomy": "in-capmkt-ent-2026-01-31",
+    "namespace": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+    "description": "Manually curated presentation profile mapping LT Consolidated Balance Sheet HTML rows to XBRL concepts. Uses line_item_key for cross-year alignment and qname_map for namespace-specific QNames."
+  },
+  "rows": [
+    {
+      "order": 1,
+      "label": "ASSETS",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 2,
+      "label": "Non-current assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 3,
+      "label": "Property, plant and equipment",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "PropertyPlantAndEquipment",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PropertyPlantAndEquipment",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PropertyPlantAndEquipment"
+      }
+    },
+    {
+      "order": 4,
+      "label": "Capital work-in-progress",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "CapitalWorkInProgress",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CapitalWorkInProgress",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CapitalWorkInProgress"
+      }
+    },
+    {
+      "order": 5,
+      "label": "Investment property",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "InvestmentProperty",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InvestmentProperty",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}InvestmentProperty"
+      }
+    },
+    {
+      "order": 6,
+      "label": "Goodwill",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "Goodwill",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Goodwill",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Goodwill"
+      }
+    },
+    {
+      "order": 7,
+      "label": "Other intangible assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherIntangibleAssets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherIntangibleAssets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherIntangibleAssets"
+      }
+    },
+    {
+      "order": 8,
+      "label": "Intangible assets under development",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "IntangibleAssetsUnderDevelopment",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IntangibleAssetsUnderDevelopment",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IntangibleAssetsUnderDevelopment"
+      }
+    },
+    {
+      "order": 9,
+      "label": "Investments accounted for using equity method",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "InvestmentsAccountedForUsingEquityMethod",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InvestmentsAccountedForUsingEquityMethod",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}InvestmentsAccountedForUsingEquityMethod"
+      }
+    },
+    {
+      "order": 10,
+      "label": "Non-current financial assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 11,
+      "label": "Non-current investments",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "NoncurrentInvestments",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NoncurrentInvestments",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NoncurrentInvestments"
+      }
+    },
+    {
+      "order": 12,
+      "label": "Loans (non-current)",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "LoansNoncurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}LoansNoncurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}LoansNoncurrent"
+      }
+    },
+    {
+      "order": 13,
+      "label": "Other non-current financial assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherNoncurrentFinancialAssets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentFinancialAssets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentFinancialAssets"
+      }
+    },
+    {
+      "order": 14,
+      "label": "Deferred tax assets (net)",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DeferredTaxAssetsNet",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTaxAssetsNet",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DeferredTaxAssetsNet"
+      }
+    },
+    {
+      "order": 15,
+      "label": "Other non-current assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherNoncurrentAssets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentAssets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentAssets"
+      }
+    },
+    {
+      "order": 16,
+      "label": "Total non-current assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "NoncurrentAssets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NoncurrentAssets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NoncurrentAssets"
+      }
+    },
+    {
+      "order": 17,
+      "label": "Current assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 18,
+      "label": "Inventories",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "Inventories",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Inventories",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Inventories"
+      }
+    },
+    {
+      "order": 19,
+      "label": "Current financial assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 20,
+      "label": "Current investments",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "CurrentInvestments",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentInvestments",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentInvestments"
+      }
+    },
+    {
+      "order": 21,
+      "label": "Trade receivables",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "TradeReceivablesCurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TradeReceivablesCurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TradeReceivablesCurrent"
+      }
+    },
+    {
+      "order": 22,
+      "label": "Cash and cash equivalents",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "CashAndCashEquivalents",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashAndCashEquivalents",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashAndCashEquivalents"
+      }
+    },
+    {
+      "order": 23,
+      "label": "Bank balances other than cash and cash equivalents",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "BankBalanceOtherThanCashAndCashEquivalents",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BankBalanceOtherThanCashAndCashEquivalents",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BankBalanceOtherThanCashAndCashEquivalents"
+      }
+    },
+    {
+      "order": 24,
+      "label": "Loans (current)",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "LoansCurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}LoansCurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}LoansCurrent"
+      }
+    },
+    {
+      "order": 25,
+      "label": "Other current financial assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherCurrentFinancialAssets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentFinancialAssets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentFinancialAssets"
+      }
+    },
+    {
+      "order": 26,
+      "label": "Current tax assets (net)",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "CurrentTaxAssets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTaxAssets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentTaxAssets"
+      }
+    },
+    {
+      "order": 27,
+      "label": "Other current assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherCurrentAssets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentAssets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentAssets"
+      }
+    },
+    {
+      "order": 28,
+      "label": "Total current assets",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "CurrentAssets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentAssets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentAssets"
+      }
+    },
+    {
+      "order": 29,
+      "label": "TOTAL ASSETS",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": true,
+      "line_item_key": "Assets",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Assets",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Assets"
+      }
+    },
+    {
+      "order": 30,
+      "label": "EQUITY AND LIABILITIES",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 31,
+      "label": "Equity",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 32,
+      "label": "Equity share capital",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "EquityShareCapital",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EquityShareCapital",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EquityShareCapital"
+      }
+    },
+    {
+      "order": 33,
+      "label": "Other equity",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherEquity",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherEquity",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherEquity"
+      }
+    },
+    {
+      "order": 34,
+      "label": "Equity attributable to owners of parent",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "EquityAttributableToOwnersOfParent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EquityAttributableToOwnersOfParent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EquityAttributableToOwnersOfParent"
+      }
+    },
+    {
+      "order": 35,
+      "label": "Non-controlling interests",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "NonControllingInterest",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NonControllingInterest",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NonControllingInterest"
+      }
+    },
+    {
+      "order": 36,
+      "label": "Total equity",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "Equity",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Equity",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Equity"
+      }
+    },
+    {
+      "order": 37,
+      "label": "Liabilities",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 38,
+      "label": "Non-current liabilities",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 39,
+      "label": "Non-current borrowings",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "BorrowingsNoncurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BorrowingsNoncurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BorrowingsNoncurrent"
+      }
+    },
+    {
+      "order": 40,
+      "label": "Other non-current financial liabilities",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherNoncurrentFinancialLiabilities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentFinancialLiabilities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentFinancialLiabilities"
+      }
+    },
+    {
+      "order": 41,
+      "label": "Provisions (non-current)",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProvisionsNoncurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProvisionsNoncurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProvisionsNoncurrent"
+      }
+    },
+    {
+      "order": 42,
+      "label": "Deferred tax liabilities (net)",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DeferredTaxLiabilitiesNet",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTaxLiabilitiesNet",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DeferredTaxLiabilitiesNet"
+      }
+    },
+    {
+      "order": 43,
+      "label": "Other non-current liabilities",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherNoncurrentLiabilities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherNoncurrentLiabilities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherNoncurrentLiabilities"
+      }
+    },
+    {
+      "order": 44,
+      "label": "Total non-current liabilities",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "NoncurrentLiabilities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NoncurrentLiabilities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NoncurrentLiabilities"
+      }
+    },
+    {
+      "order": 45,
+      "label": "Current liabilities",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 46,
+      "label": "Current borrowings",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "BorrowingsCurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BorrowingsCurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BorrowingsCurrent"
+      }
+    },
+    {
+      "order": 47,
+      "label": "Trade payables",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "TradePayablesCurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TradePayablesCurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TradePayablesCurrent"
+      }
+    },
+    {
+      "order": 48,
+      "label": "Other current financial liabilities",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherCurrentFinancialLiabilities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentFinancialLiabilities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentFinancialLiabilities"
+      }
+    },
+    {
+      "order": 49,
+      "label": "Provisions (current)",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProvisionsCurrent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProvisionsCurrent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProvisionsCurrent"
+      }
+    },
+    {
+      "order": 50,
+      "label": "Current tax liabilities (net)",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "CurrentTaxLiabilities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTaxLiabilities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentTaxLiabilities"
+      }
+    },
+    {
+      "order": 51,
+      "label": "Other current liabilities",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherCurrentLiabilities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCurrentLiabilities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCurrentLiabilities"
+      }
+    },
+    {
+      "order": 52,
+      "label": "Total current liabilities",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "CurrentLiabilities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentLiabilities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentLiabilities"
+      }
+    },
+    {
+      "order": 53,
+      "label": "TOTAL EQUITY AND LIABILITIES",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": true,
+      "line_item_key": "EquityAndLiabilities",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EquityAndLiabilities",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EquityAndLiabilities"
+      }
+    }
+  ]
+}

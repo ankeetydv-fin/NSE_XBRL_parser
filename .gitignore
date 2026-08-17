@@ -7,3 +7,7 @@ data/scratch/
 build/
 dist/
 data/raw/nse/**/p1.json
+data/raw/nse/**/*_p1.json
+data/raw/nse/**/coverage/
+data/raw/nse/xbrl/**/ixbrl.html
+output/

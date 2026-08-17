@@ -1,0 +1,1372 @@
+{
+  "symbol": "ITC",
+  "basis": "consolidated",
+  "audit_status": "audited",
+  "panel_status": "PROVISIONAL",
+  "panel_status_reason": "Manually curated profile; pending validation. See docs/panel_status.md and docs/TECHNICAL_DEBT.md (DEBT-001).",
+  "years": [
+    2025,
+    2026
+  ],
+  "sections": [
+    "Cash Flow Statement"
+  ],
+  "line_items": [
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Profit before tax",
+      "source_concept_qname": "ProfitBeforeTax",
+      "identity_id": "1935126375cc8e50b7515edcd7df83cf4d200172264c81cc45039dc43bde38ac",
+      "observations": {
+        "2025": {
+          "identity_id": "1935126375cc8e50b7515edcd7df83cf4d200172264c81cc45039dc43bde38ac",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "268165200000",
+          "raw_value": "268165200000",
+          "display_value": "₹26,816.52 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 83,
+          "evidence_id": "febe8007cf349dd8",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitBeforeTax"
+        },
+        "2026": {
+          "identity_id": "1935126375cc8e50b7515edcd7df83cf4d200172264c81cc45039dc43bde38ac",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "276563100000",
+          "raw_value": "276563100000",
+          "display_value": "₹27,656.31 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 83,
+          "evidence_id": "2def645e95124124",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Depreciation, depletion and amortisation expense",
+      "source_concept_qname": "DepreciationDepletionAndAmortisationExpense",
+      "identity_id": "c7d9147a904845c80da93b6d3e4122c7cbdd68fa83cfd14ef66f014030dfdeab",
+      "observations": {
+        "2025": {
+          "identity_id": "c7d9147a904845c80da93b6d3e4122c7cbdd68fa83cfd14ef66f014030dfdeab",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "16463200000",
+          "raw_value": "16463200000",
+          "display_value": "₹1,646.32 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 78,
+          "evidence_id": "a7ca3cae93d6848b",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense"
+        },
+        "2026": {
+          "identity_id": "c7d9147a904845c80da93b6d3e4122c7cbdd68fa83cfd14ef66f014030dfdeab",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "17105300000",
+          "raw_value": "17105300000",
+          "display_value": "₹1,710.53 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 78,
+          "evidence_id": "51cbf6236e08b532",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Finance costs",
+      "source_concept_qname": "FinanceCosts",
+      "identity_id": "cc8a51c54a0c00776e968c8ae536e7663d550e3dd712df8dfe15b66c439d0523",
+      "observations": {
+        "2025": {
+          "identity_id": "cc8a51c54a0c00776e968c8ae536e7663d550e3dd712df8dfe15b66c439d0523",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "450600000",
+          "raw_value": "450600000",
+          "display_value": "₹45.06 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 77,
+          "evidence_id": "aab85dc93a53e66f",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}FinanceCosts"
+        },
+        "2026": {
+          "identity_id": "cc8a51c54a0c00776e968c8ae536e7663d550e3dd712df8dfe15b66c439d0523",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "851700000",
+          "raw_value": "851700000",
+          "display_value": "₹85.17 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 77,
+          "evidence_id": "239208cb654fded7",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}FinanceCosts"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Share-based payments",
+      "source_concept_qname": "AdjustmentsForSharebasedPayments",
+      "identity_id": "fc6b4d739d302838a24b87d24b0e0594d160eeb8dba8d80f73f280c40a83e37e",
+      "observations": {
+        "2025": {
+          "identity_id": "fc6b4d739d302838a24b87d24b0e0594d160eeb8dba8d80f73f280c40a83e37e",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "1337900000",
+          "raw_value": "1337900000",
+          "display_value": "₹133.79 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 282,
+          "evidence_id": "da4ed0fd347c739e",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForSharebasedPayments"
+        },
+        "2026": {
+          "identity_id": "fc6b4d739d302838a24b87d24b0e0594d160eeb8dba8d80f73f280c40a83e37e",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "1280000000",
+          "raw_value": "1280000000",
+          "display_value": "₹128 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 307,
+          "evidence_id": "320dffeae92820d7",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForSharebasedPayments"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Other non-cash adjustments",
+      "source_concept_qname": "OtherAdjustmentsForNoncashItems",
+      "identity_id": "b786c4b945f9927a03b27b883e42369295a71bf06289628d6c4d735c851a7b9e",
+      "observations": {
+        "2025": {
+          "identity_id": "b786c4b945f9927a03b27b883e42369295a71bf06289628d6c4d735c851a7b9e",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 287,
+          "evidence_id": "4f7e1bfa0f512914",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherAdjustmentsForNoncashItems"
+        },
+        "2026": {
+          "identity_id": "b786c4b945f9927a03b27b883e42369295a71bf06289628d6c4d735c851a7b9e",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 312,
+          "evidence_id": "867606afe0de0009",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherAdjustmentsForNoncashItems"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Operating profit before working capital changes",
+      "source_concept_qname": "CashFlowsFromUsedInOperations",
+      "identity_id": "52fb040c43b7e0a7d5c08b74c81d795371018d9b2cef35bf5c220975513048b4",
+      "observations": {
+        "2025": {
+          "identity_id": "52fb040c43b7e0a7d5c08b74c81d795371018d9b2cef35bf5c220975513048b4",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "239772400000",
+          "raw_value": "239772400000",
+          "display_value": "₹23,977.24 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 290,
+          "evidence_id": "42e76cfe0eacd15d",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashFlowsFromUsedInOperations"
+        },
+        "2026": {
+          "identity_id": "52fb040c43b7e0a7d5c08b74c81d795371018d9b2cef35bf5c220975513048b4",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "248379200000",
+          "raw_value": "248379200000",
+          "display_value": "₹24,837.92 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 315,
+          "evidence_id": "9b3c830d59d6a323",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashFlowsFromUsedInOperations"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Changes in inventories",
+      "source_concept_qname": "AdjustmentsForDecreaseIncreaseInInventories",
+      "identity_id": "96be7d4d24c917cc6a90f18c1fb83bfa0e3f0a284c5bffbeecf6eac6bbabc8f8",
+      "observations": {
+        "2025": {
+          "identity_id": "96be7d4d24c917cc6a90f18c1fb83bfa0e3f0a284c5bffbeecf6eac6bbabc8f8",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "-29753800000",
+          "raw_value": "-29753800000",
+          "display_value": "-₹2,975.38 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 261,
+          "evidence_id": "b82a6e783ec2bb36",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInInventories"
+        },
+        "2026": {
+          "identity_id": "96be7d4d24c917cc6a90f18c1fb83bfa0e3f0a284c5bffbeecf6eac6bbabc8f8",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "-33062500000",
+          "raw_value": "-33062500000",
+          "display_value": "-₹3,306.25 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 286,
+          "evidence_id": "f27a6df5bf04c9f9",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInInventories"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Changes in trade receivables",
+      "source_concept_qname": "AdjustmentsForDecreaseIncreaseInTradeReceivablesCurrent",
+      "identity_id": "cc1422958fb46f44a9b7d0c785724d373e985e265bb38b99c18002e5e959f96e",
+      "observations": {
+        "2025": {
+          "identity_id": "cc1422958fb46f44a9b7d0c785724d373e985e265bb38b99c18002e5e959f96e",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "-10228000000",
+          "raw_value": "-10228000000",
+          "display_value": "-₹1,022.8 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 262,
+          "evidence_id": "b2566be2f71b13bd",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInTradeReceivablesCurrent"
+        },
+        "2026": {
+          "identity_id": "cc1422958fb46f44a9b7d0c785724d373e985e265bb38b99c18002e5e959f96e",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "4680800000",
+          "raw_value": "4680800000",
+          "display_value": "₹468.08 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 287,
+          "evidence_id": "70e6c4e89c246807",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInTradeReceivablesCurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Changes in other current assets",
+      "source_concept_qname": "AdjustmentsForDecreaseIncreaseInOtherCurrentAssets",
+      "identity_id": "294cc8fbfd8406cdceaf704fcf4ce28144270818e7e7583ccfbd4d7448cce12c",
+      "observations": {
+        "2025": {
+          "identity_id": "294cc8fbfd8406cdceaf704fcf4ce28144270818e7e7583ccfbd4d7448cce12c",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 264,
+          "evidence_id": "965fc12bc9149c62",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInOtherCurrentAssets"
+        },
+        "2026": {
+          "identity_id": "294cc8fbfd8406cdceaf704fcf4ce28144270818e7e7583ccfbd4d7448cce12c",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 289,
+          "evidence_id": "e9ec3d6f532b71d7",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForDecreaseIncreaseInOtherCurrentAssets"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Changes in trade payables",
+      "source_concept_qname": "AdjustmentsForIncreaseDecreaseInTradePayablesCurrent",
+      "identity_id": "5bb60c2d5d70966efc1f11eaabab26bf30e4b70d0bf41b6c8f85adc98df8df8b",
+      "observations": {
+        "2025": {
+          "identity_id": "5bb60c2d5d70966efc1f11eaabab26bf30e4b70d0bf41b6c8f85adc98df8df8b",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "12561800000",
+          "raw_value": "12561800000",
+          "display_value": "₹1,256.18 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 269,
+          "evidence_id": "a27635903d0f3206",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForIncreaseDecreaseInTradePayablesCurrent"
+        },
+        "2026": {
+          "identity_id": "5bb60c2d5d70966efc1f11eaabab26bf30e4b70d0bf41b6c8f85adc98df8df8b",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "758900000",
+          "raw_value": "758900000",
+          "display_value": "₹75.89 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 294,
+          "evidence_id": "f2e2dc35a982f04a",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForIncreaseDecreaseInTradePayablesCurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Changes in other current liabilities",
+      "source_concept_qname": "AdjustmentsForIncreaseDecreaseInOtherCurrentLiabilities",
+      "identity_id": "4771201c546ab27107fb1f693d149fd03c39ee3358733c90920bc66972f4d03a",
+      "observations": {
+        "2025": {
+          "identity_id": "4771201c546ab27107fb1f693d149fd03c39ee3358733c90920bc66972f4d03a",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 271,
+          "evidence_id": "614642d04973d140",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForIncreaseDecreaseInOtherCurrentLiabilities"
+        },
+        "2026": {
+          "identity_id": "4771201c546ab27107fb1f693d149fd03c39ee3358733c90920bc66972f4d03a",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 296,
+          "evidence_id": "793977cfd841cb12",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForIncreaseDecreaseInOtherCurrentLiabilities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Changes in provisions",
+      "source_concept_qname": "AdjustmentsForProvisionsCurrent",
+      "identity_id": "3753fe9766078806b7a54eaa32492839cc2ccd675f49713ffce4f545ae2efde6",
+      "observations": {
+        "2025": {
+          "identity_id": "3753fe9766078806b7a54eaa32492839cc2ccd675f49713ffce4f545ae2efde6",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 275,
+          "evidence_id": "7fb0e3230f367adb",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}AdjustmentsForProvisionsCurrent"
+        },
+        "2026": {
+          "identity_id": "3753fe9766078806b7a54eaa32492839cc2ccd675f49713ffce4f545ae2efde6",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 300,
+          "evidence_id": "92cf534d0d3a4554",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}AdjustmentsForProvisionsCurrent"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Income taxes paid (refund)",
+      "source_concept_qname": "IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
+      "identity_id": "cc9d29feb6117c04a1011d0d0b5d9dae5eb8ae48fd32c61caa2587cb919aef58",
+      "observations": {
+        "2025": {
+          "identity_id": "cc9d29feb6117c04a1011d0d0b5d9dae5eb8ae48fd32c61caa2587cb919aef58",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "63502000000",
+          "raw_value": "63502000000",
+          "display_value": "₹6,350.2 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 294,
+          "evidence_id": "2eae39159f773af5",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncomeTaxesPaidRefundClassifiedAsOperatingActivities"
+        },
+        "2026": {
+          "identity_id": "cc9d29feb6117c04a1011d0d0b5d9dae5eb8ae48fd32c61caa2587cb919aef58",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "63736100000",
+          "raw_value": "63736100000",
+          "display_value": "₹6,373.61 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 319,
+          "evidence_id": "381c54b282b419f0",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncomeTaxesPaidRefundClassifiedAsOperatingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Net cash generated from operating activities",
+      "source_concept_qname": "CashFlowsFromUsedInOperatingActivities",
+      "identity_id": "8a90a3ade9bdd47601a2c38f16a57300cfcb697dd31cbe7d869b945967406d4c",
+      "observations": {
+        "2025": {
+          "identity_id": "8a90a3ade9bdd47601a2c38f16a57300cfcb697dd31cbe7d869b945967406d4c",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "176270400000",
+          "raw_value": "176270400000",
+          "display_value": "₹17,627.04 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 296,
+          "evidence_id": "27b69eb223698df8",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashFlowsFromUsedInOperatingActivities"
+        },
+        "2026": {
+          "identity_id": "8a90a3ade9bdd47601a2c38f16a57300cfcb697dd31cbe7d869b945967406d4c",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "184643100000",
+          "raw_value": "184643100000",
+          "display_value": "₹18,464.31 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 321,
+          "evidence_id": "b67d8953a4df0113",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashFlowsFromUsedInOperatingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Purchase of property, plant and equipment",
+      "source_concept_qname": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+      "identity_id": "c4d0471333729a3833ebb4f133566d5732b97802f55533d10573271000e4bb05",
+      "observations": {
+        "2025": {
+          "identity_id": "c4d0471333729a3833ebb4f133566d5732b97802f55533d10573271000e4bb05",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "22787000000",
+          "raw_value": "22787000000",
+          "display_value": "₹2,278.7 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 306,
+          "evidence_id": "4eccd51e7e4c36bf",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"
+        },
+        "2026": {
+          "identity_id": "c4d0471333729a3833ebb4f133566d5732b97802f55533d10573271000e4bb05",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "21828900000",
+          "raw_value": "21828900000",
+          "display_value": "₹2,182.89 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 331,
+          "evidence_id": "a88af90bb6b433d4",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Purchase of intangible assets",
+      "source_concept_qname": "PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities",
+      "identity_id": "3c89cc7b5b1dd20f1ee08177629129038fbb7e52ac7cec7e5ed231ef6ca0e4a7",
+      "observations": {
+        "2025": {
+          "identity_id": "3c89cc7b5b1dd20f1ee08177629129038fbb7e52ac7cec7e5ed231ef6ca0e4a7",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 310,
+          "evidence_id": "d5bcffe6f8d08996",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities"
+        },
+        "2026": {
+          "identity_id": "3c89cc7b5b1dd20f1ee08177629129038fbb7e52ac7cec7e5ed231ef6ca0e4a7",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 335,
+          "evidence_id": "ff82c560d8e02e04",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Purchase of investments",
+      "source_concept_qname": "OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities",
+      "identity_id": "378867507feb0c619853438921ac48bd4df09ccd66214077ab66201279623de1",
+      "observations": {
+        "2025": {
+          "identity_id": "378867507feb0c619853438921ac48bd4df09ccd66214077ab66201279623de1",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "664032300000",
+          "raw_value": "664032300000",
+          "display_value": "₹66,403.23 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 300,
+          "evidence_id": "574c25ee88618c95",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities"
+        },
+        "2026": {
+          "identity_id": "378867507feb0c619853438921ac48bd4df09ccd66214077ab66201279623de1",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "681728400000",
+          "raw_value": "681728400000",
+          "display_value": "₹68,172.84 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 325,
+          "evidence_id": "8bcd492f078ef2f8",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Proceeds from sale of property, plant and equipment",
+      "source_concept_qname": "ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+      "identity_id": "895559c7066ea0fffa0337699a765e07c3693aad31222a86b7f1d4a8f500d21e",
+      "observations": {
+        "2025": {
+          "identity_id": "895559c7066ea0fffa0337699a765e07c3693aad31222a86b7f1d4a8f500d21e",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "1754200000",
+          "raw_value": "1754200000",
+          "display_value": "₹175.42 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 305,
+          "evidence_id": "64469a667ab991c2",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"
+        },
+        "2026": {
+          "identity_id": "895559c7066ea0fffa0337699a765e07c3693aad31222a86b7f1d4a8f500d21e",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "504500000",
+          "raw_value": "504500000",
+          "display_value": "₹50.45 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 330,
+          "evidence_id": "032ef652c452ac1f",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Proceeds from sale of investments",
+      "source_concept_qname": "OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities",
+      "identity_id": "ffc63a7e0e28cde4fb3e8b119a8b480c7fe5c6967980d52b25e39b9c13e1af46",
+      "observations": {
+        "2025": {
+          "identity_id": "ffc63a7e0e28cde4fb3e8b119a8b480c7fe5c6967980d52b25e39b9c13e1af46",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "673105500000",
+          "raw_value": "673105500000",
+          "display_value": "₹67,310.55 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 299,
+          "evidence_id": "41c044d7b7610aec",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities"
+        },
+        "2026": {
+          "identity_id": "ffc63a7e0e28cde4fb3e8b119a8b480c7fe5c6967980d52b25e39b9c13e1af46",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "657366600000",
+          "raw_value": "657366600000",
+          "display_value": "₹65,736.66 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 324,
+          "evidence_id": "1f1336da5226e1df",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Interest received",
+      "source_concept_qname": "InterestReceivedClassifiedAsInvestingActivities",
+      "identity_id": "be63a0b1fdb104079dcc740887178a1444dd3440b2ddcf5173f2dc10de081c46",
+      "observations": {
+        "2025": {
+          "identity_id": "be63a0b1fdb104079dcc740887178a1444dd3440b2ddcf5173f2dc10de081c46",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "10722800000",
+          "raw_value": "10722800000",
+          "display_value": "₹1,072.28 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 325,
+          "evidence_id": "10d44f3ace7ae6a1",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}InterestReceivedClassifiedAsInvestingActivities"
+        },
+        "2026": {
+          "identity_id": "be63a0b1fdb104079dcc740887178a1444dd3440b2ddcf5173f2dc10de081c46",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "9170100000",
+          "raw_value": "9170100000",
+          "display_value": "₹917.01 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 350,
+          "evidence_id": "37228ae5000bb1d6",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InterestReceivedClassifiedAsInvestingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Dividends received",
+      "source_concept_qname": "DividendsReceivedClassifiedAsInvestingActivities",
+      "identity_id": "d875e4b168acde89e5be6e8ae1cda95c38cc03c77c5adc08d44ad36c27cc022b",
+      "observations": {
+        "2025": {
+          "identity_id": "d875e4b168acde89e5be6e8ae1cda95c38cc03c77c5adc08d44ad36c27cc022b",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "376700000",
+          "raw_value": "376700000",
+          "display_value": "₹37.67 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 324,
+          "evidence_id": "29b858ba2543365e",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DividendsReceivedClassifiedAsInvestingActivities"
+        },
+        "2026": {
+          "identity_id": "d875e4b168acde89e5be6e8ae1cda95c38cc03c77c5adc08d44ad36c27cc022b",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "454300000",
+          "raw_value": "454300000",
+          "display_value": "₹45.43 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 349,
+          "evidence_id": "f4d2bc800edc90a6",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DividendsReceivedClassifiedAsInvestingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Net cash used in investing activities",
+      "source_concept_qname": "CashFlowsFromUsedInInvestingActivities",
+      "identity_id": "0b64232665253df7788a370affbbb41c29cff14a1c40cfa709fcc89a30f494fa",
+      "observations": {
+        "2025": {
+          "identity_id": "0b64232665253df7788a370affbbb41c29cff14a1c40cfa709fcc89a30f494fa",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "-3958200000",
+          "raw_value": "-3958200000",
+          "display_value": "-₹395.82 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 328,
+          "evidence_id": "5d80894f66b6b802",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashFlowsFromUsedInInvestingActivities"
+        },
+        "2026": {
+          "identity_id": "0b64232665253df7788a370affbbb41c29cff14a1c40cfa709fcc89a30f494fa",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "-23207400000",
+          "raw_value": "-23207400000",
+          "display_value": "-₹2,320.74 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 353,
+          "evidence_id": "9d7dcc0fb36615e4",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashFlowsFromUsedInInvestingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Proceeds from borrowings",
+      "source_concept_qname": "ProceedsFromBorrowingsClassifiedAsFinancingActivities",
+      "identity_id": "336a90103e588fb203170209debf1250f88ff791549c50f92cff9c1ee4671176",
+      "observations": {
+        "2025": {
+          "identity_id": "336a90103e588fb203170209debf1250f88ff791549c50f92cff9c1ee4671176",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "895000000",
+          "raw_value": "895000000",
+          "display_value": "₹89.5 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 337,
+          "evidence_id": "93d745d8c64c0efa",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProceedsFromBorrowingsClassifiedAsFinancingActivities"
+        },
+        "2026": {
+          "identity_id": "336a90103e588fb203170209debf1250f88ff791549c50f92cff9c1ee4671176",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "21205000000",
+          "raw_value": "21205000000",
+          "display_value": "₹2,120.5 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 362,
+          "evidence_id": "c150e30e75e151a9",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProceedsFromBorrowingsClassifiedAsFinancingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Repayment of borrowings",
+      "source_concept_qname": "RepaymentOfBorrowings",
+      "identity_id": "04bd20f16476f448d8d2542d043f1e77fabb07a1993793775f555208987c544b",
+      "observations": {
+        "2025": {
+          "identity_id": "04bd20f16476f448d8d2542d043f1e77fabb07a1993793775f555208987c544b",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "540200000",
+          "raw_value": "540200000",
+          "display_value": "₹54.02 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 338,
+          "evidence_id": "f107132093f54b41",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}RepaymentsOfBorrowingsClassifiedAsFinancingActivities"
+        },
+        "2026": {
+          "identity_id": "04bd20f16476f448d8d2542d043f1e77fabb07a1993793775f555208987c544b",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "1053100000",
+          "raw_value": "1053100000",
+          "display_value": "₹105.31 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 363,
+          "evidence_id": "77063d54f91be989",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}RepaymentsOfBorrowingsClassifiedAsFinancingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Payment of lease liabilities",
+      "source_concept_qname": "PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities",
+      "identity_id": "95d6ebc9ac1db64e47b2bbd54998187211200d7c431a758831719306eccdaf49",
+      "observations": {
+        "2025": {
+          "identity_id": "95d6ebc9ac1db64e47b2bbd54998187211200d7c431a758831719306eccdaf49",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "655200000",
+          "raw_value": "655200000",
+          "display_value": "₹65.52 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 339,
+          "evidence_id": "3ea867985ec185fe",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities"
+        },
+        "2026": {
+          "identity_id": "95d6ebc9ac1db64e47b2bbd54998187211200d7c431a758831719306eccdaf49",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "682400000",
+          "raw_value": "682400000",
+          "display_value": "₹68.24 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 364,
+          "evidence_id": "99a2b276856e5f5a",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Interest paid",
+      "source_concept_qname": "InterestPaidClassifiedAsFinancingActivities",
+      "identity_id": "ea67a80e0ff6ce60bcdbce19686daac86927a92bdd0556288cc7162e61c7c251",
+      "observations": {
+        "2025": {
+          "identity_id": "ea67a80e0ff6ce60bcdbce19686daac86927a92bdd0556288cc7162e61c7c251",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "500100000",
+          "raw_value": "500100000",
+          "display_value": "₹50.01 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 341,
+          "evidence_id": "608b4c8d7fea8f82",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}InterestPaidClassifiedAsFinancingActivities"
+        },
+        "2026": {
+          "identity_id": "ea67a80e0ff6ce60bcdbce19686daac86927a92bdd0556288cc7162e61c7c251",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "817000000",
+          "raw_value": "817000000",
+          "display_value": "₹81.7 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 366,
+          "evidence_id": "719a4a619114245f",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InterestPaidClassifiedAsFinancingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Dividends paid",
+      "source_concept_qname": "DividendsPaidClassifiedAsFinancingActivities",
+      "identity_id": "1ebd470b3f178040fa15a7ed5603f69ab56db3771036f8beeccd6bda6e02e681",
+      "observations": {
+        "2025": {
+          "identity_id": "1ebd470b3f178040fa15a7ed5603f69ab56db3771036f8beeccd6bda6e02e681",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "177627700000",
+          "raw_value": "177627700000",
+          "display_value": "₹17,762.77 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 340,
+          "evidence_id": "2f448a0f3a0c9069",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DividendsPaidClassifiedAsFinancingActivities"
+        },
+        "2026": {
+          "identity_id": "1ebd470b3f178040fa15a7ed5603f69ab56db3771036f8beeccd6bda6e02e681",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "182720200000",
+          "raw_value": "182720200000",
+          "display_value": "₹18,272.02 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 365,
+          "evidence_id": "221096ce10f7a3f2",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DividendsPaidClassifiedAsFinancingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Proceeds from issuing shares/other equity",
+      "source_concept_qname": "ProceedsFromIssuingOtherEquityInstruments",
+      "identity_id": "1ca84e1236695e1fb775031a6dce6df8b90eea741587f3308d9537f8913b1366",
+      "observations": {
+        "2025": {
+          "identity_id": "1ca84e1236695e1fb775031a6dce6df8b90eea741587f3308d9537f8913b1366",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 332,
+          "evidence_id": "a09a50c41f1f5be5",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProceedsFromIssuingOtherEquityInstruments"
+        },
+        "2026": {
+          "identity_id": "1ca84e1236695e1fb775031a6dce6df8b90eea741587f3308d9537f8913b1366",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 357,
+          "evidence_id": "a84870a53927ad42",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProceedsFromIssuingOtherEquityInstruments"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Net cash used in financing activities",
+      "source_concept_qname": "CashFlowsFromUsedInFinancingActivities",
+      "identity_id": "f05750a4eb4d56e54c050c6437f8321e54c96be9a59e334dfef055ef2b796ea2",
+      "observations": {
+        "2025": {
+          "identity_id": "f05750a4eb4d56e54c050c6437f8321e54c96be9a59e334dfef055ef2b796ea2",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "-170374000000",
+          "raw_value": "-170374000000",
+          "display_value": "-₹17,037.4 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 344,
+          "evidence_id": "911fc0b2e05cc5f8",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashFlowsFromUsedInFinancingActivities"
+        },
+        "2026": {
+          "identity_id": "f05750a4eb4d56e54c050c6437f8321e54c96be9a59e334dfef055ef2b796ea2",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "-161471200000",
+          "raw_value": "-161471200000",
+          "display_value": "-₹16,147.12 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 369,
+          "evidence_id": "f01a1a1306ead347",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashFlowsFromUsedInFinancingActivities"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Net increase/decrease in cash and cash equivalents",
+      "source_concept_qname": "IncreaseDecreaseInCashAndCashEquivalents",
+      "identity_id": "28bf2fcf0897e6d862c1b466219345b4b5a77ef46644d9361a55a9dc77d4b3c1",
+      "observations": {
+        "2025": {
+          "identity_id": "28bf2fcf0897e6d862c1b466219345b4b5a77ef46644d9361a55a9dc77d4b3c1",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "1914400000",
+          "raw_value": "1914400000",
+          "display_value": "₹191.44 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 347,
+          "evidence_id": "b981f59116b40f75",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents"
+        },
+        "2026": {
+          "identity_id": "28bf2fcf0897e6d862c1b466219345b4b5a77ef46644d9361a55a9dc77d4b3c1",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "-35500000",
+          "raw_value": "-35500000",
+          "display_value": "-₹3.55 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 372,
+          "evidence_id": "4f629cbdee126d91",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Effect of exchange rate changes on cash and cash equivalents",
+      "source_concept_qname": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "identity_id": "b7c058d4f5ad9181317332a6813264071b1a486c0777c009547113239c9bfbff",
+      "observations": {
+        "2025": {
+          "identity_id": "b7c058d4f5ad9181317332a6813264071b1a486c0777c009547113239c9bfbff",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "-23800000",
+          "raw_value": "-23800000",
+          "display_value": "-₹2.38 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 346,
+          "evidence_id": "5ccbbd201c024a0a",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EffectOfExchangeRateChangesOnCashAndCashEquivalents"
+        },
+        "2026": {
+          "identity_id": "b7c058d4f5ad9181317332a6813264071b1a486c0777c009547113239c9bfbff",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "0",
+          "raw_value": "0",
+          "display_value": "₹0",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 371,
+          "evidence_id": "f1a15614c391c0a2",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "full_financial_year",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EffectOfExchangeRateChangesOnCashAndCashEquivalents"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Cash and cash equivalents at beginning of period",
+      "source_concept_qname": "CashAndCashEquivalentsBeginningOfPeriod",
+      "identity_id": "dec216d3301a6e28c56ab046a476cb162950e1710a9cae864d7adfa9f0449766",
+      "observations": {
+        "2025": {
+          "identity_id": "dec216d3301a6e28c56ab046a476cb162950e1710a9cae864d7adfa9f0449766",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "4285600000",
+          "raw_value": "4285600000",
+          "display_value": "₹428.56 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 348,
+          "evidence_id": "ffc393bc3ccf3864",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "previous_fy_end_instant",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashAndCashEquivalentsCashFlowStatement"
+        },
+        "2026": {
+          "identity_id": "dec216d3301a6e28c56ab046a476cb162950e1710a9cae864d7adfa9f0449766",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "6223800000",
+          "raw_value": "6223800000",
+          "display_value": "₹622.38 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 373,
+          "evidence_id": "fa1be6671e6df935",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "previous_fy_end_instant",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashAndCashEquivalentsCashFlowStatement"
+        }
+      }
+    },
+    {
+      "statement_section": "Cash Flow Statement",
+      "label": "Cash and cash equivalents at end of period",
+      "source_concept_qname": "CashAndCashEquivalentsEndOfPeriod",
+      "identity_id": "a39dea0feb00cac4a3a02ad9f0e25ab86d321f70cfd02aabc5a8f77dff4770d9",
+      "observations": {
+        "2025": {
+          "identity_id": "a39dea0feb00cac4a3a02ad9f0e25ab86d321f70cfd02aabc5a8f77dff4770d9",
+          "financial_year": 2025,
+          "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+          "value": "6200000000",
+          "raw_value": "6200000000",
+          "display_value": "₹620 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 349,
+          "evidence_id": "cd6c18fcd8551f55",
+          "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+          "period_class": "fy_end_instant",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CashAndCashEquivalentsCashFlowStatement"
+        },
+        "2026": {
+          "identity_id": "a39dea0feb00cac4a3a02ad9f0e25ab86d321f70cfd02aabc5a8f77dff4770d9",
+          "financial_year": 2026,
+          "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+          "value": "6188300000",
+          "raw_value": "6188300000",
+          "display_value": "₹618.83 crore",
+          "status": "OBSERVED",
+          "unit": "{http://www.xbrl.org/2003/iso4217}INR",
+          "source_ordinal": 374,
+          "evidence_id": "56468de87ae2de94",
+          "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+          "period_class": "fy_end_instant",
+          "dimensions": [],
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CashAndCashEquivalentsCashFlowStatement"
+        }
+      }
+    }
+  ],
+  "snapshot_metadata": [
+    {
+      "financial_year": 2025,
+      "period_end": "2025-03-31",
+      "filing_id": "ITC/2025-03-31/consolidated/audited/Original",
+      "symbol": "ITC",
+      "company_name": "ITC Limited",
+      "basis": "consolidated",
+      "audit_status": "audited",
+      "submission_type": "Original",
+      "xbrl_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1447370_22052025061857_WEB.xml",
+      "xbrl_sha256": "669bd636fce025778522d575287de791e521f91c142dd2185027a6b9e04c916e",
+      "status": "OBSERVED",
+      "evidence_count": 373,
+      "presentation_item_count": 693,
+      "presentation_link_count": 0,
+      "warnings": []
+    },
+    {
+      "financial_year": 2026,
+      "period_end": "2026-03-31",
+      "filing_id": "ITC/2026-03-31/consolidated/audited/Original",
+      "symbol": "ITC",
+      "company_name": "ITC Limited",
+      "basis": "consolidated",
+      "audit_status": "audited",
+      "submission_type": "Original",
+      "xbrl_url": "https://nsearchives.nseindia.com/corporate/xbrl/INTEGRATED_FILING_INDAS_1670766_21052026063229_WEB.xml",
+      "xbrl_sha256": "366b95ff7cc75b499c447ad0852d8d02233cd290ad4d0fad06b4269480fb23c7",
+      "status": "OBSERVED",
+      "evidence_count": 398,
+      "presentation_item_count": 714,
+      "presentation_link_count": 0,
+      "warnings": []
+    }
+  ]
+}

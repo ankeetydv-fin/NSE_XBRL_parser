@@ -260,6 +260,16 @@ class Observation:
     xbrl_sha256: Optional[str]
     period_class: Optional[str]
     dimensions: Optional[tuple[tuple[str, str, str, str, str], ...]]
+    source_concept_qname: Optional[str] = None
+    """The exact namespace-specific QName from the filing's taxonomy.
+    Used for provenance. May differ across years for the same line_item_key."""
+
+    display_value: Optional[str] = None
+    """Human-readable display string set by :func:`display_format.add_display_columns`.
+
+    Always ``None`` unless the observation is OBSERVED and the panel has been
+    decorated. The raw ``value`` / ``raw_value`` fields are never modified.
+    """
 
 
 @dataclass(frozen=True, slots=True)
@@ -925,6 +935,7 @@ def build_historical_panel(
                     xbrl_sha256=None,
                     period_class=None,
                     dimensions=None,
+                    source_concept_qname=None,
                 )
                 continue
 
@@ -946,6 +957,7 @@ def build_historical_panel(
                     xbrl_sha256=year_sha256.get(fy),
                     period_class=ev.period_class,
                     dimensions=_dim_key(ev.dimensions),
+                    source_concept_qname=ev.qname,
                 )
             else:
                 # Identity known from another year but absent this year.
@@ -962,6 +974,7 @@ def build_historical_panel(
                     xbrl_sha256=year_sha256.get(fy),
                     period_class=None,
                     dimensions=None,
+                    source_concept_qname=None,
                 )
 
         line_items.append(HistoricalLineItem(
@@ -1140,6 +1153,7 @@ def _observation_to_dict(obs: Observation) -> dict:
         "xbrl_sha256": obs.xbrl_sha256,
         "period_class": obs.period_class,
         "dimensions": [list(d) for d in obs.dimensions] if obs.dimensions else None,
+        "source_concept_qname": obs.source_concept_qname,
     }
 
 
@@ -1249,6 +1263,7 @@ def panel_to_csv(panel: HistoricalPanel) -> str:
                     xbrl_sha256=None,
                     period_class=None,
                     dimensions=None,
+                    source_concept_qname=None,
                 )
             writer.writerow([
                 ident.identity_id,
