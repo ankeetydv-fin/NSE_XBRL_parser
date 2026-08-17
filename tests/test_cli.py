@@ -5,7 +5,9 @@ validate use synthetic in-memory panels.
 """
 
 import json
+from datetime import date
 from decimal import Decimal
+from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
@@ -219,6 +221,77 @@ def test_cli_assemble_no_panels(monkeypatch, capsys):
     code = cli.main(["assemble", "--symbol", "TCS", "--period-end", "2026-03-31", "--basis", "consolidated", "--audit", "audited"])
     assert code == 1
     assert "No usable XBRL data" in capsys.readouterr().err
+
+
+# =============================================================================
+# assemble: merged profile logic for TCS / LT / ITC
+# =============================================================================
+
+def _synthetic_snapshot(symbol: str):
+    """Offline snapshot with no evidence; panels assemble with zero line items."""
+    from src.xbrl.historical import HistoricalFilingSnapshot
+
+    return HistoricalFilingSnapshot(
+        financial_year=2026,
+        period_end=date(2026, 3, 31),
+        filing_id="filing",
+        symbol=symbol,
+        company_name=symbol,
+        basis="consolidated",
+        audit_status="audited",
+        submission_type="Original",
+        xbrl_url=None,
+        xbrl_sha256=None,
+        evidence=(),
+        presentation=None,
+        presentation_links=(),
+        status="OBSERVED",
+        warnings=(),
+    )
+
+
+def _patch_snapshots(monkeypatch):
+    def fake_build_year_snapshot(symbol, basis, audit_status, financial_year, data_dir, verify_urls):
+        return _synthetic_snapshot(symbol), []
+
+    monkeypatch.setattr("src.xbrl.historical.build_year_snapshot", fake_build_year_snapshot)
+
+
+@pytest.mark.parametrize("symbol", ["TCS", "LT", "ITC"])
+def test_cli_assemble_works_for_all_companies(monkeypatch, capsys, symbol):
+    """assemble resolves the merged base+override profile for each company."""
+    _patch_snapshots(monkeypatch)
+    code = cli.main([
+        "assemble", "--symbol", symbol, "--period-end", "2026-03-31",
+        "--basis", "consolidated", "--audit", "audited", "--years", "2026",
+    ])
+    assert code == 0
+    payload = json.loads(capsys.readouterr().out)
+    assert payload["symbol"] == symbol
+    assert payload["years"] == [2026]
+    assert {"profit_and_loss", "balance_sheet", "cash_flow"} <= set(payload)
+
+
+def test_cli_assemble_unsupported_symbol(monkeypatch, capsys):
+    """Unknown symbols get a clear error listing supported companies."""
+    _patch_snapshots(monkeypatch)
+    code = cli.main([
+        "assemble", "--symbol", "XYZ", "--period-end", "2026-03-31",
+        "--basis", "consolidated", "--audit", "audited", "--years", "2026",
+    ])
+    assert code == 1
+    err = capsys.readouterr().err
+    assert "No presentation profiles configured for symbol 'XYZ'" in err
+    assert "available: ITC, LT, TCS" in err
+
+
+def test_cli_and_assembly_no_hardcoded_company_profile_paths():
+    """cli.py and statement_assembly.py must not hardcode company profile paths."""
+    root = Path(__file__).parent.parent
+    for rel in ("src/xbrl/cli.py", "src/xbrl/statement_assembly.py"):
+        text = (root / rel).read_text(encoding="utf-8")
+        for marker in ("tcs_consolidated", "lt_consolidated", "itc_consolidated", "PROFILE_FILES"):
+            assert marker not in text, f"{rel} still contains {marker!r}"
 
 
 # =============================================================================

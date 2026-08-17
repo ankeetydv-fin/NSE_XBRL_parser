@@ -17,25 +17,8 @@ import json
 import sys
 from datetime import date, datetime
 from decimal import Decimal
+from pathlib import Path
 from typing import Any, Callable, Optional
-
-PROFILE_FILES: dict[str, dict[str, str]] = {
-    "TCS": {
-        "pl": "docs/tcs_consolidated_pl_profile.json",
-        "bs": "docs/tcs_consolidated_bs_profile.json",
-        "cf": "docs/tcs_consolidated_cf_profile.json",
-    },
-    "LT": {
-        "pl": "docs/lt_consolidated_pl_profile.json",
-        "bs": "docs/lt_consolidated_bs_profile.json",
-        "cf": "docs/lt_consolidated_cf_profile.json",
-    },
-    "ITC": {
-        "pl": "docs/itc_consolidated_pl_profile.json",
-        "bs": "docs/itc_consolidated_bs_profile.json",
-        "cf": "docs/itc_consolidated_cf_profile.json",
-    },
-}
 
 
 class _DecimalEncoder(json.JSONEncoder):
@@ -136,14 +119,15 @@ def _cmd_download(args: argparse.Namespace) -> int:
     return 0
 
 
-def _profile_for(symbol: str) -> dict[str, str]:
-    symbol = symbol.upper()
-    if symbol not in PROFILE_FILES:
+def _ensure_symbol_supported(symbol: str) -> None:
+    """Validate that a company override profile exists for the symbol."""
+    override_dir = Path("overrides")
+    if not (override_dir / f"{symbol.upper()}.json").exists():
+        supported = sorted(p.stem for p in override_dir.glob("*.json"))
         raise ValueError(
             f"No presentation profiles configured for symbol {symbol!r}; "
-            f"available: {', '.join(sorted(PROFILE_FILES))}"
+            f"available: {', '.join(supported)}"
         )
-    return PROFILE_FILES[symbol]
 
 
 def _build_panels(
@@ -154,7 +138,7 @@ def _build_panels(
     data_dir: str,
 ) -> tuple[Any, Any, Any]:
     from src.xbrl.historical import build_year_snapshot
-    from src.xbrl.presentation_profile import load_profile
+    from src.xbrl.presentation_profile import load_company_profile
     from src.xbrl.statement_assembly import assemble_statement_panel
 
     snapshots = []
@@ -175,20 +159,20 @@ def _build_panels(
     if not snapshots:
         raise ValueError(f"No usable XBRL data found for {symbol} {basis} {audit_status} years={years}")
 
-    profile = _profile_for(symbol)
+    _ensure_symbol_supported(symbol)
     pl_panel = assemble_statement_panel(
         snapshots,
-        profile=load_profile(profile["pl"]),
+        profile=load_company_profile(symbol, "pl"),
         period_class_filter="full_financial_year",
     )
     bs_panel = assemble_statement_panel(
         snapshots,
-        profile=load_profile(profile["bs"]),
+        profile=load_company_profile(symbol, "bs"),
         period_class_filter="fy_end_instant",
     )
     cf_panel = assemble_statement_panel(
         snapshots,
-        profile=load_profile(profile["cf"]),
+        profile=load_company_profile(symbol, "cf"),
         period_class_filter=None,
     )
     return pl_panel, bs_panel, cf_panel

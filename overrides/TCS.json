@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "name": "TCS Consolidated Statement Overrides",
+    "version": "1.0",
+    "company": "TCS",
+    "basis": "consolidated",
+    "description": "TCS consolidated statements match the common base profiles exactly; no overrides are required."
+  },
+  "removed": [],
+  "modified": [],
+  "added": []
+}

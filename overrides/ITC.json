@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "name": "ITC Consolidated Statement Overrides",
+    "version": "1.0",
+    "company": "ITC",
+    "basis": "consolidated",
+    "description": "Company-specific differences from the common base profiles for ITC consolidated statements. PL: relabel keyless subtotal 'Other Expenses' to 'Other expenses' and remove keyless subtotal 'Total other expenses'. BS: add InvestmentProperty (position 5). CF: add InterestIncome (position 6) and DividendIncome (position 7)."
+  },
+  "removed": [
+    {
+      "statement_section": "Statement of Profit and Loss",
+      "order": 14,
+      "label": "Total other expenses"
+    }
+  ],
+  "modified": [
+    {
+      "match": {
+        "statement_section": "Statement of Profit and Loss",
+        "order": 12,
+        "label": "Other Expenses"
+      },
+      "row": {
+        "order": 12,
+        "label": "Other expenses",
+        "statement_section": "Statement of Profit and Loss",
+        "context_class": "full_financial_year",
+        "is_section_header": true,
+        "is_subtotal": false,
+        "is_total": false
+      }
+    }
+  ],
+  "added": [
+    {
+      "order": 5,
+      "label": "Investment property",
+      "statement_section": "Balance Sheet",
+      "context_class": "fy_end_instant",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "InvestmentProperty",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InvestmentProperty",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}InvestmentProperty"
+      }
+    },
+    {
+      "order": 6,
+      "label": "Interest income",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "InterestIncome",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}InterestIncome",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}InterestIncome"
+      }
+    },
+    {
+      "order": 7,
+      "label": "Dividend income",
+      "statement_section": "Cash Flow Statement",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DividendIncome",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DividendIncome",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DividendIncome"
+      }
+    }
+  ]
+}

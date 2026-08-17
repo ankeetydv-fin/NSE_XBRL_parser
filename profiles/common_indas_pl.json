@@ -1,0 +1,493 @@
+{
+  "metadata": {
+    "name": "Common Ind-AS Consolidated Profit and Loss Base Profile",
+    "version": "2.0",
+    "statement_section": "Statement of Profit and Loss",
+    "company": "common",
+    "basis": "consolidated",
+    "taxonomy": "in-capmkt-ent-2026-01-31",
+    "namespace": "http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt",
+    "description": "Shared base presentation profile containing line items and QNames common to TCS, LT, and ITC consolidated statements. Company-specific differences are applied via override files at merge time."
+  },
+  "rows": [
+    {
+      "order": 1,
+      "label": "Income",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 2,
+      "label": "Revenue from operations",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "RevenueFromOperations",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}RevenueFromOperations",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}RevenueFromOperations"
+      }
+    },
+    {
+      "order": 3,
+      "label": "Other income",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherIncome",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherIncome",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherIncome"
+      }
+    },
+    {
+      "order": 4,
+      "label": "Total income",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false
+    },
+    {
+      "order": 5,
+      "label": "Expenses",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 6,
+      "label": "Cost of materials consumed",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "CostOfMaterialsConsumed",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CostOfMaterialsConsumed",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CostOfMaterialsConsumed"
+      }
+    },
+    {
+      "order": 7,
+      "label": "Purchases of stock-in-trade",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "PurchasesOfStockInTrade",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}PurchasesOfStockInTrade",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}PurchasesOfStockInTrade"
+      }
+    },
+    {
+      "order": 8,
+      "label": "Changes in inventories of finished goods, work-in-progress and stock-in-trade",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ChangesInInventoriesOfFinishedGoodsWorkInProgressAndStockInTrade"
+      }
+    },
+    {
+      "order": 9,
+      "label": "Employee benefit expense",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "EmployeeBenefitExpense",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}EmployeeBenefitExpense",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}EmployeeBenefitExpense"
+      }
+    },
+    {
+      "order": 10,
+      "label": "Finance costs",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "FinanceCosts",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}FinanceCosts",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}FinanceCosts"
+      }
+    },
+    {
+      "order": 11,
+      "label": "Depreciation, depletion and amortisation expense",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DepreciationDepletionAndAmortisationExpense",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DepreciationDepletionAndAmortisationExpense"
+      }
+    },
+    {
+      "order": 12,
+      "label": "Other Expenses",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": true,
+      "is_subtotal": false,
+      "is_total": false
+    },
+    {
+      "order": 13,
+      "label": "Other expenses",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherExpenses",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherExpenses",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherExpenses"
+      }
+    },
+    {
+      "order": 14,
+      "label": "Total other expenses",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false
+    },
+    {
+      "order": 15,
+      "label": "Total expenses",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "Expenses",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}Expenses",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}Expenses"
+      }
+    },
+    {
+      "order": 16,
+      "label": "Total profit before exceptional items and tax",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "ProfitBeforeExceptionalItemsAndTax",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeExceptionalItemsAndTax",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitBeforeExceptionalItemsAndTax"
+      }
+    },
+    {
+      "order": 17,
+      "label": "Exceptional items",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ExceptionalItemsBeforeTax",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ExceptionalItemsBeforeTax",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ExceptionalItemsBeforeTax"
+      }
+    },
+    {
+      "order": 18,
+      "label": "Total profit before tax",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "ProfitBeforeTax",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitBeforeTax"
+      }
+    },
+    {
+      "order": 19,
+      "label": "Current tax",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "CurrentTax",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}CurrentTax",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}CurrentTax"
+      }
+    },
+    {
+      "order": 20,
+      "label": "Deferred tax",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DeferredTax",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DeferredTax",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DeferredTax"
+      }
+    },
+    {
+      "order": 21,
+      "label": "Total tax expenses",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "TaxExpense",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpense",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TaxExpense"
+      }
+    },
+    {
+      "order": 22,
+      "label": "Net movement in regulatory deferral account balances related to profit or loss and the related deferred tax movement",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}NetMovementInRegulatoryDeferralAccountBalancesRelatedToProfitOrLossAndTheRelatedDeferredTaxMovement"
+      }
+    },
+    {
+      "order": 23,
+      "label": "Net Profit Loss for the period from continuing operations",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": true,
+      "is_total": false,
+      "line_item_key": "ProfitLossForPeriodFromContinuingOperations",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriodFromContinuingOperations",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossForPeriodFromContinuingOperations"
+      }
+    },
+    {
+      "order": 24,
+      "label": "Profit (loss) from discontinued operations before tax",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProfitLossFromDiscontinuedOperationsBeforeTax",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsBeforeTax",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsBeforeTax"
+      }
+    },
+    {
+      "order": 25,
+      "label": "Tax expense of discontinued operations",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "TaxExpenseOfDiscontinuedOperations",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}TaxExpenseOfDiscontinuedOperations",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}TaxExpenseOfDiscontinuedOperations"
+      }
+    },
+    {
+      "order": 26,
+      "label": "Net profit (loss) from discontinued operation after tax",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProfitLossFromDiscontinuedOperationsAfterTax",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsAfterTax",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossFromDiscontinuedOperationsAfterTax"
+      }
+    },
+    {
+      "order": 27,
+      "label": "Share of profit (loss) of associates and joint ventures accounted for using equity method",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ShareOfProfitLossOfAssociatesAndJointVenturesAccountedForUsingEquityMethod"
+      }
+    },
+    {
+      "order": 28,
+      "label": "Total profit (loss) for period",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": true,
+      "line_item_key": "ProfitLossForPeriod",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossForPeriod"
+      }
+    },
+    {
+      "order": 29,
+      "label": "Other comprehensive income net of taxes",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "OtherComprehensiveIncomeNetOfTaxes",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}OtherComprehensiveIncomeNetOfTaxes",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}OtherComprehensiveIncomeNetOfTaxes"
+      }
+    },
+    {
+      "order": 30,
+      "label": "Total Comprehensive Income for the period",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": true,
+      "line_item_key": "ComprehensiveIncomeForThePeriod",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriod",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ComprehensiveIncomeForThePeriod"
+      }
+    },
+    {
+      "order": 31,
+      "label": "Profit or loss, attributable to owners of parent",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProfitOrLossAttributableToOwnersOfParent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToOwnersOfParent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitOrLossAttributableToOwnersOfParent"
+      }
+    },
+    {
+      "order": 32,
+      "label": "Total profit or loss, attributable to non-controlling interests",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ProfitOrLossAttributableToNonControllingInterests",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitOrLossAttributableToNonControllingInterests",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitOrLossAttributableToNonControllingInterests"
+      }
+    },
+    {
+      "order": 33,
+      "label": "Comprehensive income for the period attributable to owners of parent",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParent"
+      }
+    },
+    {
+      "order": 34,
+      "label": "Total comprehensive income for the period attributable to owners of parent non-controlling interests",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ComprehensiveIncomeForThePeriodAttributableToOwnersOfParentNonControllingInterests"
+      }
+    },
+    {
+      "order": 35,
+      "label": "Basic earnings (loss) per share from continuing operations",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "BasicEarningsLossPerShareFromContinuingOperations",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}BasicEarningsLossPerShareFromContinuingOperations",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}BasicEarningsLossPerShareFromContinuingOperations"
+      }
+    },
+    {
+      "order": 36,
+      "label": "Diluted earnings (loss) per share from continuing operations",
+      "statement_section": "Statement of Profit and Loss",
+      "context_class": "full_financial_year",
+      "is_section_header": false,
+      "is_subtotal": false,
+      "is_total": false,
+      "line_item_key": "DilutedEarningsLossPerShareFromContinuingOperations",
+      "qname_map": {
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}DilutedEarningsLossPerShareFromContinuingOperations",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}DilutedEarningsLossPerShareFromContinuingOperations"
+      }
+    }
+  ]
+}

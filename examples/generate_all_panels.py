@@ -20,7 +20,7 @@ from pathlib import Path
 project_root = Path(__file__).parent.parent.absolute()
 sys.path.insert(0, str(project_root))
 
-from src.xbrl.presentation_profile import load_profile
+from src.xbrl.presentation_profile import load_company_profile
 from src.xbrl.statement_assembly import (
     assemble_statement_panel,
     panel_to_json,
@@ -43,11 +43,6 @@ COMPANIES = [
     {
         "symbol": "TCS",
         "name": "TCS",
-        "profiles": {
-            "Profit_and_Loss": Path("docs/tcs_consolidated_pl_profile.json"),
-            "Balance_Sheet": Path("docs/tcs_consolidated_bs_profile.json"),
-            "Cash_Flow_Statement": Path("docs/tcs_consolidated_cf_profile.json"),
-        },
         "period_filters": {
             "Profit_and_Loss": "full_financial_year",
             "Balance_Sheet": "fy_end_instant",
@@ -58,11 +53,6 @@ COMPANIES = [
         "symbol": "LT",
         "name": "LT",
         "provisional": True,
-        "profiles": {
-            "Profit_and_Loss": Path("docs/lt_consolidated_pl_profile.json"),
-            "Balance_Sheet": Path("docs/lt_consolidated_bs_profile.json"),
-            "Cash_Flow_Statement": Path("docs/lt_consolidated_cf_profile.json"),
-        },
         "period_filters": {
             "Profit_and_Loss": "full_financial_year",
             "Balance_Sheet": "fy_end_instant",
@@ -73,11 +63,6 @@ COMPANIES = [
         "symbol": "ITC",
         "name": "ITC",
         "provisional": True,
-        "profiles": {
-            "Profit_and_Loss": Path("docs/itc_consolidated_pl_profile.json"),
-            "Balance_Sheet": Path("docs/itc_consolidated_bs_profile.json"),
-            "Cash_Flow_Statement": Path("docs/itc_consolidated_cf_profile.json"),
-        },
         "period_filters": {
             "Profit_and_Loss": "full_financial_year",
             "Balance_Sheet": "fy_end_instant",
@@ -162,9 +147,8 @@ def build_snapshots(company_symbol: str) -> list[HistoricalFilingSnapshot]:
     return snapshots
 
 
-def build_panel(snapshots: list[HistoricalFilingSnapshot], profile_path: Path, statement_name: str, period_class_filter: str = "full_financial_year") -> StatementPanel:
-    """Build a statement panel using the given profile."""
-    profile = load_profile(profile_path)
+def build_panel(snapshots: list[HistoricalFilingSnapshot], profile, statement_name: str, period_class_filter: str = "full_financial_year") -> StatementPanel:
+    """Build a statement panel using the given (merged) presentation profile."""
     print(f"  {statement_name}: profile has {len(profile.rows)} rows, {len(profile.get_data_rows())} data rows")
     panel = assemble_statement_panel(snapshots, profile=profile, period_class_filter=period_class_filter)
     return panel
@@ -228,7 +212,6 @@ def process_company(company: dict) -> None:
     """Process all statements for a company."""
     symbol = company["symbol"]
     name = company["name"]
-    profiles = company["profiles"]
     period_filters = company["period_filters"]
 
     print(f"\n{'='*60}")
@@ -242,16 +225,17 @@ def process_company(company: dict) -> None:
         print(f"ERROR: No snapshots built for {name}. Check data directory.")
         return
 
-    # Build and write each statement panel
+    # Build and write each statement panel from base profile + company override
     statements = [
-        ("Profit_and_Loss", profiles["Profit_and_Loss"], period_filters["Profit_and_Loss"]),
-        ("Balance_Sheet", profiles["Balance_Sheet"], period_filters["Balance_Sheet"]),
-        ("Cash_Flow_Statement", profiles["Cash_Flow_Statement"], period_filters["Cash_Flow_Statement"]),
+        "Profit_and_Loss",
+        "Balance_Sheet",
+        "Cash_Flow_Statement",
     ]
 
-    for statement_name, profile_path, period_filter in statements:
+    for statement_name in statements:
         print(f"\nAssembling {statement_name} panel for {name}...")
-        panel = build_panel(snapshots, profile_path, statement_name, period_filter)
+        profile = load_company_profile(symbol, statement_name)
+        panel = build_panel(snapshots, profile, statement_name, period_filters[statement_name])
         write_outputs(panel, name, statement_name, provisional=company.get("provisional", False))
         print_summary(panel, name, statement_name)
 

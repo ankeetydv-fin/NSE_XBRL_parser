@@ -1,5 +1,10 @@
 """TCS Panel Packaging Module.
 
+TCS-SPECIFIC: this module packages TCS statement panels only and is not
+used for LT/ITC (LT/ITC panels are emitted by examples/generate_all_panels.py
+with explicit PROVISIONAL markers). Do not extend this module to other
+companies without a documented decision.
+
 Generates an analyst-friendly workbook from the existing assembled
 StatementPanel objects:
 

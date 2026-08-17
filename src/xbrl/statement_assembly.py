@@ -17,7 +17,7 @@ from .historical import (
     _first_unit_measure,
     _dim_key,
 )
-from .presentation_profile import load_profile, PresentationProfile, ProfileRow
+from .presentation_profile import load_merged_profile, PresentationProfile, ProfileRow
 
 logger = logging.getLogger(__name__)
 
@@ -157,14 +157,19 @@ def assemble_statement_panel(
     profile: "PresentationProfile | None" = None,
 ) -> StatementPanel:
     """Assemble a statement panel from snapshots using a presentation profile.
-    
+
     The profile provides the mapping from HTML labels to XBRL concepts and
     defines the statement structure. This works without requiring iXBRL
     presentation links, making it suitable for NSE filings which lack
     inline XBRL tags.
-    
+
     Key feature: Uses line_item_key for cross-year identity alignment,
     so the same concept in different taxonomy versions gets the same identity.
+
+    If no profile is provided, the common base Profit and Loss profile
+    (profiles/common_indas_pl.json) is used as a safe default; callers that
+    need a company-specific profile must pass one explicitly (e.g. via
+    load_company_profile or load_merged_profile).
     """
     if not snapshots:
         return StatementPanel(
@@ -177,9 +182,9 @@ def assemble_statement_panel(
     basis = snapshots[0].basis
     audit_status = snapshots[0].audit_status
 
-    # Load profile if not provided
+    # Load the common base P&L profile if not provided.
     if profile is None:
-        profile = load_profile("docs/tcs_consolidated_pl_profile.json")
+        profile = load_merged_profile("profiles/common_indas_pl.json")
 
     # Build mappings from profile
     # profile_by_line_item_key: line_item_key -> ProfileRow (for data rows only)
