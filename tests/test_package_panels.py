@@ -42,7 +42,7 @@ def _parse_grouped_decimal(text: str) -> Decimal:
 
 
 @pytest.fixture(scope="module")
-def pkg_output(tmp_path_factory):
+def pkg_output(tcs_build_cache, tmp_path_factory):
     """Generate the workbook + evidence CSV once per module."""
     output_dir = tmp_path_factory.mktemp("pkg_output")
     workbook = generate_tcs_workbook(output_dir)
@@ -296,7 +296,7 @@ def _evidence_bytes(evidence_path: Path) -> bytes:
     return evidence_path.read_bytes()
 
 
-def test_pkg10_deterministic_workbook(tmp_path_factory):
+def test_pkg10_deterministic_workbook(tcs_build_cache, tmp_path_factory):
     """PKG-10: Two generations produce identical workbook contents + evidence bytes."""
     d1 = tmp_path_factory.mktemp("det_a")
     d2 = tmp_path_factory.mktemp("det_b")

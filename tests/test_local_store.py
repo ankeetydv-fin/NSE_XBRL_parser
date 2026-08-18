@@ -13,7 +13,7 @@ from src.xbrl.display_format import add_display_columns
 
 # Fixture: store with TCS data
 @pytest.fixture(scope="module")
-def tcs_store(tmp_path_factory):
+def tcs_store(tcs_build_cache, tmp_path_factory):
     """Create a LocalStore with TCS panels loaded."""
     db_path = tmp_path_factory.mktemp("store") / "tcs_test.db"
     store = LocalStore(db_path)

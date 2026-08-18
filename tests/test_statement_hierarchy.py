@@ -4,8 +4,7 @@ import json
 from decimal import Decimal
 from pathlib import Path
 
-from src.xbrl.historical import build_year_snapshot
-from src.xbrl.presentation_profile import load_profile, load_hierarchy, profile_row_key
+from src.xbrl.presentation_profile import load_profile, load_hierarchy
 from src.xbrl.statement_assembly import assemble_statement_panel
 from src.xbrl.statement_hierarchy import (
     panel_to_hierarchical_json,
@@ -14,24 +13,12 @@ from src.xbrl.statement_hierarchy import (
     build_hierarchical_panel,
 )
 
-FIXTURE_DIR = Path(__file__).parent / "fixtures"
-
-
-def _get_snapshot(symbol: str, basis: str, audit_status: str, financial_year: int):
-    """Helper to get a snapshot, asserting it exists."""
-    snapshot, _ = build_year_snapshot(
-        symbol, basis, audit_status, financial_year,
-        data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    assert snapshot is not None
-    return snapshot
-
 
 # ============================================================
 # H01: TCS Balance Sheet hierarchy has expected top-level sections
 # ============================================================
-def test_h01_bs_top_level_sections():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_h01_bs_top_level_sections(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     bs_profile = load_profile("docs/tcs_consolidated_bs_profile.json")
     bs_hier = load_hierarchy("docs/tcs_consolidated_bs_hierarchy.json")
     
@@ -47,8 +34,8 @@ def test_h01_bs_top_level_sections():
 # ============================================================
 # H02: PropertyPlantAndEquipment is nested under NON-CURRENT ASSETS
 # ============================================================
-def test_h02_ppe_under_noncurrent_assets():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_h02_ppe_under_noncurrent_assets(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     bs_profile = load_profile("docs/tcs_consolidated_bs_profile.json")
     bs_hier = load_hierarchy("docs/tcs_consolidated_bs_hierarchy.json")
     
@@ -66,8 +53,8 @@ def test_h02_ppe_under_noncurrent_assets():
 # ============================================================
 # H03: TOTAL ASSETS appears at depth 2 under ASSETS and is a total row
 # ============================================================
-def test_h03_total_assets():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_h03_total_assets(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     bs_profile = load_profile("docs/tcs_consolidated_bs_profile.json")
     bs_hier = load_hierarchy("docs/tcs_consolidated_bs_hierarchy.json")
     
@@ -171,8 +158,8 @@ def test_h05_data_row_count():
 # ============================================================
 # H06: Values remain identical to the approved flat panel
 # ============================================================
-def test_h06_values_identical():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_h06_values_identical(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     bs_profile = load_profile("docs/tcs_consolidated_bs_profile.json")
     bs_hier = load_hierarchy("docs/tcs_consolidated_bs_hierarchy.json")
     
@@ -215,8 +202,8 @@ def test_h06_values_identical():
 # ============================================================
 # H07: Provenance fields remain present and unchanged
 # ============================================================
-def test_h07_provenance_preserved():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_h07_provenance_preserved(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     bs_profile = load_profile("docs/tcs_consolidated_bs_profile.json")
     bs_hier = load_hierarchy("docs/tcs_consolidated_bs_hierarchy.json")
     
@@ -237,8 +224,8 @@ def test_h07_provenance_preserved():
 # ============================================================
 # H08: Markdown output shows indentation reflecting hierarchy
 # ============================================================
-def test_h08_markdown_indentation():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_h08_markdown_indentation(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     bs_profile = load_profile("docs/tcs_consolidated_bs_profile.json")
     bs_hier = load_hierarchy("docs/tcs_consolidated_bs_hierarchy.json")
     
@@ -273,8 +260,8 @@ def test_h08_markdown_indentation():
 # ============================================================
 # H09: JSON/CSV include parent_line_item_key and depth columns
 # ============================================================
-def test_h09_json_csv_hierarchy_fields():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_h09_json_csv_hierarchy_fields(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     bs_profile = load_profile("docs/tcs_consolidated_bs_profile.json")
     bs_hier = load_hierarchy("docs/tcs_consolidated_bs_hierarchy.json")
     
@@ -300,7 +287,7 @@ def test_h09_json_csv_hierarchy_fields():
 # ============================================================
 # H10: No float, no canonical mapping, no label inference introduced
 # ============================================================
-def test_h10_no_float_no_canonical():
+def test_h10_no_float_no_canonical(tcs_snapshot_2026):
     import ast
     
     # Check statement_assembly.py for float()
@@ -323,7 +310,7 @@ def test_h10_no_float_no_canonical():
                 assert False, f"Found float literal {node.value} in statement_hierarchy.py"
     
     # Verify hierarchical markdown labels are subset of profile labels (no invented labels)
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s26 = tcs_snapshot_2026
     bs_profile = load_profile("docs/tcs_consolidated_bs_profile.json")
     bs_hier = load_hierarchy("docs/tcs_consolidated_bs_hierarchy.json")
     panel = assemble_statement_panel([s26], period_class_filter="fy_end_instant",

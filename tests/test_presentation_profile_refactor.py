@@ -16,7 +16,6 @@ from src.xbrl.presentation_profile import (
     load_merged_profile,
     load_profile,
 )
-from src.xbrl.historical import build_year_snapshot
 from src.xbrl.statement_assembly import assemble_statement_panel, panel_to_csv, panel_to_json, panel_to_report
 
 ROOT = Path(__file__).parent.parent
@@ -48,15 +47,10 @@ def _load_generator_module():
 GEN = _load_generator_module()
 
 
-def _snapshots(symbol: str):
-    """Build FY2025/FY2026 snapshots for a company (synthetic UNAVAILABLE for missing years)."""
-    return GEN.build_snapshots(symbol)
-
-
-def _panel(symbol: str, statement: str, profile):
+def _panel(snapshots, statement: str, profile):
     period_filter = STATEMENTS[statement][1]
     return assemble_statement_panel(
-        _snapshots(symbol), profile=profile, period_class_filter=period_filter
+        list(snapshots), profile=profile, period_class_filter=period_filter
     )
 
 
@@ -223,12 +217,18 @@ def _row_matches_criteria(row, criteria):
 # REF-03: TCS panels byte-identical before and after the refactor
 # =============================================================================
 
-def test_ref03_tcs_panels_byte_identical_to_committed_artifacts():
+def test_ref03_tcs_panels_byte_identical_to_committed_artifacts(
+    tcs_pl_panel, tcs_bs_panel, tcs_cf_panel_merged
+):
     """TCS panels built from merged profiles are byte-identical to the
     committed (pre-refactor) example artifacts."""
-    for statement, (key, _) in STATEMENTS.items():
-        profile = load_company_profile("TCS", statement)
-        panel = _panel("TCS", statement, profile)
+    panels = {
+        "Profit_and_Loss": tcs_pl_panel,
+        "Balance_Sheet": tcs_bs_panel,
+        "Cash_Flow_Statement": tcs_cf_panel_merged,
+    }
+    for statement in STATEMENTS:
+        panel = panels[statement]
         base = f"TCS_FY2025_FY2026_{statement.replace('_', ' ').replace('&', '').replace(' ', '_')}_Panel"
         assert panel_to_json(panel) == (EXAMPLES / f"{base}.json").read_text(encoding="utf-8")
         assert panel_to_csv(panel) == (EXAMPLES / f"{base}.csv").read_text(encoding="utf-8")
@@ -239,13 +239,22 @@ def test_ref03_tcs_panels_byte_identical_to_committed_artifacts():
 # REF-04: LT/ITC panels retain provisional statuses and correct values
 # =============================================================================
 
-def test_ref04_lt_itc_panels_byte_identical_to_committed_artifacts():
+def test_ref04_lt_itc_panels_byte_identical_to_committed_artifacts(
+    lt_pl_panel, lt_bs_panel, lt_cf_panel, itc_pl_panel, itc_bs_panel, itc_cf_panel
+):
     """LT/ITC panels built from merged profiles match the committed
     provisional artifacts byte-for-byte (values, statuses, PROVISIONAL markers)."""
+    panels = {
+        ("LT", "Profit_and_Loss"): lt_pl_panel,
+        ("LT", "Balance_Sheet"): lt_bs_panel,
+        ("LT", "Cash_Flow_Statement"): lt_cf_panel,
+        ("ITC", "Profit_and_Loss"): itc_pl_panel,
+        ("ITC", "Balance_Sheet"): itc_bs_panel,
+        ("ITC", "Cash_Flow_Statement"): itc_cf_panel,
+    }
     for company in ["LT", "ITC"]:
         for statement in STATEMENTS:
-            profile = load_company_profile(company, statement)
-            panel = _panel(company, statement, profile)
+            panel = panels[(company, statement)]
             base = f"{company}_FY2025_FY2026_{statement.replace('_', ' ').replace('&', '').replace(' ', '_')}_Panel"
             assert GEN.mark_json_provisional(panel_to_json(panel)) == \
                 (EXAMPLES / f"{base}.json").read_text(encoding="utf-8")
@@ -255,13 +264,26 @@ def test_ref04_lt_itc_panels_byte_identical_to_committed_artifacts():
                 (EXAMPLES / f"{base}.md").read_text(encoding="utf-8")
 
 
-def test_ref04_lt_itc_panels_functionally_identical_to_original_profiles():
+def test_ref04_lt_itc_panels_functionally_identical_to_original_profiles(
+    lt_pl_panel, lt_bs_panel, lt_cf_panel,
+    itc_pl_panel, itc_bs_panel, itc_cf_panel,
+    lt_snapshots, itc_snapshots,
+):
     """Merged-profile panels equal original-profile panels in every line item,
     observation value, and status."""
+    panels = {
+        ("LT", "pl"): lt_pl_panel,
+        ("LT", "bs"): lt_bs_panel,
+        ("LT", "cf"): lt_cf_panel,
+        ("ITC", "pl"): itc_pl_panel,
+        ("ITC", "bs"): itc_bs_panel,
+        ("ITC", "cf"): itc_cf_panel,
+    }
+    snapshots = {"LT": lt_snapshots, "ITC": itc_snapshots}
     for company in ["LT", "ITC"]:
         for statement, (key, _) in STATEMENTS.items():
-            merged_panel = _panel(company, statement, load_company_profile(company, statement))
-            original_panel = _panel(company, statement, PresentationProfile(
+            merged_panel = panels[(company, key)]
+            original_panel = _panel(snapshots[company], statement, PresentationProfile(
                 DOCS / f"{company.lower()}_consolidated_{key}_profile.json"))
             assert merged_panel.line_items == original_panel.line_items
             assert merged_panel.years == original_panel.years
@@ -271,11 +293,9 @@ def test_ref04_lt_itc_panels_functionally_identical_to_original_profiles():
                          if o.source_concept_qname == item.source_concept_qname)
 
 
-def test_ref04_lt_itc_outputs_are_marked_provisional():
+def test_ref04_lt_itc_outputs_are_marked_provisional(lt_pl_panel, itc_pl_panel):
     """LT/ITC JSON artifacts carry the PROVISIONAL status and reason."""
-    for company in ["LT", "ITC"]:
-        profile = load_company_profile(company, "Profit_and_Loss")
-        panel = _panel(company, "Profit_and_Loss", profile)
+    for company, panel in (("LT", lt_pl_panel), ("ITC", itc_pl_panel)):
         out = json.loads(GEN.mark_json_provisional(panel_to_json(panel)))
         assert out["panel_status"] == "PROVISIONAL"
         assert "DEBT-001" in out["panel_status_reason"]

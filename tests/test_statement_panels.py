@@ -3,64 +3,30 @@
 import csv
 import io
 from decimal import Decimal
-from pathlib import Path
 
 from src.xbrl.display_format import add_display_columns, format_currency
-from src.xbrl.historical import build_year_snapshot
-from src.xbrl.presentation_profile import load_profile
-from src.xbrl.statement_assembly import assemble_statement_panel, panel_to_csv, panel_to_report
-
-FIXTURE_DIR = Path(__file__).parent / "fixtures"
-
-
-def _get_snapshots():
-    """Build snapshots for both years."""
-    snapshots = []
-    for fy in [2025, 2026]:
-        snapshot, _ = build_year_snapshot(
-            "TCS", "consolidated", "audited", fy, data_dir="data", verify_urls=False
-        )
-        if snapshot:
-            snapshots.append(snapshot)
-    return snapshots
-
-
-def _build_panels():
-    """Build all three statement panels."""
-    snapshots = _get_snapshots()
-    pl_profile = load_profile("docs/tcs_consolidated_pl_profile.json")
-    bs_profile = load_profile("docs/tcs_consolidated_bs_profile.json")
-    cf_profile = load_profile("docs/tcs_consolidated_cf_profile.json")
-
-    pl_panel = assemble_statement_panel(snapshots, profile=pl_profile, period_class_filter="full_financial_year")
-    bs_panel = assemble_statement_panel(snapshots, profile=bs_profile, period_class_filter="fy_end_instant")
-    cf_panel = assemble_statement_panel(snapshots, profile=cf_profile, period_class_filter=None)
-
-    return pl_panel, bs_panel, cf_panel
+from src.xbrl.statement_assembly import panel_to_csv, panel_to_report
 
 
 # =============================================================================
 # ST1: Each profile row appears exactly once (no duplicates)
 # =============================================================================
 
-def test_st1_pl_unique_line_items():
+def test_st1_pl_unique_line_items(tcs_pl_panel):
     """ST1: P&L - each line_item_key appears exactly once."""
-    pl_panel, _, _ = _build_panels()
-    keys = [li.source_concept_qname for li in pl_panel.line_items]
+    keys = [li.source_concept_qname for li in tcs_pl_panel.line_items]
     assert len(keys) == len(set(keys)), f"Duplicate line_item_keys in P&L: {[k for k in keys if keys.count(k) > 1]}"
 
 
-def test_st1_bs_unique_line_items():
+def test_st1_bs_unique_line_items(tcs_bs_panel):
     """ST1: Balance Sheet - each line_item_key appears exactly once."""
-    _, bs_panel, _ = _build_panels()
-    keys = [li.source_concept_qname for li in bs_panel.line_items]
+    keys = [li.source_concept_qname for li in tcs_bs_panel.line_items]
     assert len(keys) == len(set(keys)), f"Duplicate line_item_keys in BS: {[k for k in keys if keys.count(k) > 1]}"
 
 
-def test_st1_cf_unique_line_items():
+def test_st1_cf_unique_line_items(tcs_cf_panel):
     """ST1: Cash Flow - each line_item_key appears exactly once."""
-    _, _, cf_panel = _build_panels()
-    keys = [li.source_concept_qname for li in cf_panel.line_items]
+    keys = [li.source_concept_qname for li in tcs_cf_panel.line_items]
     assert len(keys) == len(set(keys)), f"Duplicate line_item_keys in CF: {[k for k in keys if keys.count(k) > 1]}"
 
 
@@ -68,10 +34,9 @@ def test_st1_cf_unique_line_items():
 # ST2: Dimensioned facts excluded by default (require_no_dimensions)
 # =============================================================================
 
-def test_st2_dimensioned_facts_excluded():
+def test_st2_dimensioned_facts_excluded(tcs_pl_panel, tcs_bs_panel, tcs_cf_panel):
     """ST2: No observation on default-filtered rows has dimensions."""
-    pl_panel, bs_panel, cf_panel = _build_panels()
-    for panel in [pl_panel, bs_panel, cf_panel]:
+    for panel in [tcs_pl_panel, tcs_bs_panel, tcs_cf_panel]:
         for li in panel.line_items:
             for obs in li.observations.values():
                 if obs.status == "OBSERVED":
@@ -83,12 +48,9 @@ def test_st2_dimensioned_facts_excluded():
 # ST3: Each reported total uses the reported fact, not calculated
 # =============================================================================
 
-def test_st3_reported_totals_not_calculated():
+def test_st3_reported_totals_not_calculated(tcs_pl_panel, tcs_bs_panel, tcs_cf_panel):
     """ST3: Total rows match the reported XBRL fact, not a sum of components."""
-    pl_panel, bs_panel, cf_panel = _build_panels()
-
-    # P&L: Total expenses should match reported Expenses fact
-    for panel, name in [(pl_panel, "P&L"), (bs_panel, "BS"), (cf_panel, "CF")]:
+    for panel, name in [(tcs_pl_panel, "P&L"), (tcs_bs_panel, "BS"), (tcs_cf_panel, "CF")]:
         for li in panel.line_items:
             if li.identity and hasattr(li.identity, 'is_total') and getattr(li.identity, 'is_total', False):
                 # This is a total row - verify it's a reported fact
@@ -105,10 +67,9 @@ def test_st3_reported_totals_not_calculated():
 # ST4: Provenance present for every OBSERVED row
 # =============================================================================
 
-def test_st4_provenance_complete():
+def test_st4_provenance_complete(tcs_pl_panel, tcs_bs_panel, tcs_cf_panel):
     """ST4: Every OBSERVED observation has full provenance fields."""
-    pl_panel, bs_panel, cf_panel = _build_panels()
-    for panel in [pl_panel, bs_panel, cf_panel]:
+    for panel in [tcs_pl_panel, tcs_bs_panel, tcs_cf_panel]:
         for li in panel.line_items:
             for obs in li.observations.values():
                 if obs.status == "OBSERVED":
@@ -125,11 +86,9 @@ def test_st4_provenance_complete():
 # ST5: Display formatting works across all three statements
 # =============================================================================
 
-def test_st5_display_formatting():
+def test_st5_display_formatting(tcs_pl_panel, tcs_bs_panel, tcs_cf_panel):
     """ST5: add_display_columns produces valid display values for all statements."""
-    pl_panel, bs_panel, cf_panel = _build_panels()
-
-    for panel, name in [(pl_panel, "P&L"), (bs_panel, "BS"), (cf_panel, "CF")]:
+    for panel, name in [(tcs_pl_panel, "P&L"), (tcs_bs_panel, "BS"), (tcs_cf_panel, "CF")]:
         decorated = add_display_columns(panel)
         # Every OBSERVED observation should have a display_value
         for li in decorated.line_items:
@@ -146,11 +105,9 @@ def test_st5_display_formatting():
                             f"INR display format issue: {obs.display_value}"
 
 
-def test_st5_display_in_csv():
+def test_st5_display_in_csv(tcs_pl_panel, tcs_bs_panel, tcs_cf_panel):
     """ST5b: CSV includes display_value column for all statements."""
-    pl_panel, bs_panel, cf_panel = _build_panels()
-
-    for panel, name in [(pl_panel, "P&L"), (bs_panel, "BS"), (cf_panel, "CF")]:
+    for panel, name in [(tcs_pl_panel, "P&L"), (tcs_bs_panel, "BS"), (tcs_cf_panel, "CF")]:
         csv_str = panel_to_csv(panel)
         rows = list(csv.reader(io.StringIO(csv_str)))
         header = rows[0]
@@ -163,11 +120,9 @@ def test_st5_display_in_csv():
             assert r[di] != "", f"{name} CSV display_value empty for OBSERVED row"
 
 
-def test_st5_display_in_report():
+def test_st5_display_in_report(tcs_pl_panel, tcs_bs_panel, tcs_cf_panel):
     """ST5c: Markdown report includes Display columns for all statements."""
-    pl_panel, bs_panel, cf_panel = _build_panels()
-
-    for panel, name in [(pl_panel, "P&L"), (bs_panel, "BS"), (cf_panel, "CF")]:
+    for panel, name in [(tcs_pl_panel, "P&L"), (tcs_bs_panel, "BS"), (tcs_cf_panel, "CF")]:
         report = panel_to_report(panel)
         # Header should have "Display" columns
         assert "Display" in report, f"{name} report missing Display columns"
@@ -179,13 +134,11 @@ def test_st5_display_in_report():
 # Additional cross-statement consistency checks
 # =============================================================================
 
-def test_cross_statement_assets_balance():
+def test_cross_statement_assets_balance(tcs_bs_panel):
     """Assets = Equity + Liabilities (balance sheet balances)."""
-    _, bs_panel, _ = _build_panels()
-
     assets_obs = None
     equity_liab_obs = None
-    for li in bs_panel.line_items:
+    for li in tcs_bs_panel.line_items:
         if li.source_concept_qname == "Assets":
             assets_obs = li.observations[2026]
         if li.source_concept_qname == "EquityAndLiabilities":
@@ -197,10 +150,8 @@ def test_cross_statement_assets_balance():
         f"Balance sheet doesn't balance: Assets={assets_obs.value}, E+L={equity_liab_obs.value}"
 
 
-def test_cross_statement_cash_reconciliation():
+def test_cross_statement_cash_reconciliation(tcs_cf_panel):
     """Cash Flow: cash_end = cash_begin + operating + investing + financing + fx_effect."""
-    _, _, cf_panel = _build_panels()
-
     operating = None
     investing = None
     financing = None
@@ -208,7 +159,7 @@ def test_cross_statement_cash_reconciliation():
     cash_begin = None
     cash_end = None
 
-    for li in cf_panel.line_items:
+    for li in tcs_cf_panel.line_items:
         obs = li.observations[2026]
         if obs.status == "OBSERVED":
             if li.source_concept_qname == "CashFlowsFromUsedInOperatingActivities":
@@ -232,16 +183,14 @@ def test_cross_statement_cash_reconciliation():
             f"Cash reconciliation failed: calculated_end={calculated_end}, actual_end={cash_end}"
 
 
-def test_cross_statement_pnl_cf_profit_for_year():
+def test_cross_statement_pnl_cf_profit_for_year(tcs_pl_panel, tcs_cf_panel):
     """P&L Profit for the year = Cash Flow Profit for the year (same fact)."""
-    pl_panel, _, cf_panel = _build_panels()
-
     pl_profit = None
     cf_profit = None
-    for li in pl_panel.line_items:
+    for li in tcs_pl_panel.line_items:
         if li.source_concept_qname == "ProfitLossForPeriod":
             pl_profit = li.observations[2026].value
-    for li in cf_panel.line_items:
+    for li in tcs_cf_panel.line_items:
         if li.source_concept_qname == "ProfitLossForPeriod":
             cf_profit = li.observations[2026].value
 
@@ -249,21 +198,19 @@ def test_cross_statement_pnl_cf_profit_for_year():
     assert pl_profit == cf_profit, f"Profit for the year mismatch: P&L={pl_profit}, CF={cf_profit}"
 
 
-def test_panel_counts():
+def test_panel_counts(tcs_pl_panel, tcs_bs_panel, tcs_cf_panel):
     """Sanity check: expected number of line items per statement."""
-    pl_panel, bs_panel, cf_panel = _build_panels()
-
     # P&L: 31 data rows (from profile)
-    assert len(pl_panel.line_items) == 31, f"P&L has {len(pl_panel.line_items)} line items, expected 31"
+    assert len(tcs_pl_panel.line_items) == 31, f"P&L has {len(tcs_pl_panel.line_items)} line items, expected 31"
 
     # BS: 42 data rows with fy_end_instant period class
-    assert len(bs_panel.line_items) == 42, f"BS has {len(bs_panel.line_items)} line items, expected 42"
+    assert len(tcs_bs_panel.line_items) == 42, f"BS has {len(tcs_bs_panel.line_items)} line items, expected 42"
 
     # CF: 33 data rows (including cash beginning/end)
-    assert len(cf_panel.line_items) == 33, f"CF has {len(cf_panel.line_items)} line items, expected 33"
+    assert len(tcs_cf_panel.line_items) == 33, f"CF has {len(tcs_cf_panel.line_items)} line items, expected 33"
 
     # All observations OBSERVED in both years (mostly)
-    for panel, name in [(pl_panel, "P&L"), (bs_panel, "BS"), (cf_panel, "CF")]:
+    for panel, name in [(tcs_pl_panel, "P&L"), (tcs_bs_panel, "BS"), (tcs_cf_panel, "CF")]:
         for fy in [2025, 2026]:
             observed = sum(1 for li in panel.line_items
                           if fy in li.observations and li.observations[fy].status == "OBSERVED")

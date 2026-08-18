@@ -5,7 +5,7 @@ from pathlib import Path
 from dataclasses import replace
 
 from src.xbrl.historical import (
-    HistoricalFilingSnapshot, ObservationStatus, build_year_snapshot
+    HistoricalFilingSnapshot, ObservationStatus
 )
 from src.xbrl.statement_assembly import (
     assemble_statement_panel,
@@ -16,20 +16,6 @@ from src.xbrl.statement_assembly import (
 from src.xbrl.presentation_profile import load_profile
 from src.xbrl.historical import PresentationLink
 from src.xbrl.ixbrl_presentation import PresentationLineItem, IXBRLExtractionResult
-
-FIXTURE_DIR = Path(__file__).parent / "fixtures"
-
-
-def _get_snapshot(
-    symbol: str, basis: str, audit_status: str, financial_year: int
-) -> HistoricalFilingSnapshot:
-    """Helper to get a snapshot, asserting it exists."""
-    snapshot, _ = build_year_snapshot(
-        symbol, basis, audit_status, financial_year, 
-        data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    assert snapshot is not None
-    return snapshot
 
 
 def _mock_presentation_for_snapshot(snapshot: HistoricalFilingSnapshot) -> HistoricalFilingSnapshot:
@@ -70,8 +56,8 @@ def _mock_presentation_for_snapshot(snapshot: HistoricalFilingSnapshot) -> Histo
     )
 
 
-def test_s01_tcs_panel_sections():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s01_tcs_panel_sections(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     s26_mocked = _mock_presentation_for_snapshot(s26)
     
     panel = assemble_statement_panel([s26_mocked])
@@ -79,8 +65,8 @@ def test_s01_tcs_panel_sections():
     assert len(panel.line_items) > 0, "S01: Must have line items"
 
 
-def test_s02_metadata_excluded():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s02_metadata_excluded(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     panel = assemble_statement_panel([s26])
     
     # Metadata concepts like ScripCode, Symbol should NOT be in the panel
@@ -93,8 +79,8 @@ def test_s02_metadata_excluded():
         assert li.source_concept_qname not in metadata_qnames, "S02: Metadata facts must be excluded"
 
 
-def test_s03_label_change_alignment():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s03_label_change_alignment(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     panel = assemble_statement_panel([s26])
     for li in panel.line_items:
         assert "label" not in li.identity_id
@@ -103,8 +89,8 @@ def test_s03_label_change_alignment():
         assert li.identity.statement_section == li.statement_section
 
 
-def test_s04_zero_observed_vs_absent():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s04_zero_observed_vs_absent(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     panel = assemble_statement_panel([s26])
     
     # Missing is ABSENT. Since we only pass one year, there shouldn't be ABSENT unless
@@ -125,8 +111,8 @@ def test_s05_no_float():
                 assert False, "S05: Found float() call in statement_assembly.py"
 
 
-def test_s06_deterministic_output():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s06_deterministic_output(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     panel = assemble_statement_panel([s26])
     
     # Must be consistently ordered
@@ -135,8 +121,8 @@ def test_s06_deterministic_output():
     assert csv1 == csv2, "S06: Output must be deterministic"
     
 
-def test_s07_provenance_preserved():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s07_provenance_preserved(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     panel = assemble_statement_panel([s26])
     for li in panel.line_items:
         obs = li.observations[2026]
@@ -147,8 +133,8 @@ def test_s07_provenance_preserved():
             assert obs.filing_id is not None
             
 
-def test_s09_no_calculations():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s09_no_calculations(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     panel = assemble_statement_panel([s26])
     # Just asserting the structure doesn't sum anything. Values match original evidence.
     for li in panel.line_items:
@@ -167,8 +153,8 @@ def test_s11_no_canonical_mapping_audit():
     assert "assets" not in content.lower()
 
 
-def test_s12_missing_ixbrl():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s12_missing_ixbrl(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     # Create a mock snapshot without presentation - the panel should still work
     # using the profile directly, without iXBRL presentation links
     from dataclasses import replace
@@ -181,8 +167,8 @@ def test_s12_missing_ixbrl():
     assert len(panel.line_items) > 0, "Should have line items from profile"
 
 
-def test_s13_json_lossless():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s13_json_lossless(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     panel = assemble_statement_panel([s26])
     j = panel_to_json(panel)
     data = json.loads(j)
@@ -190,8 +176,8 @@ def test_s13_json_lossless():
     assert "line_items" in data
 
 
-def test_s14_csv_status_column():
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+def test_s14_csv_status_column(tcs_snapshot_2026):
+    s26 = tcs_snapshot_2026
     # Mock presentation link so we have a row
     from src.xbrl.historical import PresentationLink
     from src.xbrl.ixbrl_presentation import PresentationLineItem, IXBRLExtractionResult
@@ -229,17 +215,14 @@ def test_s14_csv_status_column():
     assert "OBSERVED" in csv_str
 
 
-def test_s16_both_years_have_observed():
+def test_s16_both_years_have_observed(tcs_snapshot_2025, tcs_snapshot_2026):
     """S16: Panel with both FY2025 and FY2026 has OBSERVED for each year.
     
     Note: FY2025 test fixture uses 2025 taxonomy while profile is for 2026 taxonomy.
     This test checks that the panel correctly handles both years when data is available.
     """
-    s25_res = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2025, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    s25 = s25_res[0]
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s25 = tcs_snapshot_2025
+    s26 = tcs_snapshot_2026
     
     # Only run if both years have data
     if s25 is None:
@@ -258,9 +241,9 @@ def test_s16_both_years_have_observed():
     assert fy2026_obs > 0, "FY2026 should have OBSERVED entries"
 
 
-def test_s17_no_duplicate_period_class():
+def test_s17_no_duplicate_period_class(tcs_snapshot_2026):
     """S17: Each line item has exactly one OBSERVED per year (no duplicate period class)."""
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s26 = tcs_snapshot_2026
     panel = assemble_statement_panel([s26], period_class_filter="full_financial_year")
     
     for li in panel.line_items:
@@ -288,18 +271,15 @@ def test_s18_profile_unique_order_no_quarter():
             f"Row {row['order']} has context_class={row['context_class']}, expected full_financial_year"
 
 
-def test_s21_one_row_per_line_item_key():
+def test_s21_one_row_per_line_item_key(tcs_snapshot_2025, tcs_snapshot_2026):
     """S21: Panel has one row per line_item_key; no namespace-based duplicates.
     
     The panel should not have duplicate rows for the same line_item_key 
     due to different namespaces across years. Multiple rows for the same
     line_item_key are allowed only if they have different dimensions.
     """
-    s25_res = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2025, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    s25 = s25_res[0]
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s25 = tcs_snapshot_2025
+    s26 = tcs_snapshot_2026
     
     if s25 is None:
         import pytest
@@ -332,16 +312,13 @@ def test_s21_one_row_per_line_item_key():
         assert key in expected_line_item_keys, f"Panel key {key} not in profile"
 
 
-def test_s22_both_years_observed_when_available():
+def test_s22_both_years_observed_when_available(tcs_snapshot_2025, tcs_snapshot_2026):
     """S22: Each row has observations for both FY2025 and FY2026 when both years are available.
     
     For line items that exist in both filings, both years should have OBSERVED status.
     """
-    s25_res = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2025, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    s25 = s25_res[0]
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s25 = tcs_snapshot_2025
+    s26 = tcs_snapshot_2026
     
     if s25 is None:
         import pytest
@@ -359,17 +336,14 @@ def test_s22_both_years_observed_when_available():
     assert both_observed >= 20, f"Expected at least 20 rows with both years OBSERVED, got {both_observed}"
 
 
-def test_s23_identity_id_stable_across_namespaces():
+def test_s23_identity_id_stable_across_namespaces(tcs_snapshot_2025, tcs_snapshot_2026):
     """S23: identity_id does not change when the same line item uses different namespaces across years.
     
     RevenueFromOperations should have the same identity_id in both FY2025 and FY2026,
     even though FY2025 uses 2025-01-31 taxonomy and FY2026 uses 2026-01-31 taxonomy.
     """
-    s25_res = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2025, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    s25 = s25_res[0]
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s25 = tcs_snapshot_2025
+    s26 = tcs_snapshot_2026
     
     if s25 is None:
         import pytest
@@ -397,17 +371,14 @@ def test_s23_identity_id_stable_across_namespaces():
     assert identity_id != old_fy2026_iid
 
 
-def test_s24_source_concept_qname_is_exact_filing_qname():
+def test_s24_source_concept_qname_is_exact_filing_qname(tcs_snapshot_2025, tcs_snapshot_2026):
     """S24: Each observation's source_concept_qname is the exact QName from the filing year's namespace.
     
     For FY2025, source_concept_qname should be the 2025-01-31 namespace QName.
     For FY2026, source_concept_qname should be the 2026-01-31 namespace QName.
     """
-    s25_res = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2025, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    s25 = s25_res[0]
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s25 = tcs_snapshot_2025
+    s26 = tcs_snapshot_2026
     
     if s25 is None:
         import pytest
@@ -439,16 +410,13 @@ def test_s24_source_concept_qname_is_exact_filing_qname():
     assert "RevenueFromOperations" in obs_2026.source_concept_qname
 
 
-def test_s25_unique_line_items():
+def test_s25_unique_line_items(tcs_snapshot_2025, tcs_snapshot_2026):
     """S25: Every line_item_key appears exactly once in panel.line_items.
     
     No duplicates for any reason — no namespace duplicates, no dimension duplicates.
     """
-    s25_res = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2025, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    s25 = s25_res[0]
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s25 = tcs_snapshot_2025
+    s26 = tcs_snapshot_2026
     
     if s25 is None:
         import pytest
@@ -467,15 +435,12 @@ def test_s25_unique_line_items():
     assert len(line_item_keys) == 31, f"Expected 31 line items, got {len(line_item_keys)}"
 
 
-def test_s26_dimensioned_facts_excluded_by_default():
+def test_s26_dimensioned_facts_excluded_by_default(tcs_snapshot_2025, tcs_snapshot_2026):
     """S26: For every panel row, if the profile does not explicitly allow dimensions,
     the selected observations must have empty dimensions.
     """
-    s25_res = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2025, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    s25 = s25_res[0]
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s25 = tcs_snapshot_2025
+    s26 = tcs_snapshot_2026
     
     if s25 is None:
         import pytest
@@ -498,17 +463,14 @@ def test_s26_dimensioned_facts_excluded_by_default():
                         f"Line item {li.source_concept_qname} FY{fy} has dimensions but should have none"
 
 
-def test_s27_reported_totals_not_calculated():
+def test_s27_reported_totals_not_calculated(tcs_snapshot_2025, tcs_snapshot_2026):
     """S27: Verify Total expenses uses the reported fact Expenses, not a sum of components.
     
     The panel should contain the reported fact for 'Total expenses' (Expenses QName)
     and its value should match the XBRL fact, not be a calculated sum.
     """
-    s25_res = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2025, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    s25 = s25_res[0]
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s25 = tcs_snapshot_2025
+    s26 = tcs_snapshot_2026
     
     if s25 is None:
         import pytest
@@ -536,16 +498,13 @@ def test_s27_reported_totals_not_calculated():
     # This is a sanity check that we're using the reported fact, not calculating
 
 
-def test_s28_other_expenses_exactly_once():
+def test_s28_other_expenses_exactly_once(tcs_snapshot_2025, tcs_snapshot_2026):
     """S28: Other expenses appears exactly once with both FY2025 and FY2026 OBSERVED.
     
     This is the specific regression test for the duplicate Other expenses issue.
     """
-    s25_res = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2025, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    s25 = s25_res[0]
-    s26 = _get_snapshot("TCS", "consolidated", "audited", 2026)
+    s25 = tcs_snapshot_2025
+    s26 = tcs_snapshot_2026
     
     if s25 is None:
         import pytest

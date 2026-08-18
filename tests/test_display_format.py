@@ -11,7 +11,6 @@ from src.xbrl.display_format import (
     to_crores,
     to_lakhs,
 )
-from src.xbrl.historical import build_year_snapshot
 from src.xbrl.statement_assembly import (
     assemble_statement_panel,
     panel_to_csv,
@@ -19,18 +18,9 @@ from src.xbrl.statement_assembly import (
 )
 
 PROJECT_ROOT = Path(__file__).parent.parent
-FIXTURE_DIR = Path(__file__).parent / "fixtures"
 
 _INR_UNIT = "{http://www.xbrl.org/2003/iso4217}INR"
 _PER_SHARE_UNIT = "DIVIDE:{http://www.xbrl.org/2003/iso4217}INR/{http://www.xbrl.org/2003/instance}shares"
-
-
-def _snapshot_2026():
-    snapshot, _ = build_year_snapshot(
-        "TCS", "consolidated", "audited", 2026, data_dir=FIXTURE_DIR, verify_urls=False
-    )
-    assert snapshot is not None
-    return snapshot
 
 
 def test_F01_decimal_precision_preserved():
@@ -71,9 +61,9 @@ def test_F03_format_indian_number():
     assert format_indian_number(Decimal("79.6045")) == "79.6045"
 
 
-def test_F04_raw_value_unchanged():
+def test_F04_raw_value_unchanged(tcs_snapshot_2026):
     """F04: raw value remains unchanged after adding display columns."""
-    panel = assemble_statement_panel([_snapshot_2026()])
+    panel = assemble_statement_panel([tcs_snapshot_2026])
     before = [
         (li.source_concept_qname, li.observations[2026].raw_value, li.observations[2026].value)
         for li in panel.line_items
@@ -99,9 +89,9 @@ def test_F05_inr_per_share_not_converted():
     assert format_currency(Decimal("-1.75"), _PER_SHARE_UNIT) == "-\u20b91.75"
 
 
-def test_F06_csv_has_raw_and_display():
+def test_F06_csv_has_raw_and_display(tcs_snapshot_2026):
     """F06: CSV includes both raw_value and display_value columns."""
-    panel = assemble_statement_panel([_snapshot_2026()])
+    panel = assemble_statement_panel([tcs_snapshot_2026])
     csv_str = panel_to_csv(panel)
     rows = list(csv.reader(io.StringIO(csv_str)))
     header = rows[0]
@@ -118,10 +108,10 @@ def test_F06_csv_has_raw_and_display():
         assert r[di].startswith("\u20b9") or r[di].startswith("-\u20b9")
 
 
-def test_F07_deterministic_output():
+def test_F07_deterministic_output(tcs_snapshot_2026):
     """F07: deterministic output after adding display column."""
-    p1 = assemble_statement_panel([_snapshot_2026()])
-    p2 = assemble_statement_panel([_snapshot_2026()])
+    p1 = assemble_statement_panel([tcs_snapshot_2026])
+    p2 = assemble_statement_panel([tcs_snapshot_2026])
 
     d1 = add_display_columns(p1)
     d2 = add_display_columns(p2)

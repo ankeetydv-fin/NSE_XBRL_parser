@@ -18,11 +18,6 @@ from decimal import Decimal
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from src.xbrl.historical import (
-    HistoricalFilingSnapshot,
-    build_year_snapshot,
-    fy_period_end,
-)
 from src.xbrl.presentation_profile import load_profile
 from src.xbrl.statement_assembly import (
     assemble_statement_panel,
@@ -35,7 +30,6 @@ if TYPE_CHECKING:
 
 ROOT = Path(__file__).resolve().parent.parent
 EXAMPLES = ROOT / "examples"
-DATA_DIR = ROOT / "data"
 FINANCIAL_YEARS = (2025, 2026)
 
 STATEMENTS = ("Profit_and_Loss", "Balance_Sheet", "Cash_Flow_Statement")
@@ -82,63 +76,6 @@ def _read_csv(symbol: str, statement: str) -> list[dict]:
     return list(csv.DictReader(lines))
 
 
-# =============================================================================
-# Snapshot / panel construction (cached; shared across tests)
-# =============================================================================
-
-_SNAPSHOT_CACHE: dict[str, tuple[HistoricalFilingSnapshot, ...]] = {}
-_PANEL_CACHE: dict[tuple[str, str], "StatementPanel"] = {}
-
-
-def _get_snapshots(symbol: str) -> tuple[HistoricalFilingSnapshot, ...]:
-    """Build FY2025 + FY2026 snapshots once per symbol.
-
-    A year with no discoverable filing yields a synthetic UNAVAILABLE
-    snapshot, mirroring examples/generate_all_panels.py.
-    """
-    if symbol not in _SNAPSHOT_CACHE:
-        snapshots = []
-        for fy in FINANCIAL_YEARS:
-            snapshot, warnings = build_year_snapshot(
-                symbol, "consolidated", "audited", fy,
-                data_dir=str(DATA_DIR), verify_urls=False,
-            )
-            if snapshot is None:
-                snapshot = HistoricalFilingSnapshot(
-                    financial_year=fy,
-                    period_end=fy_period_end(fy),
-                    filing_id=None,
-                    symbol=symbol,
-                    company_name=symbol,
-                    basis="consolidated",
-                    audit_status="audited",
-                    submission_type=None,
-                    xbrl_url=None,
-                    xbrl_sha256=None,
-                    evidence=(),
-                    presentation=None,
-                    presentation_links=(),
-                    status="UNAVAILABLE",
-                    warnings=tuple(warnings) or (f"FY{fy}: No filing located",),
-                )
-            snapshots.append(snapshot)
-        _SNAPSHOT_CACHE[symbol] = tuple(snapshots)
-    return _SNAPSHOT_CACHE[symbol]
-
-
-def _get_panel(symbol: str, statement: str) -> "StatementPanel":
-    """Assemble (and cache) one statement panel for a symbol."""
-    key = (symbol, statement)
-    if key not in _PANEL_CACHE:
-        panel = assemble_statement_panel(
-            list(_get_snapshots(symbol)),
-            profile=load_profile(_profile_path(symbol, statement)),
-            period_class_filter=_PERIOD_FILTERS[statement],
-        )
-        _PANEL_CACHE[key] = panel
-    return _PANEL_CACHE[key]
-
-
 def _obs(panel: "StatementPanel", concept: str, fy: int):
     """Return the observation for a concept, or None."""
     for li in panel.line_items:
@@ -167,10 +104,6 @@ def _assert_cash_reconciliation(panel: "StatementPanel", fy: int) -> None:
         f"actual_end={values['CashAndCashEquivalentsEndOfPeriod']}"
     )
 
-
-# =============================================================================
-# LT-01: panel files exist and have >0 line items
-# =============================================================================
 
 def test_lt01_panel_files_exist_with_line_items():
     """LT-01: LT P&L/BS/CF panel files exist (JSON, CSV, Markdown) with >0 line items."""
@@ -245,7 +178,9 @@ def test_lt02_fy2025_present_in_csv_and_markdown():
         assert "FY2025" in md, f"LT {statement} Markdown omits the FY2025 column"
 
 
-def test_lt02_fy2025_unavailable_on_rebuilt_panels():
+def test_lt02_fy2025_unavailable_on_rebuilt_panels(
+    lt_pl_panel, lt_bs_panel, lt_cf_panel
+):
     """LT-02c: Rebuilt LT panels (not just files) mark FY2025 UNAVAILABLE.
 
     The synthetic UNAVAILABLE observation must carry no fabricated
@@ -253,8 +188,13 @@ def test_lt02_fy2025_unavailable_on_rebuilt_panels():
     raw_value, display_value, value, unit, source_ordinal, period_class all
     None) — the assembly layer must never invent filing metadata.
     """
+    panels = {
+        "Profit_and_Loss": lt_pl_panel,
+        "Balance_Sheet": lt_bs_panel,
+        "Cash_Flow_Statement": lt_cf_panel,
+    }
     for statement in STATEMENTS:
-        panel = _get_panel("LT", statement)
+        panel = panels[statement]
         assert panel.years == (2025, 2026)
         for li in panel.line_items:
             obs = li.observations[2025]
@@ -286,11 +226,11 @@ def test_lt02_fy2025_unavailable_on_rebuilt_panels():
 # LT-03: LT cross-statement reconciliation verified programmatically
 # =============================================================================
 
-def test_lt03_cross_statement_reconciliation():
+def test_lt03_cross_statement_reconciliation(lt_bs_panel, lt_pl_panel, lt_cf_panel):
     """LT-03: BS balances, P&L/CF PBT agree, and the cash identity holds (FY2026)."""
-    bs = _get_panel("LT", "Balance_Sheet")
-    pl = _get_panel("LT", "Profit_and_Loss")
-    cf = _get_panel("LT", "Cash_Flow_Statement")
+    bs = lt_bs_panel
+    pl = lt_pl_panel
+    cf = lt_cf_panel
 
     fy = 2026
     assets = _obs(bs, "Assets", fy)
@@ -335,11 +275,13 @@ def test_itc01_both_years_observed():
 # ITC-02: ITC reconciliation verified
 # =============================================================================
 
-def test_itc02_cross_statement_reconciliation():
+def test_itc02_cross_statement_reconciliation(
+    itc_bs_panel, itc_pl_panel, itc_cf_panel
+):
     """ITC-02: BS balances, P&L/CF PBT agree, cash identity holds for FY2025 and FY2026."""
-    bs = _get_panel("ITC", "Balance_Sheet")
-    pl = _get_panel("ITC", "Profit_and_Loss")
-    cf = _get_panel("ITC", "Cash_Flow_Statement")
+    bs = itc_bs_panel
+    pl = itc_pl_panel
+    cf = itc_cf_panel
 
     for fy in FINANCIAL_YEARS:
         assets = _obs(bs, "Assets", fy)
@@ -386,13 +328,17 @@ def test_provisional_marking_lt_itc_outputs():
 # P-01: deterministic output across runs
 # =============================================================================
 
-def test_p01_deterministic_output_across_runs():
+def test_p01_deterministic_output_across_runs(lt_snapshots, itc_snapshots):
     """P-01: Reassembling a panel twice yields byte-identical JSON and CSV."""
-    for symbol in ("LT", "ITC"):
+    for symbol, snapshots in (("LT", lt_snapshots), ("ITC", itc_snapshots)):
         for statement in STATEMENTS:
-            panel_a = _get_panel(symbol, statement)
+            panel_a = assemble_statement_panel(
+                list(snapshots),
+                profile=load_profile(_profile_path(symbol, statement)),
+                period_class_filter=_PERIOD_FILTERS[statement],
+            )
             panel_b = assemble_statement_panel(
-                list(_get_snapshots(symbol)),
+                list(snapshots),
                 profile=load_profile(_profile_path(symbol, statement)),
                 period_class_filter=_PERIOD_FILTERS[statement],
             )
