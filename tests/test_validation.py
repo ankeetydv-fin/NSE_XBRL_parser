@@ -18,7 +18,7 @@ from src.xbrl.validation import (
     ValidationResult,
     validate_balance_sheet,
     validate_cash_flow,
-    validate_pbt_consistency,
+    validate_profit_consistency,
     validate_statements,
 )
 
@@ -90,10 +90,10 @@ def _balanced_cf_panel():
     return _panel([2026], line_items)
 
 
-def _pl_panel(pbt: str):
+def _pl_panel(profit: str):
     return _panel(
         [2026],
-        [_li("ProfitBeforeTax", "Profit before tax", {2026: _obs(pbt, "{...}ProfitBeforeTax")})],
+        [_li("ProfitLossForPeriod", "Total profit (loss) for period", {2026: _obs(profit, "{...}ProfitLossForPeriod")})],
     )
 
 
@@ -159,13 +159,33 @@ def test_v02_tcs_cash_flow_reconciles():
 
 
 @pytest.mark.integration
-def test_v03_tcs_pbt_consistent():
-    """V03: TCS P&L ProfitBeforeTax == Cash Flow ProfitBeforeTax."""
+def test_v03_tcs_profit_consistent():
+    """V03: TCS P&L ProfitLossForPeriod == Cash Flow ProfitLossForPeriod.
+
+    The reported cash flow statement begins with "Profit for the year"
+    (ProfitLossForPeriod), not ProfitBeforeTax. Regression values:
+    FY2026 = 494540000000 and FY2025 = 487970000000 on both sides.
+    """
     pl_panel, _bs, cf_panel = _real_tcs_panels()
-    result = validate_pbt_consistency(pl_panel, cf_panel)
-    assert result.passed is True, f"TCS PBT mismatch: {result.message}"
+    result = validate_profit_consistency(pl_panel, cf_panel)
+    assert result.passed is True, f"TCS profit mismatch: {result.message}"
     assert result.difference == Decimal(0)
-    assert result.message == "PBT_CONSISTENT"
+    assert result.message == "PROFIT_CONSISTENT"
+
+    def _profit_obs(panel):
+        for li in panel.line_items:
+            if li.source_concept_qname == "ProfitLossForPeriod":
+                return li.observations
+        return None
+
+    pl_obs = _profit_obs(pl_panel)
+    cf_obs = _profit_obs(cf_panel)
+    assert pl_obs is not None and cf_obs is not None
+    for fy, expected in [(2026, 494540000000), (2025, 487970000000)]:
+        assert pl_obs[fy].status == "OBSERVED"
+        assert cf_obs[fy].status == "OBSERVED"
+        assert pl_obs[fy].value == Decimal(expected)
+        assert cf_obs[fy].value == Decimal(expected)
 
 
 # =============================================================================
@@ -185,12 +205,12 @@ def test_v04_missing_fact_returns_fact_missing():
     assert cf_result.passed is False
     assert cf_result.message == FACT_MISSING
 
-    pbt_result = validate_pbt_consistency(_pl_panel("100"), _pl_panel("100"))
-    assert pbt_result.passed is True
+    profit_result = validate_profit_consistency(_pl_panel("100"), _pl_panel("100"))
+    assert profit_result.passed is True
     empty_pl = _panel([2026], [])
-    pbt_result = validate_pbt_consistency(empty_pl, empty_pl)
-    assert pbt_result.passed is False
-    assert pbt_result.message == FACT_MISSING
+    profit_result = validate_profit_consistency(empty_pl, empty_pl)
+    assert profit_result.passed is False
+    assert profit_result.message == FACT_MISSING
 
 
 def test_v05_mismatch_returns_failed_with_difference():
@@ -222,9 +242,9 @@ def test_v05_mismatch_returns_failed_with_difference():
     assert cf_result.passed is False
     assert cf_result.difference != 0
 
-    pbt_result = validate_pbt_consistency(_pl_panel("100"), _pl_panel("101"))
-    assert pbt_result.passed is False
-    assert pbt_result.difference == Decimal("-1")
+    profit_result = validate_profit_consistency(_pl_panel("100"), _pl_panel("101"))
+    assert profit_result.passed is False
+    assert profit_result.difference == Decimal("-1")
 
 
 def test_v06_no_float_in_validation_source():
@@ -245,7 +265,7 @@ def test_v06_no_float_in_validation_source():
 
 def test_v07_deterministic_output():
     """V07: same panel -> identical results across runs and as JSON."""
-    pl_panel = _pl_panel("654870000000")
+    pl_panel = _pl_panel("494540000000")
     bs_panel = _balanced_bs_panel()
     cf_panel = _balanced_cf_panel()
 
@@ -274,7 +294,7 @@ def test_v07_deterministic_output():
     assert [r["check_name"] for r in payload] == [
         "balance_sheet",
         "cash_flow",
-        "pbt_consistency",
+        "profit_consistency",
     ]
 
 
@@ -292,11 +312,11 @@ def test_v02_synthetic_cash_flow_reconciles():
     assert result.difference == Decimal(0)
 
 
-def test_v03_synthetic_pbt_consistent():
-    """Synthetic PBT (matching V03 semantics): equal PBT passes."""
-    result = validate_pbt_consistency(_pl_panel("654870000000"), _pl_panel("654870000000"))
+def test_v03_synthetic_profit_consistent():
+    """Synthetic profit (matching V03 semantics): equal profit passes."""
+    result = validate_profit_consistency(_pl_panel("494540000000"), _pl_panel("494540000000"))
     assert result.passed is True
-    assert result.message == "PBT_CONSISTENT"
+    assert result.message == "PROFIT_CONSISTENT"
 
 
 def test_validation_result_fields():

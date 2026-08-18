@@ -84,12 +84,12 @@ def _results():
             message="FACT_MISSING",
         ),
         ValidationResult(
-            check_name="pbt_consistency",
+            check_name="profit_consistency",
             passed=True,
-            left_side={"qname": "{...}ProfitBeforeTax", "label": "Profit before tax", "raw_value": "100", "display_value": "100"},
-            right_side={"qname": "{...}ProfitBeforeTax", "label": "Profit before tax", "raw_value": "100", "display_value": "100"},
+            left_side={"qname": "{...}ProfitLossForPeriod", "label": "Total profit (loss) for period", "raw_value": "100", "display_value": "100"},
+            right_side={"qname": "{...}ProfitLossForPeriod", "label": "Total profit (loss) for period", "raw_value": "100", "display_value": "100"},
             difference=Decimal(0),
-            message="PBT_CONSISTENT",
+            message="PROFIT_CONSISTENT",
         ),
     )
 
@@ -304,7 +304,7 @@ def test_cli_validate_ok(monkeypatch, capsys):
     assert code == 0
     payload = json.loads(capsys.readouterr().out)
     assert payload["symbol"] == "TCS"
-    assert [r["check_name"] for r in payload["results"]] == ["balance_sheet", "cash_flow", "pbt_consistency"]
+    assert [r["check_name"] for r in payload["results"]] == ["balance_sheet", "cash_flow", "profit_consistency"]
     assert payload["results"][0]["passed"] is True
     assert payload["results"][0]["message"] == "BALANCE_SHEET_BALANCED"
 

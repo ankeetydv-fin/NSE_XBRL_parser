@@ -9,7 +9,7 @@ Each check returns a :class:`ValidationResult`:
 
 - ``left_side`` / ``right_side`` describe the two reported facts compared.
 - ``difference`` is the exact Decimal difference (``left - right`` for
-  balance-sheet and PBT checks; the cash-flow reconciliation residual for
+  balance-sheet and profit checks; the cash-flow reconciliation residual for
   the cash-flow check).
 - Missing facts yield ``passed=False`` with ``message == "FACT_MISSING"``.
 """
@@ -33,8 +33,8 @@ VALIDATION_PROFILE: dict[str, dict[str, str]] = {
         "fx_effect": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
         "cash_end": "CashAndCashEquivalentsEndOfPeriod",
     },
-    "pbt": {
-        "profit_before_tax": "ProfitBeforeTax",
+    "profit": {
+        "profit_for_year": "ProfitLossForPeriod",
     },
 }
 
@@ -195,15 +195,15 @@ def validate_cash_flow(panel: Any) -> ValidationResult:
     )
 
 
-def validate_pbt_consistency(pl_panel: Any, cf_panel: Any) -> ValidationResult:
-    """Compare P&L ProfitBeforeTax with Cash Flow ProfitBeforeTax.
+def validate_profit_consistency(pl_panel: Any, cf_panel: Any) -> ValidationResult:
+    """Compare P&L ProfitLossForPeriod with Cash Flow ProfitLossForPeriod.
 
     QNames may differ between panels; alignment uses the configured
     ``VALIDATION_PROFILE`` line_item_key (no label derivation). If either
     fact is missing, ``passed=False`` with ``message == "FACT_MISSING"``.
     """
-    profile = VALIDATION_PROFILE["pbt"]
-    key = profile["profit_before_tax"]
+    profile = VALIDATION_PROFILE["profit"]
+    key = profile["profit_for_year"]
     years = sorted(set(pl_panel.years) & set(cf_panel.years), reverse=True)
 
     pl_li = pl_obs = None
@@ -218,7 +218,7 @@ def validate_pbt_consistency(pl_panel: Any, cf_panel: Any) -> ValidationResult:
 
     if year is None or pl_obs is None or cf_obs is None:
         return ValidationResult(
-            check_name="pbt_consistency",
+            check_name="profit_consistency",
             passed=False,
             left_side=_side_dict(pl_li, pl_obs) if pl_obs is not None else _missing_side(),
             right_side=_side_dict(cf_li, cf_obs) if cf_obs is not None else _missing_side(),
@@ -226,17 +226,17 @@ def validate_pbt_consistency(pl_panel: Any, cf_panel: Any) -> ValidationResult:
             message=FACT_MISSING,
         )
 
-    pl_pbt = pl_obs.value
-    cf_pbt = cf_obs.value
-    difference = pl_pbt - cf_pbt
+    pl_profit = pl_obs.value
+    cf_profit = cf_obs.value
+    difference = pl_profit - cf_profit
     passed = difference == 0
     message = (
-        "PBT_CONSISTENT"
+        "PROFIT_CONSISTENT"
         if passed
-        else f"MISMATCH: P&L profit before tax != cash flow profit before tax (difference {difference})"
+        else f"MISMATCH: P&L profit for the year != cash flow profit for the year (difference {difference})"
     )
     return ValidationResult(
-        check_name="pbt_consistency",
+        check_name="profit_consistency",
         passed=passed,
         left_side=_side_dict(pl_li, pl_obs),
         right_side=_side_dict(cf_li, cf_obs),
@@ -248,10 +248,10 @@ def validate_pbt_consistency(pl_panel: Any, cf_panel: Any) -> ValidationResult:
 def validate_statements(pl_panel: Any, bs_panel: Any, cf_panel: Any) -> tuple[ValidationResult, ...]:
     """Run all three validation checks and return deterministic results.
 
-    Results are ordered: balance_sheet, cash_flow, pbt_consistency.
+    Results are ordered: balance_sheet, cash_flow, profit_consistency.
     """
     return (
         validate_balance_sheet(bs_panel),
         validate_cash_flow(cf_panel),
-        validate_pbt_consistency(pl_panel, cf_panel),
+        validate_profit_consistency(pl_panel, cf_panel),
     )
