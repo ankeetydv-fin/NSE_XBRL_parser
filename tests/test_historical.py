@@ -23,7 +23,6 @@ from src.xbrl.historical import (
     PanelBuildResult,
     assemble_historical_panel,
     build_historical_panel,
-    build_year_snapshot,
     derive_identity_from_evidence,
     extract_presentation,
     fy_period_end,
@@ -282,9 +281,9 @@ def _snapshot_from_fixture(
 # =============================================================================
 # H01: Single-year snapshot for TCS FY2026 consolidated
 # =============================================================================
-def test_H01_single_year_snapshot_tcs_consolidated():
+def test_H01_single_year_snapshot_tcs_consolidated(offline_snapshot_builder):
     """H01: Single-year snapshot for TCS FY2026 consolidated — evidence count > 0, no loss."""
-    snapshot, warnings = build_year_snapshot(
+    snapshot, warnings = offline_snapshot_builder(
         symbol="TCS",
         basis="consolidated",
         audit_status="audited",

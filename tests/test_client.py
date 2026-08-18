@@ -17,8 +17,9 @@ class TestNSEClient:
         return c
 
     def test_build_client(self):
-        c = build_client()
-        assert isinstance(c, NSEClient)
+        with patch.object(NSEClient, '_seed_session'):
+            c = build_client()
+            assert isinstance(c, NSEClient)
 
     def test_format_nse_date_used_in_params(self, client):
         with patch.object(client, '_request_with_retry') as mock_req:
