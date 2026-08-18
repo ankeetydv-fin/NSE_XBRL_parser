@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "name": "ITC Consolidated Cash Flow Statement Hierarchy",
+    "version": "1.0",
+    "statement_section": "Cash Flow Statement",
+    "company": "ITC",
+    "basis": "consolidated",
+    "description": "Hierarchy sidecar for ITC Consolidated Cash Flow Statement. Keys use line_item_key for data rows, and '{statement_section}::{order}::{label}' for keyless rows."
+  },
+  "entries": [
+    {
+      "key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
+      "parent_key": null,
+      "section_type": "header",
+      "label": "CASH FLOWS FROM OPERATING ACTIVITIES",
+      "order": 1,
+      "depth": 1
+    },
+    {
+      "key": "ProfitBeforeTax",
+      "parent_key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
+      "section_type": "data",
+      "label": "Profit before tax",
+      "order": 2,
+      "depth": 2
+    },
+    {
+      "key": "Cash Flow Statement::3::Adjustments for non-cash items",
+      "parent_key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
+      "section_type": "header",
+      "label": "Adjustments for non-cash items",
+      "order": 3,
+      "depth": 2
+    },
+    {
+      "key": "DepreciationDepletionAndAmortisationExpense",
+      "parent_key": "Cash Flow Statement::3::Adjustments for non-cash items",
+      "section_type": "data",
+      "label": "Depreciation, depletion and amortisation expense",
+      "order": 4,
+      "depth": 3
+    },
+    {
+      "key": "FinanceCosts",
+      "parent_key": "Cash Flow Statement::3::Adjustments for non-cash items",
+      "section_type": "data",
+      "label": "Finance costs",
+      "order": 5,
+      "depth": 3
+    },
+    {
+      "key": "InterestIncome",
+      "parent_key": "Cash Flow Statement::3::Adjustments for non-cash items",
+      "section_type": "data",
+      "label": "Interest income",
+      "order": 6,
+      "depth": 3
+    },
+    {
+      "key": "DividendIncome",
+      "parent_key": "Cash Flow Statement::3::Adjustments for non-cash items",
+      "section_type": "data",
+      "label": "Dividend income",
+      "order": 7,
+      "depth": 3
+    },
+    {
+      "key": "AdjustmentsForSharebasedPayments",
+      "parent_key": "Cash Flow Statement::3::Adjustments for non-cash items",
+      "section_type": "data",
+      "label": "Share-based payments",
+      "order": 8,
+      "depth": 3
+    },
+    {
+      "key": "OtherAdjustmentsForNoncashItems",
+      "parent_key": "Cash Flow Statement::3::Adjustments for non-cash items",
+      "section_type": "data",
+      "label": "Other non-cash adjustments",
+      "order": 9,
+      "depth": 3
+    },
+    {
+      "key": "CashFlowsFromUsedInOperations",
+      "parent_key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
+      "section_type": "subtotal",
+      "label": "Operating profit before working capital changes",
+      "order": 10,
+      "depth": 2
+    },
+    {
+      "key": "Cash Flow Statement::11::Working capital adjustments",
+      "parent_key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
+      "section_type": "header",
+      "label": "Working capital adjustments",
+      "order": 11,
+      "depth": 2
+    },
+    {
+      "key": "AdjustmentsForDecreaseIncreaseInInventories",
+      "parent_key": "Cash Flow Statement::11::Working capital adjustments",
+      "section_type": "data",
+      "label": "Changes in inventories",
+      "order": 12,
+      "depth": 3
+    },
+    {
+      "key": "AdjustmentsForDecreaseIncreaseInTradeReceivablesCurrent",
+      "parent_key": "Cash Flow Statement::11::Working capital adjustments",
+      "section_type": "data",
+      "label": "Changes in trade receivables",
+      "order": 13,
+      "depth": 3
+    },
+    {
+      "key": "AdjustmentsForDecreaseIncreaseInOtherCurrentAssets",
+      "parent_key": "Cash Flow Statement::11::Working capital adjustments",
+      "section_type": "data",
+      "label": "Changes in other current assets",
+      "order": 14,
+      "depth": 3
+    },
+    {
+      "key": "AdjustmentsForIncreaseDecreaseInTradePayablesCurrent",
+      "parent_key": "Cash Flow Statement::11::Working capital adjustments",
+      "section_type": "data",
+      "label": "Changes in trade payables",
+      "order": 15,
+      "depth": 3
+    },
+    {
+      "key": "AdjustmentsForIncreaseDecreaseInOtherCurrentLiabilities",
+      "parent_key": "Cash Flow Statement::11::Working capital adjustments",
+      "section_type": "data",
+      "label": "Changes in other current liabilities",
+      "order": 16,
+      "depth": 3
+    },
+    {
+      "key": "AdjustmentsForProvisionsCurrent",
+      "parent_key": "Cash Flow Statement::11::Working capital adjustments",
+      "section_type": "data",
+      "label": "Changes in provisions",
+      "order": 17,
+      "depth": 3
+    },
+    {
+      "key": "IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
+      "parent_key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
+      "section_type": "data",
+      "label": "Income taxes paid (refund)",
+      "order": 19,
+      "depth": 2
+    },
+    {
+      "key": "CashFlowsFromUsedInOperatingActivities",
+      "parent_key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
+      "section_type": "total",
+      "label": "Net cash generated from operating activities",
+      "order": 20,
+      "depth": 2
+    },
+    {
+      "key": "Cash Flow Statement::21::CASH FLOWS FROM INVESTING ACTIVITIES",
+      "parent_key": null,
+      "section_type": "header",
+      "label": "CASH FLOWS FROM INVESTING ACTIVITIES",
+      "order": 21,
+      "depth": 1
+    },
+    {
+      "key": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+      "parent_key": "Cash Flow Statement::21::CASH FLOWS FROM INVESTING ACTIVITIES",
+      "section_type": "data",
+      "label": "Purchase of property, plant and equipment",
+      "order": 22,
+      "depth": 2
+    },
+    {
+      "key": "PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities",
+      "parent_key": "Cash Flow Statement::21::CASH FLOWS FROM INVESTING ACTIVITIES",
+      "section_type": "data",
+      "label": "Purchase of intangible assets",
+      "order": 23,
+      "depth": 2
+    },
+    {
+      "key": "OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities",
+      "parent_key": "Cash Flow Statement::21::CASH FLOWS FROM INVESTING ACTIVITIES",
+      "section_type": "data",
+      "label": "Purchase of investments",
+      "order": 24,
+      "depth": 2
+    },
+    {
+      "key": "ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+      "parent_key": "Cash Flow Statement::21::CASH FLOWS FROM INVESTING ACTIVITIES",
+      "section_type": "data",
+      "label": "Proceeds from sale of property, plant and equipment",
+      "order": 25,
+      "depth": 2
+    },
+    {
+      "key": "OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities",
+      "parent_key": "Cash Flow Statement::21::CASH FLOWS FROM INVESTING ACTIVITIES",
+      "section_type": "data",
+      "label": "Proceeds from sale of investments",
+      "order": 26,
+      "depth": 2
+    },
+    {
+      "key": "InterestReceivedClassifiedAsInvestingActivities",
+      "parent_key": "Cash Flow Statement::21::CASH FLOWS FROM INVESTING ACTIVITIES",
+      "section_type": "data",
+      "label": "Interest received",
+      "order": 27,
+      "depth": 2
+    },
+    {
+      "key": "DividendsReceivedClassifiedAsInvestingActivities",
+      "parent_key": "Cash Flow Statement::21::CASH FLOWS FROM INVESTING ACTIVITIES",
+      "section_type": "data",
+      "label": "Dividends received",
+      "order": 28,
+      "depth": 2
+    },
+    {
+      "key": "CashFlowsFromUsedInInvestingActivities",
+      "parent_key": "Cash Flow Statement::21::CASH FLOWS FROM INVESTING ACTIVITIES",
+      "section_type": "total",
+      "label": "Net cash used in investing activities",
+      "order": 29,
+      "depth": 2
+    },
+    {
+      "key": "Cash Flow Statement::30::CASH FLOWS FROM FINANCING ACTIVITIES",
+      "parent_key": null,
+      "section_type": "header",
+      "label": "CASH FLOWS FROM FINANCING ACTIVITIES",
+      "order": 30,
+      "depth": 1
+    },
+    {
+      "key": "ProceedsFromBorrowingsClassifiedAsFinancingActivities",
+      "parent_key": "Cash Flow Statement::30::CASH FLOWS FROM FINANCING ACTIVITIES",
+      "section_type": "data",
+      "label": "Proceeds from borrowings",
+      "order": 31,
+      "depth": 2
+    },
+    {
+      "key": "RepaymentOfBorrowings",
+      "parent_key": "Cash Flow Statement::30::CASH FLOWS FROM FINANCING ACTIVITIES",
+      "section_type": "data",
+      "label": "Repayment of borrowings",
+      "order": 32,
+      "depth": 2
+    },
+    {
+      "key": "PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities",
+      "parent_key": "Cash Flow Statement::30::CASH FLOWS FROM FINANCING ACTIVITIES",
+      "section_type": "data",
+      "label": "Payment of lease liabilities",
+      "order": 33,
+      "depth": 2
+    },
+    {
+      "key": "InterestPaidClassifiedAsFinancingActivities",
+      "parent_key": "Cash Flow Statement::30::CASH FLOWS FROM FINANCING ACTIVITIES",
+      "section_type": "data",
+      "label": "Interest paid",
+      "order": 34,
+      "depth": 2
+    },
+    {
+      "key": "DividendsPaidClassifiedAsFinancingActivities",
+      "parent_key": "Cash Flow Statement::30::CASH FLOWS FROM FINANCING ACTIVITIES",
+      "section_type": "data",
+      "label": "Dividends paid",
+      "order": 35,
+      "depth": 2
+    },
+    {
+      "key": "ProceedsFromIssuingOtherEquityInstruments",
+      "parent_key": "Cash Flow Statement::30::CASH FLOWS FROM FINANCING ACTIVITIES",
+      "section_type": "data",
+      "label": "Proceeds from issuing shares/other equity",
+      "order": 36,
+      "depth": 2
+    },
+    {
+      "key": "CashFlowsFromUsedInFinancingActivities",
+      "parent_key": "Cash Flow Statement::30::CASH FLOWS FROM FINANCING ACTIVITIES",
+      "section_type": "total",
+      "label": "Net cash used in financing activities",
+      "order": 37,
+      "depth": 2
+    },
+    {
+      "key": "IncreaseDecreaseInCashAndCashEquivalents",
+      "parent_key": null,
+      "section_type": "data",
+      "label": "Net increase/decrease in cash and cash equivalents",
+      "order": 38,
+      "depth": 1
+    },
+    {
+      "key": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "parent_key": null,
+      "section_type": "data",
+      "label": "Effect of exchange rate changes on cash and cash equivalents",
+      "order": 39,
+      "depth": 1
+    },
+    {
+      "key": "CashAndCashEquivalentsBeginningOfPeriod",
+      "parent_key": null,
+      "section_type": "data",
+      "label": "Cash and cash equivalents at beginning of period",
+      "order": 40,
+      "depth": 1
+    },
+    {
+      "key": "CashAndCashEquivalentsEndOfPeriod",
+      "parent_key": null,
+      "section_type": "data",
+      "label": "Cash and cash equivalents at end of period",
+      "order": 41,
+      "depth": 1
+    }
+  ]
+}
