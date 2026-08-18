@@ -17,11 +17,11 @@
       "order": 1
     },
     {
-      "key": "ProfitBeforeTax",
+      "key": "ProfitLossForPeriod",
       "parent_key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
       "depth": 2,
       "section_type": "data",
-      "label": "Profit before tax",
+      "label": "Profit for the year",
       "order": 2
     },
     {
@@ -281,7 +281,7 @@
       "order": 35
     },
     {
-      "key": "IncreaseDecreaseInCashAndCashEquivalents",
+      "key": "IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges",
       "parent_key": null,
       "depth": 1,
       "section_type": "data",

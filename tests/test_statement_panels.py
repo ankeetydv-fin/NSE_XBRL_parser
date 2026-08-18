@@ -232,21 +232,21 @@ def test_cross_statement_cash_reconciliation():
             f"Cash reconciliation failed: calculated_end={calculated_end}, actual_end={cash_end}"
 
 
-def test_cross_statement_pnl_cf_profit_before_tax():
-    """P&L Profit before tax = Cash Flow Profit before tax (same fact)."""
+def test_cross_statement_pnl_cf_profit_for_year():
+    """P&L Profit for the year = Cash Flow Profit for the year (same fact)."""
     pl_panel, _, cf_panel = _build_panels()
 
-    pl_pbt = None
-    cf_pbt = None
+    pl_profit = None
+    cf_profit = None
     for li in pl_panel.line_items:
-        if li.source_concept_qname == "ProfitBeforeTax":
-            pl_pbt = li.observations[2026].value
+        if li.source_concept_qname == "ProfitLossForPeriod":
+            pl_profit = li.observations[2026].value
     for li in cf_panel.line_items:
-        if li.source_concept_qname == "ProfitBeforeTax":
-            cf_pbt = li.observations[2026].value
+        if li.source_concept_qname == "ProfitLossForPeriod":
+            cf_profit = li.observations[2026].value
 
-    assert pl_pbt is not None and cf_pbt is not None
-    assert pl_pbt == cf_pbt, f"Profit before tax mismatch: P&L={pl_pbt}, CF={cf_pbt}"
+    assert pl_profit is not None and cf_profit is not None
+    assert pl_profit == cf_profit, f"Profit for the year mismatch: P&L={pl_profit}, CF={cf_profit}"
 
 
 def test_panel_counts():

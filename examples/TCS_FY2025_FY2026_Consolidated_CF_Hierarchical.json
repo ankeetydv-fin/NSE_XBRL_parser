@@ -19,11 +19,11 @@
       "order": 1
     },
     {
-      "key": "ProfitBeforeTax",
+      "key": "ProfitLossForPeriod",
       "parent_line_item_key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
       "depth": 2,
       "section_type": "data",
-      "label": "Profit before tax",
+      "label": "Profit for the year",
       "order": 2
     },
     {
@@ -283,7 +283,7 @@
       "order": 35
     },
     {
-      "key": "IncreaseDecreaseInCashAndCashEquivalents",
+      "key": "IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges",
       "parent_line_item_key": null,
       "depth": 1,
       "section_type": "data",
@@ -325,46 +325,46 @@
       "order": 1,
       "children": [
         {
-          "key": "ProfitBeforeTax",
-          "label": "Profit before tax",
+          "key": "ProfitLossForPeriod",
+          "label": "Profit for the year",
           "section_type": "data",
           "depth": 2,
           "parent_line_item_key": "Cash Flow Statement::1::CASH FLOWS FROM OPERATING ACTIVITIES",
           "order": 2,
           "children": [],
-          "line_item_key": "ProfitBeforeTax",
+          "line_item_key": "ProfitLossForPeriod",
           "observations": {
             "2025": {
-              "identity_id": "1935126375cc8e50b7515edcd7df83cf4d200172264c81cc45039dc43bde38ac",
+              "identity_id": "7bb1b025e5ebc575745923dc0f79e92a7c548e318c4efd5bedbaab018068352a",
               "financial_year": 2025,
               "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
-              "value": "653310000000",
-              "raw_value": "653310000000",
+              "value": "487970000000",
+              "raw_value": "487970000000",
               "display_value": null,
               "status": "OBSERVED",
               "unit": "{http://www.xbrl.org/2003/iso4217}INR",
-              "source_ordinal": 82,
-              "evidence_id": "08bbcf60e1ad6ee3",
+              "source_ordinal": 92,
+              "evidence_id": "5f8bf9046de388f7",
               "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
               "period_class": "full_financial_year",
               "dimensions": null,
-              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitBeforeTax"
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossForPeriod"
             },
             "2026": {
-              "identity_id": "1935126375cc8e50b7515edcd7df83cf4d200172264c81cc45039dc43bde38ac",
+              "identity_id": "7bb1b025e5ebc575745923dc0f79e92a7c548e318c4efd5bedbaab018068352a",
               "financial_year": 2026,
               "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
-              "value": "654870000000",
-              "raw_value": "654870000000",
+              "value": "494540000000",
+              "raw_value": "494540000000",
               "display_value": null,
               "status": "OBSERVED",
               "unit": "{http://www.xbrl.org/2003/iso4217}INR",
-              "source_ordinal": 85,
-              "evidence_id": "d4f2cc26a49bda1f",
+              "source_ordinal": 95,
+              "evidence_id": "899ed187bb7a706b",
               "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
               "period_class": "full_financial_year",
               "dimensions": null,
-              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax"
+              "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod"
             }
           }
         },
@@ -1643,46 +1643,46 @@
       ]
     },
     {
-      "key": "IncreaseDecreaseInCashAndCashEquivalents",
+      "key": "IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges",
       "label": "Net increase/decrease in cash and cash equivalents",
       "section_type": "data",
       "depth": 1,
       "parent_line_item_key": null,
       "order": 36,
       "children": [],
-      "line_item_key": "IncreaseDecreaseInCashAndCashEquivalents",
+      "line_item_key": "IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges",
       "observations": {
         "2025": {
-          "identity_id": "28bf2fcf0897e6d862c1b466219345b4b5a77ef46644d9361a55a9dc77d4b3c1",
+          "identity_id": "0f6f60bce52f3c77aecbfd58a992f36fc06241b93a1be16b286b54d33b53d474",
           "financial_year": 2025,
           "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
-          "value": "-6740000000",
-          "raw_value": "-6740000000",
+          "value": "-8480000000",
+          "raw_value": "-8480000000",
           "display_value": null,
           "status": "OBSERVED",
           "unit": "{http://www.xbrl.org/2003/iso4217}INR",
-          "source_ordinal": 349,
-          "evidence_id": "8f4715c2a44f7382",
+          "source_ordinal": 347,
+          "evidence_id": "0b63ef7a198fa625",
           "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
           "period_class": "full_financial_year",
           "dimensions": null,
-          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents"
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges"
         },
         "2026": {
-          "identity_id": "28bf2fcf0897e6d862c1b466219345b4b5a77ef46644d9361a55a9dc77d4b3c1",
+          "identity_id": "0f6f60bce52f3c77aecbfd58a992f36fc06241b93a1be16b286b54d33b53d474",
           "financial_year": 2026,
           "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
-          "value": "-19250000000",
-          "raw_value": "-19250000000",
+          "value": "-28840000000",
+          "raw_value": "-28840000000",
           "display_value": null,
           "status": "OBSERVED",
           "unit": "{http://www.xbrl.org/2003/iso4217}INR",
-          "source_ordinal": 390,
-          "evidence_id": "5a2100f20f953f58",
+          "source_ordinal": 388,
+          "evidence_id": "5c594879a40add47",
           "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
           "period_class": "full_financial_year",
           "dimensions": null,
-          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents"
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges"
         }
       }
     },
@@ -1822,41 +1822,41 @@
   "line_items": [
     {
       "statement_section": "Cash Flow Statement",
-      "label": "Profit before tax",
-      "source_concept_qname": "ProfitBeforeTax",
-      "identity_id": "1935126375cc8e50b7515edcd7df83cf4d200172264c81cc45039dc43bde38ac",
+      "label": "Profit for the year",
+      "source_concept_qname": "ProfitLossForPeriod",
+      "identity_id": "7bb1b025e5ebc575745923dc0f79e92a7c548e318c4efd5bedbaab018068352a",
       "observations": {
         "2025": {
-          "identity_id": "1935126375cc8e50b7515edcd7df83cf4d200172264c81cc45039dc43bde38ac",
+          "identity_id": "7bb1b025e5ebc575745923dc0f79e92a7c548e318c4efd5bedbaab018068352a",
           "financial_year": 2025,
           "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
-          "value": "653310000000",
-          "raw_value": "653310000000",
-          "display_value": "₹65,331 crore",
+          "value": "487970000000",
+          "raw_value": "487970000000",
+          "display_value": "₹48,797 crore",
           "status": "OBSERVED",
           "unit": "{http://www.xbrl.org/2003/iso4217}INR",
-          "source_ordinal": 82,
-          "evidence_id": "08bbcf60e1ad6ee3",
+          "source_ordinal": 92,
+          "evidence_id": "5f8bf9046de388f7",
           "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
           "period_class": "full_financial_year",
           "dimensions": null,
-          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitBeforeTax"
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossForPeriod"
         },
         "2026": {
-          "identity_id": "1935126375cc8e50b7515edcd7df83cf4d200172264c81cc45039dc43bde38ac",
+          "identity_id": "7bb1b025e5ebc575745923dc0f79e92a7c548e318c4efd5bedbaab018068352a",
           "financial_year": 2026,
           "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
-          "value": "654870000000",
-          "raw_value": "654870000000",
-          "display_value": "₹65,487 crore",
+          "value": "494540000000",
+          "raw_value": "494540000000",
+          "display_value": "₹49,454 crore",
           "status": "OBSERVED",
           "unit": "{http://www.xbrl.org/2003/iso4217}INR",
-          "source_ordinal": 85,
-          "evidence_id": "d4f2cc26a49bda1f",
+          "source_ordinal": 95,
+          "evidence_id": "899ed187bb7a706b",
           "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
           "period_class": "full_financial_year",
           "dimensions": null,
-          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax"
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod"
         }
       }
     },
@@ -2983,40 +2983,40 @@
     {
       "statement_section": "Cash Flow Statement",
       "label": "Net increase/decrease in cash and cash equivalents",
-      "source_concept_qname": "IncreaseDecreaseInCashAndCashEquivalents",
-      "identity_id": "28bf2fcf0897e6d862c1b466219345b4b5a77ef46644d9361a55a9dc77d4b3c1",
+      "source_concept_qname": "IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges",
+      "identity_id": "0f6f60bce52f3c77aecbfd58a992f36fc06241b93a1be16b286b54d33b53d474",
       "observations": {
         "2025": {
-          "identity_id": "28bf2fcf0897e6d862c1b466219345b4b5a77ef46644d9361a55a9dc77d4b3c1",
+          "identity_id": "0f6f60bce52f3c77aecbfd58a992f36fc06241b93a1be16b286b54d33b53d474",
           "financial_year": 2025,
           "filing_id": "TCS/2025-03-31/consolidated/audited/Original",
-          "value": "-6740000000",
-          "raw_value": "-6740000000",
-          "display_value": "-₹674 crore",
+          "value": "-8480000000",
+          "raw_value": "-8480000000",
+          "display_value": "-₹848 crore",
           "status": "OBSERVED",
           "unit": "{http://www.xbrl.org/2003/iso4217}INR",
-          "source_ordinal": 349,
-          "evidence_id": "8f4715c2a44f7382",
+          "source_ordinal": 347,
+          "evidence_id": "0b63ef7a198fa625",
           "xbrl_sha256": "2439af901d6ba7c49efdd194e0ce89266676df8f340ccfb9ab4d84e5bc1de73b",
           "period_class": "full_financial_year",
           "dimensions": null,
-          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents"
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges"
         },
         "2026": {
-          "identity_id": "28bf2fcf0897e6d862c1b466219345b4b5a77ef46644d9361a55a9dc77d4b3c1",
+          "identity_id": "0f6f60bce52f3c77aecbfd58a992f36fc06241b93a1be16b286b54d33b53d474",
           "financial_year": 2026,
           "filing_id": "TCS/2026-03-31/consolidated/audited/Original",
-          "value": "-19250000000",
-          "raw_value": "-19250000000",
-          "display_value": "-₹1,925 crore",
+          "value": "-28840000000",
+          "raw_value": "-28840000000",
+          "display_value": "-₹2,884 crore",
           "status": "OBSERVED",
           "unit": "{http://www.xbrl.org/2003/iso4217}INR",
-          "source_ordinal": 390,
-          "evidence_id": "5a2100f20f953f58",
+          "source_ordinal": 388,
+          "evidence_id": "5c594879a40add47",
           "xbrl_sha256": "17d9c6bb6ac7de632e5558dc2442cbb509b978cce481ff1ed8362b8a8f557cc9",
           "period_class": "full_financial_year",
           "dimensions": null,
-          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents"
+          "source_concept_qname": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges"
         }
       }
     },

@@ -8,7 +8,7 @@ Hierarchy reflects the reported presentation structure from the curated profile.
 
 ## Cash Flow Statement
 ├─ CASH FLOWS FROM OPERATING ACTIVITIES
-│  ├─ Profit before tax
+│  ├─ Profit for the year
 │  ├─ Adjustments for non-cash items
 │  │  ├─ Depreciation, depletion and amortisation expense
 │  │  ├─ Finance costs

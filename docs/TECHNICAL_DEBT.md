@@ -8,6 +8,7 @@ Entries are numbered `DEBT-NNN` and referenced from
 | ID | Title | Severity | Status |
 |---|---|---|---|
 | DEBT-001 | LT/ITC panels are PROVISIONAL (manual profile validation + LT FY2025 gap) | High | OPEN |
+| DEBT-CF-001 | TCS Consolidated Cash Flow filing limitations | Low | OPEN |
 
 ---
 
@@ -82,6 +83,20 @@ values are `None` with status `ABSENT` or `UNAVAILABLE`, never dropped).
 - [ ] Re-run the full pytest suite and update `docs/panel_status.md` to
       RELEASED for the validated panels.
 - [ ] Update `docs/historical_coverage_report.md` for LT FY2025.
+
+---
+
+## DEBT-CF-001 — TCS Consolidated Cash Flow filing limitations
+
+**Severity:** Low
+**Status:** OPEN
+
+- FY2026 XBRL interest/dividend values appear transposed relative to the annual report.
+- Investment purchase/proceeds flows are not itemized in the XBRL investing section.
+- Intangible asset purchase value differs from annual report (408 vs 367 crore).
+- IncomeTaxesPaidRefund sign is positive in XBRL; annual report presentation differs.
+These are source filing limitations. The generated CF panel faithfully reproduces the XBRL filing.
+Do not override XBRL facts with annual report values.
 
 ---
 

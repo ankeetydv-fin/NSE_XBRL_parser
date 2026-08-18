@@ -89,7 +89,17 @@ def test_ref01_no_duplicate_line_item_key_in_merged():
 
 
 def test_ref01_merged_profile_reproduces_original_company_profile():
-    """Merged base+override equals the original docs company profile row-for-row."""
+    """Merged base+override equals the original docs company profile row-for-row.
+
+    Exception: TCS Cash Flow. docs/tcs_consolidated_cf_profile.json is a
+    deliberate customization (verified against the raw filings by
+    tests/test_cf_profile_regression.py): row 2 re-mapped to
+    ProfitLossForPeriod and row 36 to
+    IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges.
+    The shared base profile and the TCS override are intentionally left
+    untouched, so the merged view no longer reproduces the docs file for
+    exactly those two rows.
+    """
     docs_file = {
         ("TCS", "pl"): "tcs_consolidated_pl_profile.json",
         ("TCS", "bs"): "tcs_consolidated_bs_profile.json",
@@ -114,8 +124,24 @@ def test_ref01_merged_profile_reproduces_original_company_profile():
                     r.dimension_filter,
                 )
 
-            assert [row_tuple(r) for r in merged.rows] == [row_tuple(r) for r in original.rows], \
-                f"{company} {statement} merged profile diverges from original"
+            merged_tuples = [row_tuple(r) for r in merged.rows]
+            original_tuples = [row_tuple(r) for r in original.rows]
+            if (company, key) == ("TCS", "cf"):
+                diverging = [
+                    i for i, (m, o) in enumerate(zip(merged_tuples, original_tuples))
+                    if m != o
+                ]
+                assert diverging == [1, 35], \
+                    f"TCS CF: unexpected divergence at rows {diverging} (expected only rows 2 and 36)"
+                assert merged_tuples[1][1] == "Profit before tax"
+                assert original_tuples[1][1] == "Profit for the year"
+                assert original_tuples[1][7] == "ProfitLossForPeriod"
+                assert original_tuples[35][7] == (
+                    "IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges"
+                )
+            else:
+                assert merged_tuples == original_tuples, \
+                    f"{company} {statement} merged profile diverges from original"
 
 
 # =============================================================================

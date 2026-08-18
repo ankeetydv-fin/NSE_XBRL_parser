@@ -21,16 +21,16 @@
     },
     {
       "order": 2,
-      "label": "Profit before tax",
+      "label": "Profit for the year",
       "statement_section": "Cash Flow Statement",
       "context_class": "full_financial_year",
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false,
-      "line_item_key": "ProfitBeforeTax",
+      "line_item_key": "ProfitLossForPeriod",
       "qname_map": {
-        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitBeforeTax",
-        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitBeforeTax"
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}ProfitLossForPeriod",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}ProfitLossForPeriod"
       }
     },
     {
@@ -483,10 +483,10 @@
       "is_section_header": false,
       "is_subtotal": false,
       "is_total": false,
-      "line_item_key": "IncreaseDecreaseInCashAndCashEquivalents",
+      "line_item_key": "IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges",
       "qname_map": {
-        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents",
-        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalents"
+        "2026-01-31": "{http://www.sebi.gov.in/xbrl/2026-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges",
+        "2025-01-31": "{http://www.sebi.gov.in/xbrl/2025-01-31/in-capmkt}IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges"
       }
     },
     {
